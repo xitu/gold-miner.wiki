@@ -10,4 +10,5 @@
 Github Micro 账号/月 5积分|Google Play 开发者账号 25积分
 ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f3dp8yh2yfj20dw0dwjrd.jpg)
 iTunes 开发者账号 99积分| Shadowsocks 账号3个月 5个积分
-
+![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg)|
+[守望屁股](http://ow.blizzard.cn/buy/) 30积分| 
