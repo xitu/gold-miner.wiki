@@ -8,7 +8,7 @@
 [Octocat 章鱼猫笔记本贴纸](https://github.myshopify.com/products/octocat-laptop-decal) 10积分|[Octocat 章鱼猫小贴纸](https://github.myshopify.com/products/die-cut-github-stickers) 2积分
 ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bltth077j20dw0dwq4p.jpg)|![](http://ww1.sinaimg.cn/large/675f4a91gw1f1blxqiuckj20dw0dw3zb.jpg)
 Github Micro 账号/月 5积分|Google Play 开发者账号 25积分
-![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg)|![](http://ww2.sinaimg.cn/large/006tNbRwgw1f7bkvo7hjjj30zk0qojun.jpg)
-iTunes 开发者账号 99积分| 多态礼品卡 Pro套餐 5个积分
+![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg)|![111.jpg](http://ww2.sinaimg.cn/large/006tNbRwjw1f7blai1s2hj30dw08wdhc.jpg)
+iTunes 开发者账号 99积分|[多态礼品卡](https://duotai.org/) Pro套餐 5个积分
 ![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg)|
 [守望屁股](http://ow.blizzard.cn/buy/) 30积分|[告诉我们你的想法](https://github.com/xitu/gold-miner/issues/new)
