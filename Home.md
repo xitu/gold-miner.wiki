@@ -13,5 +13,5 @@ iTunes 开发者账号 99 积分|[多态礼品卡](https://duotai.org/) Pro 套�
 ![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg)|![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vcud042j30dw0dwdgk.jpg)
 [守望屁股畅玩版](https://www.battlenet.com.cn/shop/zh/product/overwatch) 30 积分 | [守望屁股典藏版](https://www.battlenet.com.cn/shop/zh/product/overwatch-origins) 50 积分
 
-<img src="http://ww3.sinaimg.cn/large/006tNc79gw1fa0vfq069mj30dw0b6dgm.jpg" width="100px" />
+<img src="http://ww3.sinaimg.cn/large/006tNc79gw1fa0vfq069mj30dw0b6dgm.jpg" width="400px" />
 [掘金限量版手机壳](gold.xitu.io) 6 积分
