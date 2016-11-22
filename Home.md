@@ -10,6 +10,5 @@
 Github Micro 账号/月 5积分|Google Play 开发者账号 25积分
 ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg)|![111.jpg](http://ww2.sinaimg.cn/large/006tNbRwjw1f7blai1s2hj30dw08wdhc.jpg)
 iTunes 开发者账号 99积分|[多态礼品卡](https://duotai.org/) Pro套餐 5个积分
-![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg)|![](http://ww1.sinaimg.cn/large/675f4a91jw1f7l1grk2pmj20dw0b6dgm.jpg)
+![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg)|![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vcud042j30dw0dwdgk.jpg)
 [守望屁股畅玩版](https://www.battlenet.com.cn/shop/zh/product/overwatch) 30积分 | [掘金限量版手机壳](https://www.battlenet.com.cn/shop/zh/product/overwatch-origins) 6积分
-
