@@ -3,7 +3,7 @@
 礼物|礼物
 ----|---
 ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bl1g3qgtj20dw0dw0u3.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bkxrvaq9j20dw0dsae4.jpg)
-[Octocat 章鱼猫](https://github.myshopify.com/products/octocat-figurine) 15 积分|[Github 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分
+[Octocat 章鱼猫](https://github.myshopify.com/products/octocat-figurine) 15 积分|[GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分
 ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bla3tw0zj20dr0drzlr.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f1blhoftz8j20dw0dwta7.jpg)
 [Octocat 章鱼猫笔记本贴纸](https://github.myshopify.com/products/octocat-laptop-decal) 10 积分|[Octocat 章鱼猫小贴纸](https://github.myshopify.com/products/die-cut-github-stickers) 2 积分
 ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bltth077j20dw0dwq4p.jpg)|![](http://ww1.sinaimg.cn/large/675f4a91gw1f1blxqiuckj20dw0dw3zb.jpg)
