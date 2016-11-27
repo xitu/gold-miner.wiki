@@ -2,6 +2,8 @@
 
 礼物|礼物
 ----|---
+![](http://ww3.sinaimg.cn/large/675f4a91jw1fa73gqfe9ij20dw0dwjt7.jpg)|![](http://ww3.sinaimg.cn/large/675f4a91jw1fa73hpyaqvj20dw0dwwfv.jpg)
+[[新]GitHub 圣诞神秘礼物（预定）](https://twitter.com/github/status/802660460248109060) 积分待定|[[新]GitHub Activity Book](https://github.myshopify.com/products/github-activity-book) 7 积分
 ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bl1g3qgtj20dw0dw0u3.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bkxrvaq9j20dw0dsae4.jpg)
 [Octocat 章鱼猫](https://github.myshopify.com/products/octocat-figurine) 15 积分|[GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分
 ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bla3tw0zj20dr0drzlr.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f1blhoftz8j20dw0dwta7.jpg)
