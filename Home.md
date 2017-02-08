@@ -2,7 +2,7 @@
 
 礼物|礼物
 ----|---
-![](http://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-139_1024x1024.jpg)|![](http://ww3.sinaimg.cn/large/675f4a91jw1fa73hpyaqvj20dw0dwwfv.jpg)
+![](http://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-139_1024x1024.jpg)|![](https://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-50_1024x1024.jpg)
 [Octoplush](http://github.myshopify.com/products/octoplush) 30 积分|[GitHub Activity Book](https://github.myshopify.com/products/github-activity-book) 7 积分
 ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bl1g3qgtj20dw0dw0u3.jpg)|![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bkxrvaq9j20dw0dsae4.jpg)
 [Octocat 章鱼猫](https://github.myshopify.com/products/octocat-figurine) 15 积分|[GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分
