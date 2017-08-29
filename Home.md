@@ -21,4 +21,4 @@
 | ![](http://ww1.sinaimg.cn/large/006tNc79gw1fa0vyf8hlmj30dw0dwabd.jpg) |
 | 未完待续 |
 
-没有想要的礼物？[联系管理员](mailto:imsqrtthree@gmail.com) 添加吧。
+没有想要的礼物？[联系管理员](https://github.com/leviding) 添加吧。
