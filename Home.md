@@ -10,15 +10,15 @@
 | [Octoplush](http://github.myshopify.com/products/octoplush) 30 积分 | [GitHub Activity Book](https://github.myshopify.com/products/github-activity-book) 7 积分 |
 | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bl1g3qgtj20dw0dw0u3.jpg) | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bkxrvaq9j20dw0dsae4.jpg) |
 | [Octocat 章鱼猫（小/大）](https://github.myshopify.com/products/octocat-figurine) 15 / 30 积分 | [GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分 |
-| ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bla3tw0zj20dr0drzlr.jpg) | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1blhoftz8j20dw0dwta7.jpg) |
-| [Octocat 章鱼猫笔记本贴纸](https://github.myshopify.com/products/octocat-laptop-decal) 10 积分 | [Octocat 章鱼猫小贴纸](https://github.myshopify.com/products/die-cut-github-stickers) 2 积分 |
+| ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bla3tw0zj20dr0drzlr.jpg) | ![](http://oiklhfczu.bkt.clouddn.com/yunfuwuqi.png) |
+| [Octocat 章鱼猫笔记本贴纸](https://github.myshopify.com/products/octocat-laptop-decal) 10 积分 | [云服务器]() 10-25 积分 |
 | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bltth077j20dw0dwq4p.jpg) | ![](http://ww1.sinaimg.cn/large/675f4a91gw1f1blxqiuckj20dw0dw3zb.jpg) |
 | Github Micro 账号/月 5 积分 | Google Play 开发者账号 25 积分 |
 | ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg) | ![111.jpg](http://ww2.sinaimg.cn/large/006tNbRwjw1f7blai1s2hj30dw08wdhc.jpg) |
 | iTunes 开发者账号 99 积分 | [多态礼品卡](https://duotai.org/) Pro 套餐 5 积分 |
 | ![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg) | ![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vcud042j30dw0dwdgk.jpg) |
 | [守望屁股畅玩版](https://www.battlenet.com.cn/shop/zh/product/overwatch) 30 积分 | [守望屁股典藏版](https://www.battlenet.com.cn/shop/zh/product/overwatch-origins) 50 积分 |
-| ![](http://ww1.sinaimg.cn/large/006tNc79gw1fa0vyf8hlmj30dw0dwabd.jpg) |
-| 未完待续 |
+| ![](http://oiklhfczu.bkt.clouddn.com/Pi-3-Grass.jpg) | ![](http://ww1.sinaimg.cn/large/006tNc79gw1fa0vyf8hlmj30dw0dwabd.jpg) |
+| [树莓派 3]() （主板/套餐）32 / 40 积分  | 未完待续 |
 
 没有想要的礼物？[联系管理员](https://github.com/leviding) 添加吧。
