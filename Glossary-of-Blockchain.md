@@ -30,4 +30,4 @@
 
 | 英文 |中文 | 出处 |
 |-----|-----|-----|
-|Decentralized Shared Ledger|去中心化共享总账||
+|Decentralized Shared Ledger|分布式共享总账||
