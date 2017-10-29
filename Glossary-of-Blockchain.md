@@ -17,7 +17,7 @@
 |Block Explorer|区块资源管理器||
 |Block Height|区块高度||
 |Block Reward|积分奖励||
-| Byzantine Generals Problem | 拜占庭将军问题 | <https://zh.wikipedia.org/wiki/拜占庭将军问题> |
+| Byzantine Generals Problem | 拜占庭将军问题 | [拜占庭将军问题](https://zh.wikipedia.org/wiki/%E6%8B%9C%E5%8D%A0%E5%BA%AD%E5%B0%86%E5%86%9B%E9%97%AE%E9%A2%98) |
 
 
 ### C
