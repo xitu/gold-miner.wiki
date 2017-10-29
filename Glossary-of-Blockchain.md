@@ -30,7 +30,7 @@
 
 | 英文 |中文 | 出处 |
 |-----|-----|-----|
-|Decentralized Shared Ledger|去中心化共享总账||
+|Decentralized Shared Ledger|去中心化共享总账|[区块链技术发展及未来展望](http://8btc.com/thread-86835-1-1.html)|
 |DAPP|去中心化应用程序||
 
 ### E
