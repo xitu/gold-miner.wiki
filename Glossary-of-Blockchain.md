@@ -11,7 +11,7 @@
 
 | 英文 |中文 | 出处 |
 |-----|-----|-----|
-|Bitcoin|比特币||
+|Bitcoin|比特币|[比特币 \- 维基百科](https://zh.wikipedia.org/wiki/%E6%AF%94%E7%89%B9%E5%B8%81)|
 |Block|区块||
 |Blockchain|区块链||
 |Block Explorer|区块资源管理器||
