@@ -5,7 +5,7 @@
 | arguments | 实参 |  |
 | array of arrays | 多维数组 |  |
 | Address | 地址 |  |
-| ASIC | 专用集成电路 | |
+| ASIC | 专用集成电路 |[专用集成电路\_百度百科](https://baike.baidu.com/item/%E4%B8%93%E7%94%A8%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF) |
 
 ### B
 
