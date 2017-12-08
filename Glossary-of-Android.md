@@ -2,7 +2,6 @@
 
 | 英文 |中文 | 出处 | 备注 |
 |-----|-----|-----|-------|
-| ASIC | 专用集成电路 |[专用集成电路\_百度百科](https://baike.baidu.com/item/%E4%B8%93%E7%94%A8%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF) | |
 | Android Manifest | Android Manifest | [developer.android.google.cn](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. |
 | assets directory | assets directory | [developer.android.google.cn](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. |
 
