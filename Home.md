@@ -26,6 +26,7 @@
 ### Glossary
 
 - [Glossary of Blockchain](https://github.com/xitu/gold-miner/wiki/Glossary-of-Blockchain)
+- [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)
 
 ---
 
