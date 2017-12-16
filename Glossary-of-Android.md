@@ -107,6 +107,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Context | 上下文 | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 目前较为流行的译名，与语用学中存在的「上下文」概念类似，可近似理解为与「环境变量」通概念的术语。| SumiMakito |
