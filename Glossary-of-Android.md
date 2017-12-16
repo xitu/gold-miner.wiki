@@ -75,6 +75,7 @@
 | AAPT | 安卓资源打包工具 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 该工具在SDK的build-tools目录下,该工具可以查看,创建,更新ZIP格式的文档附件(zip, jar, apk),也可将资源文件编译成二进制文件 | LiJiahaoCoder |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
+| Application Binary Interface (ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI是专有名词；原文翻译是“应用二进制界面” | lifangwang |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
@@ -264,8 +265,6 @@
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
-| Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
-| My Downloads | 我的下载 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：My Downloads。但是这里指的是：安卓系统程序中的“我的下载” | silencezwm |
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
