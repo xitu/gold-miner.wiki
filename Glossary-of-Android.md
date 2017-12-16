@@ -208,7 +208,7 @@
 |-----|-----|-----|-------|-------|
 | JIT | 即时编译 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
-| Jack | Jack|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
+| Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 ### K
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
