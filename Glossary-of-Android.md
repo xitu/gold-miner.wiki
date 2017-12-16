@@ -129,6 +129,7 @@
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
+| device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
