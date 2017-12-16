@@ -175,7 +175,7 @@
 | include  | 导入 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 此处 “包括” 翻译错误，且与后文译法 “包含” 不统一；“导入头文件” 比 “包含头文件” 更贴切易懂 | Cielsk |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | iterate | 迭代 | https://developer.android.google.cn/studio/features.html | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
-
+|instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 ### J
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
