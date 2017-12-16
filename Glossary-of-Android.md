@@ -103,7 +103,8 @@
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
 | author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | 英文名 |
-
+|AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
+|AIDL |Android 接口定义语言|[原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn)|Android Interface Definition Language的缩写|huanglizhuo|
 ### B
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -116,7 +117,7 @@
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-
+| Binder| Binder |[原文链接](https://developer.android.com/reference/android/os/Binder.html)|android 用于跨进程通信机制 |huanglizhuo|
 ### C
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -220,6 +221,7 @@
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|IPC |跨进程通信||Inter-Process-Communication的缩写|huanglizhuo|
 ### J
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -302,6 +304,7 @@
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 |  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
+|PMS|PMS| | PackageManagerService的缩写|huanglizhuo|
 ### Q
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -392,7 +395,7 @@
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-
+|WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
 ### X
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
