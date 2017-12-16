@@ -123,6 +123,7 @@
 |Code Editor|代码编辑器|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| ConstrainLayout | 约束布局 | [原文链接](https://developer.android.google.cn/reference/android/support/constraint/ConstraintLayout.html) | | yazhi1992 | 
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Context | 上下文 | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 目前较为流行的译名，与语用学中存在的「上下文」概念类似，可近似理解为与「环境变量」通概念的术语。| SumiMakito |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
