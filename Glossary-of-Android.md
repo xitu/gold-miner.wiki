@@ -75,7 +75,7 @@
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
-| API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
+| API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。| SumiMakito |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APK means "安卓安装包" in Chinease, there is no need to translate it into Chinease. | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
