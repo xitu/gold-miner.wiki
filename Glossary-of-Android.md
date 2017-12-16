@@ -88,6 +88,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
+| Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 
 
 ### C
