@@ -96,6 +96,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
+| flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | "流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito
 
 ### G
 
