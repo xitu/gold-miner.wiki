@@ -102,6 +102,8 @@
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
+| author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | 英文名 |
+
 ### B
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -151,7 +153,6 @@
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
-| Dynamic placeholder(s) | 动态占位符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) | | xurui1995 |
 
 ### E
 
@@ -310,6 +311,7 @@
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
+| repositories| 代码仓库 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文中翻译为"存储区"，使用git的时候一般都指代码仓库 | lifangwang |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
