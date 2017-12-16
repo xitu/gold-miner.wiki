@@ -167,6 +167,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
+| Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | Header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “标头文件”可能是笔误，“头文件”显然是最通用的译法 | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
