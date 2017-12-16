@@ -91,6 +91,7 @@
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
 | assets | 资源 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 翻译为资源比较合适 | ReturnHttp402 |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
