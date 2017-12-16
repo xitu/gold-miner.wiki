@@ -272,6 +272,7 @@
 | signing key | 签名秘钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | freedomofme |
 | spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | |SumiMakito|
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
+| state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 | [原文链接](https://developer.android.google.cn/training/material/drawables.html）| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
