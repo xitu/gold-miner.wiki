@@ -101,7 +101,7 @@
 |-----|-----|-----|-------|-------|
 | background thread | 后台线程 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为背景线程 | ReturnHttp402 |
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
-
+|between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
 
 
 ### C
