@@ -101,9 +101,9 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | background thread | 后台线程 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为背景线程 | ReturnHttp402 |
+| behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
-| Behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
 
 ### C
 
@@ -126,7 +126,8 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Dalvik | Dalvik | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | This is a well-known term. Keep English name. | yazhi1992 |
-| debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|
+| debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
+| dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
