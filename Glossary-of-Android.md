@@ -101,7 +101,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| GC | 垃圾回收 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART)|  | yazhi1992 |
 
 ### H
 
