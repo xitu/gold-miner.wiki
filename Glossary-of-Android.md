@@ -204,6 +204,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| landroid | landroid | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
