@@ -81,7 +81,7 @@
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
-|Android App Template|Android App 模版|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
+|Android App Template|Android App 模版|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
@@ -120,11 +120,11 @@
 |-----|-----|-----|-------|-------|
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
-| Code Coverage | 代码覆盖范围 | [原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
-|Code Editor|代码编辑器|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
+| Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-|Configuration|配置|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
+|Configuration|配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Context | 上下文 | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 目前较为流行的译名，与语用学中存在的「上下文」概念类似，可近似理解为与「环境变量」通概念的术语。| SumiMakito |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
@@ -350,7 +350,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
-|view | 视图 | [原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
+|view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | view properties              | 视图属性  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 |ViewModel|视图模型|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。| SumiMakito|
