@@ -252,6 +252,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | NFC 的一种工作模式 | SouthernBox |
+| recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
