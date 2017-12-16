@@ -81,6 +81,7 @@
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
+|Android App Template|Android App 模版|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
@@ -119,6 +120,7 @@
 |-----|-----|-----|-------|-------|
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+|Code Editor|代码编辑器|[原文链接](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)||chenjerry18|
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
