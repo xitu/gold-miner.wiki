@@ -264,6 +264,8 @@
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
+| Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
+| My Downloads | 我的下载 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：My Downloads。但是这里指的是：安卓系统程序中的“我的下载” | silencezwm |
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
