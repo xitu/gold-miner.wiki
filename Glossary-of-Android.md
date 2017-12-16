@@ -179,6 +179,7 @@
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
+| LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | Yangdejie |
 
 ### M
 
