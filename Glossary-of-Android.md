@@ -118,7 +118,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| changes| 变化| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | change不应该翻译为变更，变更多指尺寸、大小、安排发生改变；此处改为“变化”更合适，多指产生新的状况  | yanqiangmiffy|
+| change| 变化| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | change不应该翻译为变更，变更多指尺寸、大小、安排发生改变；此处改为“变化”更合适，多指产生新的状况  | yanqiangmiffy|
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
