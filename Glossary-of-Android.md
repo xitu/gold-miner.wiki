@@ -179,7 +179,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| OAuth token | 授权令牌 |[原文链接](https://firebase.google.cn/docs/auth/#how_does_it_work) | It's translated as 'OAuth 令牌'.  | jianhui1012 |
 
 ### P
 
