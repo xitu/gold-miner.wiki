@@ -209,6 +209,7 @@
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | iterate | 迭代 | https://developer.android.google.cn/studio/features.html | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
+|instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 ### J
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
