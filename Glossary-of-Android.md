@@ -137,7 +137,7 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
-
+| Choose a good package name | 选择一个好的包名 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 读起来更加顺口、易懂| silencezwm |
 
 ### D
 
