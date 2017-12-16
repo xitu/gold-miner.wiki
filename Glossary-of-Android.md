@@ -270,6 +270,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| targetSdkVersion             | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 标明应用程序目标API Level的一个整数。如果不设置，默认值和minSdkVersion相同。              | YangDejie   |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
 | Threshold | 阈值 | - | 令对象发生某种变化所需的某种条件的值，「阈」读音“yù”，「阀值」为常见错误写法。| SumiMakito |
 | tinting | 着色器 | [原文链接](https://developer.android.google.cn/design/material/index.html） | 通用术语 | ReturnHttp402 |
