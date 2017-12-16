@@ -85,7 +85,7 @@
 | API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
 | API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie   |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APK means "安卓安装包" in Chinease, there is no need to translate it into Chinease. | LiJiahaoCoder |
-| app bars             | 应用状态栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| app bars             | 应用栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
