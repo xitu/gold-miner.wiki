@@ -173,6 +173,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Keystore | 密钥库 | [原文链接](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-keystore) | 存储密钥数据的容器。注意应译为「密钥」而非「秘钥」。| SumiMakito |
 | KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 指 Android 4.4 | SouthernBox |
 | KSM | 内核同页合并 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Kernel Samepage Merging | SouthernBox |
 
