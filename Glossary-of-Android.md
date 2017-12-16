@@ -246,6 +246,7 @@
 |-----|-----|-----|-------|-------|
 | packaging libraries | 打包库文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “打包”更通用、更易理解，而且“封装”常用于表示 Java 中的英文术语 encapsulation | Cielsk |
 | platform | 平台 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) |  | xiaosongfu |
+| prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt static library  | 预构建静态库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
