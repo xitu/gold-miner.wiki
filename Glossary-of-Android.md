@@ -147,7 +147,7 @@
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
-
+|DEX|DEX|[原文链接](https://developer.android.com/guide/platform/index.html#art)|Android系统的可执行文件|huanglizhuo|
 ### E
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
