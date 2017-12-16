@@ -135,6 +135,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
+| HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | Header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “标头文件”可能是笔误，“头文件”显然是最通用的译法 | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 
@@ -182,6 +183,7 @@
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
+| NFC | 近场通信 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Near Field Communication | SouthernBox |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | It has been translated into “非锁定,” however, another translation among Chinese developers is “非阻塞.” Use the more popular and well-accepted version would be better. | SumiMakito |
 
