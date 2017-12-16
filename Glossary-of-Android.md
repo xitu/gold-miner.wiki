@@ -187,6 +187,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
@@ -238,7 +239,6 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
-| SDK               | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | Yangdejie   |
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segmen”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
