@@ -302,6 +302,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | view properties              | 视图属性  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
