@@ -95,6 +95,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| component | 组件 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | Widely used in textbooks and blog posts. | SumiMakito | 
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
@@ -150,6 +151,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| JIT | 即时编译 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
 
 ### K
@@ -157,6 +159,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | 指 Android 4.4 | SouthernBox |
+| KSM | 内核同页合并 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Kernel Samepage Merging | SouthernBox |
 
 ### L
 
@@ -188,7 +191,8 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Original Equipment Manufacturer | SouthernBox |
+| out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 
 ### P
 
