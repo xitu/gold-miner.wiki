@@ -82,7 +82,7 @@
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
-| API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | Yangdejie   |
+| API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie   |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APK means "安卓安装包" in Chinease, there is no need to translate it into Chinease. | LiJiahaoCoder |
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
@@ -192,7 +192,7 @@
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
-| LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | Yangdejie |
+| LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 
 ### M
 
@@ -251,9 +251,9 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
-| SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | Yangdejie   |
-| SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | Yangdejie   |
-| SDK Platform             | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件              | Yangdejie   |
+| SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
+| SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | YangDejie   |
+| SDK Platform             | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件              | YangDejie   |
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
@@ -263,7 +263,7 @@
 | spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | |SumiMakito|
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
-| System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | Yangdejie   |
+| System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
 
 ### T
 
