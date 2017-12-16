@@ -183,6 +183,8 @@
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
+| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| 英文名 |
+
 ### G
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
