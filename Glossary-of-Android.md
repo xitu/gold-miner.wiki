@@ -73,7 +73,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
-| AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
+| AID | 应用标识符 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  Application Identifiers | SouthernBox |
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
@@ -89,7 +89,6 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| Background Service Limitations | 后台服务限制 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html)|  | xiaoyusilen |
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 
 
@@ -98,7 +97,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| component | 组件 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
@@ -116,7 +115,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 | Engage | 互动 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/smart-lock-for-passwords.html)| It was translated as '吸引用户'. | jianhui1012 |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 
@@ -139,7 +138,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
-| HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
+| HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | Header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “标头文件”可能是笔误，“头文件”显然是最通用的译法 | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 
@@ -156,15 +155,15 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| JIT | 即时编译 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
+| JIT | 即时编译 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
 
 ### K
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 指 Android 4.4 | SouthernBox |
-| KSM | 内核同页合并 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Kernel Samepage Merging | SouthernBox |
+| KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | 指 Android 4.4 | SouthernBox |
+| KSM | 内核同页合并 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Kernel Samepage Merging | SouthernBox |
 
 ### L
 
@@ -180,7 +179,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
+| Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 
 ### N
@@ -189,7 +188,7 @@
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
-| NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
+| NFC | 近场通信 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Near Field Communication | SouthernBox |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | 原文译为「非锁定」，但个人认为此处直译为「非阻塞」较好。在许多编程语言的文档中也可找到此用法。It has been translated into “非锁定,” however, another translation found in Chinese documentations is “非阻塞.”  | SumiMakito |
 
@@ -197,8 +196,8 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
-| out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Original Equipment Manufacturer | SouthernBox |
+| out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 
 ### P
 
@@ -217,7 +216,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | NFC 的一种工作模式 | SouthernBox |
+| ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | NFC 的一种工作模式 | SouthernBox |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
@@ -229,7 +228,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
-| SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
+| SE | 安全元件 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segmen”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
 | signing key | 签名秘钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | freedomofme |
