@@ -112,6 +112,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Choreographer | 编排器 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
