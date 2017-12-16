@@ -245,6 +245,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
+| SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | Yangdejie   |
 | SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | Yangdejie   |
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
