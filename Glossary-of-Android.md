@@ -73,6 +73,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
+| AID | 应用标识符 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  Application Identifiers | SouthernBox |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
@@ -113,6 +114,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  | SouthernBox |
 | Engage | 互动 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/smart-lock-for-passwords.html)| It was translated as '吸引用户'. | jianhui1012 |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 
@@ -175,6 +177,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 
 ### N
@@ -213,6 +216,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | NFC 的一种工作模式 | SouthernBox |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
