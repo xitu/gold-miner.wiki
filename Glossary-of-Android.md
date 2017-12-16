@@ -292,6 +292,7 @@
 | prebuilt static library  | 预构建静态库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
+|Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 |  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
 ### Q
 
