@@ -211,7 +211,7 @@
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
 | minSdkVersion             | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用运行所需最低 API 级别的整数。 如果系统的 API 级别低于该属性中指定的值，Android 系统将阻止用户安装应用。 您应该始终声明该属性              | YangDejie   |
 | Muted | 柔和(的) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 描述颜色不用低调 | ReturnHttp402 |
-
+|module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
