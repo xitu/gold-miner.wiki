@@ -99,7 +99,7 @@
 | assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
-
+|ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
 ### B
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
