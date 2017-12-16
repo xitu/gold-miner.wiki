@@ -96,6 +96,7 @@
 |-----|-----|-----|-------|-------|
 | Cloud Storage | 云存储 |[原文链接](https://firebase.google.cn/docs/auth/#how_does_it_work)|  | jianhui1012 |
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
+| Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | Widely used in textbooks and blog posts. | SumiMakito | 
 
 
 ### D
