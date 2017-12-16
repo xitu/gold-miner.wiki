@@ -178,6 +178,8 @@
 | GC | 垃圾回收 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | GCC  | GCC  | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
+| Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
+|Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 ### H
 
@@ -363,6 +365,7 @@
 |-----|-----|-----|-------|-------|
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
+|Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
