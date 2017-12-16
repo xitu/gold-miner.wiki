@@ -137,7 +137,7 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
-| Choose a good package name | 选择一个好的包名 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 读起来更加顺口、易懂| silencezwm |
+
 
 ### D
 
@@ -291,6 +291,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | packaging libraries | 打包库文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “打包”更通用、更易理解，而且“封装”常用于表示 Java 中的英文术语 encapsulation | Cielsk |
+| Picasso | Picasso | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) | This is a well-known library. Keep English name | xurui1995 |
 | platform | 平台 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) |  | xiaosongfu |
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
