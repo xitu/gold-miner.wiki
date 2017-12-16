@@ -256,6 +256,7 @@
 |-----|-----|-----|-------|-------|
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
 | out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 
 ### P
 
