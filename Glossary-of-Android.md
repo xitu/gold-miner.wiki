@@ -244,8 +244,10 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of  小部件 and 微件。 | Fred |
+| Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
+| Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
+
 
 ### X
 
