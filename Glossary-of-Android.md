@@ -288,7 +288,7 @@
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
-| support library | 英文原文或支持库 | [原文链接](https://developer.android.google.cn/training/material/drawables.html）| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
+| support library | 英文原文或支持库 | [原文链接](https://developer.android.google.cn/training/material/drawables.html| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
 
 ### T
@@ -298,7 +298,7 @@
 | targetSdkVersion             | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。              | YangDejie   |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
 | Threshold | 阈值 | - | 令对象发生某种变化所需的某种条件的值，「阈」读音“yù”，「阀值」为常见错误写法。| SumiMakito |
-| tinting | 着色器 | [原文链接](https://developer.android.google.cn/design/material/index.html） | 通用术语 | ReturnHttp402 |
+| tinting | 着色器 | [原文链接](https://developer.android.google.cn/design/material/index.html）| 通用术语 | ReturnHttp402 |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 
 ### U
