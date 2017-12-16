@@ -165,8 +165,6 @@
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 |file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
-| Firebase  | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-| Firebase Analytics | Firebase Analytics |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 ### G
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -290,6 +288,7 @@
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | 直译。表示应用程序运行中的一个时期。The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
+| RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
 
 ### S
 
