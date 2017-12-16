@@ -151,6 +151,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications)| | yazhi1992 |
+| native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
 
 ### O
 
