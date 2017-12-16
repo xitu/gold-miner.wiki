@@ -165,6 +165,8 @@
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 |file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
+| Firebase  | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| Firebase Analytics | Firebase Analytics |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 ### G
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
