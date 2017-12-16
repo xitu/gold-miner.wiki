@@ -150,7 +150,7 @@
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
-| DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) |This is a well-known library. Keep English name  | xurui1995 |
+| DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
@@ -191,9 +191,9 @@
 |-----|-----|-----|-------|-------|
 | GC | 垃圾回收 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | GCC  | GCC  | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
-| GcmNetworkManager | GCM网络管理器 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) |  | xurui1995 |
+| GcmNetworkManager | GCM网络管理器 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
-| Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) |This is a well-known library. Keep English name  | xurui1995 |
+| Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
@@ -297,7 +297,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | packaging libraries | 打包库文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “打包”更通用、更易理解，而且“封装”常用于表示 Java 中的英文术语 encapsulation | Cielsk |
-| Picasso | Picasso | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) | This is a well-known library. Keep English name | xurui1995 |
+| Picasso | Picasso | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known library. Keep English name | xurui1995 |
 | platform | 平台 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) |  | xiaosongfu |
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
@@ -341,7 +341,7 @@
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segmen”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen
-| SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions-connectivity.html) | This is a well-known term. Keep English name. | xurui1995 |
+| SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
 | Signing | 签名 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 译文中多处Singing/sign被翻译为签署，签名更符合中文阅读习惯 | lifangwang |
 | Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可| may7be
 | signing key | 签名秘钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | freedomofme |
