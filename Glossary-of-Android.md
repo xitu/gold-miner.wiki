@@ -102,7 +102,7 @@
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
-| author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | 英文名 |
+| author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 
 ### B
 
@@ -183,7 +183,7 @@
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
-| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| 英文名 |
+| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
 
 ### G
 
