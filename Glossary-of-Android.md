@@ -64,6 +64,7 @@
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
+| Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API. | SumiMakito
 
 
 ### B
