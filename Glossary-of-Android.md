@@ -218,7 +218,7 @@
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
-| Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
+| Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | 直译。表示应用程序运行中的一个时期。The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 
 ### S
