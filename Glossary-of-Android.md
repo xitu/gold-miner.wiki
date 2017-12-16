@@ -81,7 +81,7 @@
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
-|Android App|Android App/Android应用|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。|chenjerry18|
+|Android App|Android App|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。|chenjerry18|
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -310,6 +310,7 @@
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
 | RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
+| RemoteInput | 远程输入| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
 ### S
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
