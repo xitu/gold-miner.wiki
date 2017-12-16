@@ -191,6 +191,7 @@
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
+| ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | 原文译为「非锁定」，但个人认为此处直译为「非阻塞」较好。在许多编程语言的文档中也可找到此用法。It has been translated into “非锁定,” however, another translation found in Chinese documentations is “非阻塞.”  | SumiMakito |
