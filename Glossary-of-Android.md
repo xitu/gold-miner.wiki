@@ -82,6 +82,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
+| Cloud Storage | 云存储 |[原文链接](https://firebase.google.cn/docs/auth/#how_does_it_work)|  | jianhui1012 |
 
 ### D
 
