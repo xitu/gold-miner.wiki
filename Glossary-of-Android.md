@@ -193,6 +193,7 @@
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html)| | yazhi1992 |
 | signing key | 签名秘钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | freedomofme |
 | spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | |SumiMakito|
+| Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 
 ### T
 
