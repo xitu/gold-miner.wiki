@@ -301,6 +301,7 @@
 | view properties              | 视图属性  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
+| Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 
 ### W
 
