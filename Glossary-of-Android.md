@@ -110,7 +110,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| Heads-up notification | 浮动通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications)| | yazhi1992 |
 
 ### I
 
