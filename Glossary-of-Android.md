@@ -233,7 +233,7 @@
 |module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
-| Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |Android7.0支持多窗口| |alicemmm|
+| Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
