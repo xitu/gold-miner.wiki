@@ -81,10 +81,8 @@
 | Ahead-of-time (AOT) compilation | 预先 (AOT) 编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
-|Android App|Android App|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。|chenjerry18|
-| Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
+|Android App Template|Android App 模版|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
-| Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
@@ -100,7 +98,6 @@
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 术语未被翻译，根据内容认为可译为「助手 API」，也表达了该 API 的作用。This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API.  | SumiMakito |
 | assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
-|AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
@@ -204,8 +201,6 @@
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
 | include  | 包含 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | “包括” 的译法错误，应与后文译法 “包含” 统一 | Cielsk |
-|input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
-|instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | iterate | 迭代 | https://developer.android.google.cn/studio/features.html | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
@@ -231,6 +226,7 @@
 |-----|-----|-----|-------|-------|
 | landroid | landroid | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
+|Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | LinearLayout | 线性布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/LinearLayout.html) |  | yazhi1992 |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
@@ -310,7 +306,6 @@
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
 | RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
-| RemoteInput | 远程输入| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
 ### S
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
