@@ -101,6 +101,7 @@
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
+|AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 ### B
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
