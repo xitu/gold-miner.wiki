@@ -186,6 +186,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
+| Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 
 ### S
