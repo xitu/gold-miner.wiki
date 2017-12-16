@@ -76,6 +76,7 @@
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
+| APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APK means "安卓安装包" in Chinease, there is no need to translate it into Chinease. | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API. | SumiMakito |
@@ -114,7 +115,6 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
-| floating toolbar | 浮动工具栏 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 | flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | "流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 
