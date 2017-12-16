@@ -181,6 +181,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+|resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | | |[ ]( )| | |
 
 ### S
