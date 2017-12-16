@@ -154,7 +154,7 @@
 |-----|-----|-----|-------|-------|
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications)| | yazhi1992 |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
-| Native Development Kit| Native开发工具包 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| Native才可以说明是原生的内容 | sahadev |
+| native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 
 
 ### O
