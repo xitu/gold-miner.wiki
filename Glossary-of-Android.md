@@ -237,7 +237,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
+| Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 
 ### U
 
