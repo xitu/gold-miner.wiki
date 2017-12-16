@@ -194,7 +194,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| packaging libraries | 打包库文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | "打包" is more general and understandable, and "封装" usually implies "encapsulation" for Chinese java programmers. | Cielsk |
+| packaging libraries | 打包库文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) | “打包”更通用、更易理解，而且“封装”常用于表示 Java 中的英文术语 encapsulation | Cielsk |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 
 ### Q
