@@ -156,7 +156,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) | 指 Android 4.4 | SouthernBox |
 
 ### L
 
