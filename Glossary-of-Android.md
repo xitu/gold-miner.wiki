@@ -132,6 +132,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
+| loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 
 ### M
 
