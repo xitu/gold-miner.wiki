@@ -21,7 +21,7 @@
 
 下图为任务列表的截图：
 
-![](https://user-gold-cdn.xitu.io/2017/12/16/1605e0c57020f988?w=730&h=395&f=png&s=-1)
+![](https://i.loli.net/2017/12/16/5a34cbde41a91.jpg)
 
 
 ## 如何抓虫
@@ -30,13 +30,13 @@
 2. 将你负责页面的内容进行中英文比对（页面最下方可以切换语），找到术语翻译不恰当的且适合添加到 Glossary 的，并添加到 Glossary 中；
 3. 本次活动为从零建立 Glossary，所以除了你负责的页面，你还可以在其他地方或者根据工作中的知识，进行 Glossary 填写。
 
-![](https://user-gold-cdn.xitu.io/2017/12/16/1605e2f54e65221e?w=1001&h=340&f=png&s=-1)
+![](https://i.loli.net/2017/12/16/5a34cc00d391c.jpg)
 
 ## 如何校对
 
 当我发现别人提交到 Glossary 的内容有问题，点击这里：[Android文档抓虫校对](https://github.com/xitu/gold-miner/issues/new?title=Android文档抓虫校对&body=-%20哪一项：这里填写该项的英文%0A-%20问题描述：%0A-%20怎样是正确的：)，通过提交 Issue 的形式指出问题并改正，成功改正后，本条贡献度归校对者。
 
-![](https://user-gold-cdn.xitu.io/2017/12/16/1605e2c5e2fb4a86?w=796&h=415&f=png&s=-1)
+![](https://i.loli.net/2017/12/16/5a34cc1386c0f.jpg)
 
 ## 任务注意事项
 
