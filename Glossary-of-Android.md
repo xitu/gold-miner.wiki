@@ -320,6 +320,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| XML             | XML  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    可扩展标记语言，标准通用标记语言的子集，是一种用于标记电子文件使其具有结构性的标记语言。     | YangDejie   |
 | | |[ ]( )| | |
 
 ### Y
