@@ -176,6 +176,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Dalvik | Dalvik | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | This is a well-known term. Keep English name. | yazhi1992 |
+| dashboards | 信息中心 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 字面含义"仪表板",这里指Android文档中的信息中心页面 | xurui1995 |
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
@@ -376,7 +377,6 @@
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt static library  | 预构建静态库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | pre-installed | 预装 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| presentation | 演讲| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | presentation只有“演讲”，没有“文稿”之意 | shawnlinboy |
 | printing framework | 打印框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入 | SouthernBox |
 | print manager | 打印管理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入了打印框架 | SouthernBox |
 | print services | 打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
