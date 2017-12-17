@@ -161,6 +161,7 @@
 |Configuration|配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Context | 上下文 | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 目前较为流行的译名，与语用学中存在的「上下文」概念类似，可近似理解为与「环境变量」通概念的术语。| SumiMakito |
+| Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | compatibility |兼容性 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | | xiaoyusilen |
