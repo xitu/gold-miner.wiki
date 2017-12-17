@@ -186,6 +186,7 @@
 | dashboards | 信息中心 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 字面含义"仪表板",这里指Android文档中的信息中心页面 | xurui1995 |
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
+| Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
@@ -251,7 +252,9 @@
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Google Cardboard | Google Cardboard |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实头戴式显示器，专用术语，不必翻译 | the4thDusk |
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
+| Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
