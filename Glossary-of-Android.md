@@ -236,6 +236,8 @@
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|Instant Run| 即时运行|[原文链接](https://developer.android.google.cn/studio/run/index.html)|这是一种运行机制,应该翻译成即时运行机制更好一点|YoungKaka|
+
 ### J
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
