@@ -399,6 +399,7 @@
 | notification channel group | 通知频道组 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#CreateChannelGroup) | 在一个APP中，可以通过“通知频道组”去管理同一类别的“通知频道”。 | corresponding |
 | NotificationCompat | 通知开发组件(兼容旧版本) |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Design) | 支持API level 4 及其以后的版本 | corresponding |
 | Notification listener | 通知监听器 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | | xiaoyusilen |
+| Notification Stacks | 通知堆 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | 在Android Wear中，APP收到许多条同类型的通知后，会显示成一条“通知堆”。 | corresponding |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | 原文译为「非锁定」，但个人认为此处直译为「非阻塞」较好。在许多编程语言的文档中也可找到此用法。It has been translated into “非锁定,” however, another translation found in Chinese documentations is “非阻塞.”  | SumiMakito |
 | Navigation control(s) | 导航控件 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | 设计相关| Vivienmm |
 | Navigation drawer | 抽屉式导航栏 | [原文链接](https://developer.android.com/training/implementing-navigation/nav-drawer.html) | 指隐藏于屏幕边缘（左或右）用来显示导航项目的容器，按原文及其展开折叠效果译为「抽屉式导航栏」。| SumiMakito |
