@@ -120,6 +120,7 @@
 |breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
+| bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
