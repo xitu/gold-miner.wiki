@@ -221,6 +221,7 @@
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
+| events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 
 ### F
 
