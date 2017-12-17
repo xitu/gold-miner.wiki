@@ -203,7 +203,6 @@
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | devices | 设备 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“设备实例”，修改为更具有普适性的说法  | fredzzt |
-| DEX | DEX | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Dalvik Executable,Dalvik虚拟机可执行文件 | lifangwang |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
@@ -316,6 +315,8 @@
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
 | JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
 ### K
+| JNI | JNI是Java Native Interface的缩写，它提供了若干的API实现了Java和其他语言的通信（主要是C&C++） | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html |  | xiaohaibin |
+### K
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
@@ -386,7 +387,7 @@
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
-| notification badge | 通知概要标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Badges) | 在Android8.0后，可以通过长按APP图标，显示这个APP未读通知的概要信息。 | corresponding |
+| notification badge | 通知标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Badges) | 显示在APP图标右上角，显示这个APP未读或者未处理的通知数。 | corresponding |
 | Notification channel | 通知频道 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ManageChannels) | 开发者可以通过“通知频道”设置“通知”的通知重要性、声音、震动等信息。 | corresponding |
 | notification channel group | 通知频道组 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#CreateChannelGroup) | 在一个APP中，可以通过“通知频道组”去管理同一类别的“通知频道”。 | corresponding |
 | NotificationCompat | 通知开发组件(兼容旧版本) |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Design) | 支持API level 4 及其以后的版本 | corresponding |
@@ -546,6 +547,7 @@
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 |ViewModel|视图模型|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。| SumiMakito|
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
+| Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 
 ### W
