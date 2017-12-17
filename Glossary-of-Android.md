@@ -345,6 +345,7 @@
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
+| Notification listener | 通知监听器 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | | xiaoyusilen |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | 原文译为「非锁定」，但个人认为此处直译为「非阻塞」较好。在许多编程语言的文档中也可找到此用法。It has been translated into “非锁定,” however, another translation found in Chinese documentations is “非阻塞.”  | SumiMakito |
 | Navigation control(s) | 导航控件 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | 设计相关| Vivienmm |
 | Navigation drawer | 抽屉式导航栏 | [原文链接](https://developer.android.com/training/implementing-navigation/nav-drawer.html) | 指隐藏于屏幕边缘（左或右）用来显示导航项目的容器，按原文及其展开折叠效果译为「抽屉式导航栏」。| SumiMakito |
