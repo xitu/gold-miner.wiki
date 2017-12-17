@@ -133,6 +133,7 @@
 | Bootloader | 启动引导程序 | [原文链接](https://source.android.com/setup/running) | Android 系统内核运行之前运行的一段小程序。 通过这段程序，可以初始化硬件设备、建立内存空间的映射图等。| SumiMakito |
 | breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
+| Broadcast Limitations | 广播限制 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html)|  | xiaoyusilen |
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
