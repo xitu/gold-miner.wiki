@@ -300,6 +300,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| object file | 目标文件 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
 | OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
