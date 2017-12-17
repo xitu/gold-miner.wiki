@@ -260,6 +260,7 @@
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Instant Run| 即时运行|[原文链接](https://developer.android.google.cn/studio/run/index.html)|这是一种运行机制,应该翻译成即时运行机制更好一点|YoungKaka|
+| IPC | 进程间通信 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Interprocess communication 进程间通信，是 Android 中为不同进程间通信提供的方案。|SumiMakito|
 
 ### J
 
