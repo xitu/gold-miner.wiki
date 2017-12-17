@@ -84,6 +84,7 @@
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 |Android App|Android App/Android应用|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。|chenjerry18|
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
+|Android Emulator| 安卓模拟器|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -107,7 +108,7 @@
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
 | author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
-|Android Emulator| 安卓模拟器|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+
 
 ### B
 
