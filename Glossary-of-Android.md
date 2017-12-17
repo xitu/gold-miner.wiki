@@ -194,7 +194,6 @@
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
-| DEX | DEX | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Dalvik Executable,Dalvik虚拟机可执行文件 | lifangwang |
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
@@ -204,6 +203,7 @@
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | devices | 设备 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“设备实例”，修改为更具有普适性的说法  | fredzzt |
+| DEX | DEX | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Dalvik Executable,Dalvik虚拟机可执行文件 | lifangwang |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
