@@ -352,6 +352,7 @@
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
+| native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
