@@ -192,6 +192,7 @@
 | easier | 更容易| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 不宜翻译为轻松 | yanqiangmiffy|
 | elapse| 结束| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 未翻译出 | yanqiangmiffy|
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| evaluate | 求值 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 此处是对函数进行求值，而非对函数进行估值 | Cielsk |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
