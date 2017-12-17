@@ -494,8 +494,8 @@
 |-----|-----|-----|-------|-------|
 | Zlib | Zlib | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 
-### #
+### ``#``
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| 5-way D-pad  | 5-way D-pad  | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) |  |xurui1995|
+| 5-way D-pad  | 五向键  | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) |  |xurui1995|
