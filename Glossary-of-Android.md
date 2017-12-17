@@ -326,7 +326,6 @@
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
-| NDK | NDK | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html) | native development kit 的缩写，无需翻译，保持原文 | Cielsk |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -402,11 +401,11 @@
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Select Deployment Target| 选择部署目标|[原文链接](https://developer.android.google.cn/studio/run/index.html)|选择部署目设备更好一些,应该毕竟是运行在Android设备中去|YoungKaka|
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
+| SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segmen”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
 | sensor batching | 传感器批处理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen
-|  shared libraries  | 共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#over) |  | Cielsk |
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
