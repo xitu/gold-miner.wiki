@@ -195,6 +195,7 @@
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
+| DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
@@ -523,7 +524,6 @@
 | Tablet | 平板电脑 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | Tango | Tango |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 直译是“探戈舞”，但这里指的是谷歌的增强现实技术，因此保留英文 | the4thDusk |
 | targetSdkVersion | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。              | YangDejie   |
-| taskAffinity | Activity任务栈的标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | 相同的taskAffinity的Activity放置在同一个Activity task中。 | corresponding |
 | TaskStackBuilder | 通知的页面队栈管理者 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#DirectEntry) | 点击通知栏中的通知会直接跳转到对应的APP的某个界面，可以通过设置TaskStackBuilder指定之后返回的页面。 | corresponding |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
 | thin archive | 瘦存档 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
