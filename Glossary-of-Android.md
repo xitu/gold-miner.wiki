@@ -273,6 +273,8 @@
 | Handler  | handler |||huanglizhuo|
 |HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
 |Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
+|hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+
 ### I
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
