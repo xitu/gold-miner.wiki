@@ -269,7 +269,8 @@
 | implicit Intent | 隐式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
-| include  | 包含 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | “包括” 的译法错误，应与后文译法 “包含” 统一 | Cielsk |
+| include  | 导入 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 指 “将库文件内容载入到当前文件中”，意译为 “导入” 比原文的 “包括”、“包含” 更贴切 | Cielsk |
+| include search path | include 搜索路径 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 此处 “include” 特指 Android.mk 脚本中的 include 命令，保留英文为好 | Cielsk |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
