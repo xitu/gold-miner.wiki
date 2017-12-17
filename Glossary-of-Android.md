@@ -147,7 +147,6 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| call| 调用| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | call在此处不应该翻译为call，翻译为“调用”（函数）比较合适  | yanqiangmiffy|
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
 | change| 变化| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | change不应该翻译为变更，变更多指尺寸、大小、安排发生改变；此处改为“变化”更合适，多指产生新的状况  | yanqiangmiffy|
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
