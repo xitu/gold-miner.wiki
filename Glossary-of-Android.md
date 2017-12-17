@@ -95,10 +95,7 @@
 | Android TV | Android TV |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的电视应用平台，不必翻译 | the4thDusk |
 | Android Wear | Android Wear |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的智能手表应用平台，不必翻译 | the4thDusk |
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-|annotation|注解|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | ANR | 应用无响应 | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | “Application not responding”的缩写，多用于描述应用程序 UI 线程被阻塞时导致的用户界面无响应问题。 | SumiMakito |
-
-
 | API | API | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | Application Programming Interface 的简称，即应用程序接口，社区常用英文原文，无需翻译 | Cielsk |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hook | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
@@ -338,7 +335,7 @@
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
-| Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android平台中抓取日志的命令 | lifangwang |
+| Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
