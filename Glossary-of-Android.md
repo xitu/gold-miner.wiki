@@ -491,6 +491,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Tablet | 平板电脑 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
+| Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Tango | Tango |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 直译是“探戈舞”，但这里指的是谷歌的增强现实技术，因此保留英文 | the4thDusk |
 | targetSdkVersion | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。              | YangDejie   |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
