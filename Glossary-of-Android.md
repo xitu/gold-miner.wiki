@@ -79,6 +79,7 @@
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
+| Activity Manager | 活动管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
 | ADB | 安卓调试工具 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. | LiJiahaoCoder |
