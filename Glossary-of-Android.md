@@ -219,6 +219,8 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 |Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
+| Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
+| Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
 | Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
 | flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
