@@ -456,6 +456,7 @@
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| signature permission | 签名权限 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | Signing | 签名 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 译文中多处Singing/sign被翻译为签署，签名更符合中文阅读习惯 | lifangwang |
 | Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可| may7be
 | signing key | 签名秘钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | freedomofme |
