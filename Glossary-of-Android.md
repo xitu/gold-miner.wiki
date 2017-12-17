@@ -163,6 +163,7 @@
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|cold swap| 冷插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | compiler | 编译器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) |  | Cielsk |
