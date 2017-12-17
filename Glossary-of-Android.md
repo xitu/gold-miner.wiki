@@ -146,6 +146,7 @@
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+|Build Variants| 构建不同版本 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)||wzasd|
 
 ### C
 
