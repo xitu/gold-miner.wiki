@@ -150,6 +150,7 @@
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build Variants| 构建不同版本 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)||wzasd|
+| Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
 
 ### C
 
