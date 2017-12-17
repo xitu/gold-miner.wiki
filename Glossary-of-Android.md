@@ -90,6 +90,7 @@
 |Android Emulator| 安卓模拟器|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
+| Android Studio | Android Studio |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 目前最常用的安卓应用集成开发工具之一，不必翻译 | the4thDusk |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | ANR | 应用无响应 | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | “Application not responding”的缩写，多用于描述应用程序 UI 线程被阻塞时导致的用户界面无响应问题。 | SumiMakito |
