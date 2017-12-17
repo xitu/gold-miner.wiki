@@ -165,6 +165,7 @@
 |-----|-----|-----|-------|-------|
 | Dalvik | Dalvik | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | This is a well-known term. Keep English name. | yazhi1992 |
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
+| debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
