@@ -209,6 +209,7 @@
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 ### H
 
