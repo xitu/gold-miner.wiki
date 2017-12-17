@@ -471,7 +471,6 @@
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| user-friendly| 人性化 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | 设计相关 | Vivienmm|
 | | |[ ]( )| | |
 
 ### V
@@ -482,6 +481,7 @@
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|ViewPager | ViewPager | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|控件名,Layout manager that allows the user to flip left and right through pages of data|xurui1995|
 | view properties              | 视图属性  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 |ViewModel|视图模型|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。| SumiMakito|
