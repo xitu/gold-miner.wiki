@@ -179,7 +179,7 @@
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
-| development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
+| development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
@@ -313,6 +313,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | makefile | makefile | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 专有名词，中文社区大都使用英文原文，无需翻译 | Cielsk |
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) | 这里的make,保持因为不变的好,而且中文的这里一整块都没有翻译 | YoungKaka|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
