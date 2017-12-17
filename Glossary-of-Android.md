@@ -474,6 +474,7 @@
 | Threshold | 阈值 | - | 令对象发生某种变化所需的某种条件的值，「阈」读音“yù”，「阀值」为常见错误写法。| SumiMakito |
 | tinting | 着色器 |[原文链接](https://developer.android.google.cn/design/material/index.html)| 通用术语 | ReturnHttp402 |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
+| TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
 
 ### U
 
