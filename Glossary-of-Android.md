@@ -419,6 +419,7 @@
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Step Counter | 计步器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，跟踪设备上一次重新启动以来的总步数 | SouthernBox |
 | Step Detector | 步测器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，根据分析加速度计，识别用户何时迈出步子 | SouthernBox |
 | storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
