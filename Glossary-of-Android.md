@@ -151,7 +151,7 @@
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
 | Chrome OS | Chrome操作系统 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | ChromeBook笔记本电脑运行的操作系统 |zhengtuqiang|
-| circular dependencies | 循环依赖 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
+| circular dependencies | 循环依赖 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应和 dependencies 的翻译 “依赖” 保持一致，而不应译为 “相依关系” | Cielsk |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 |Clean Project| 清理工程|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
