@@ -141,7 +141,7 @@
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 |Clean Project| 清理工程|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-| Client apps | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -288,9 +288,11 @@
 | linking | 链接 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 原文为 "关联" ，应与 “linker” 的译法 “链接器” 一致改为 “链接” | Cielsk |
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
+| local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
+| low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 
 ### M
 
@@ -345,7 +347,7 @@
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt static library  | 预构建静态库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | pre-installed | 预装 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| Printing framework | 打印框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入 | SouthernBox |
+| printing framework | 打印框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入 | SouthernBox |
 | print manager | 打印管理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入了打印框架 | SouthernBox |
 | print services | 打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
@@ -402,7 +404,7 @@
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| Storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
