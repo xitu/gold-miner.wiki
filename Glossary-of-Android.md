@@ -91,6 +91,7 @@
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | ANR | 应用无响应 | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | “Application not responding”的缩写，多用于描述应用程序 UI 线程被阻塞时导致的用户界面无响应问题。 | SumiMakito |
 | API | API | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | Application Programming Interface 的简称，即应用程序接口，社区常用英文原文，无需翻译 | Cielsk |
