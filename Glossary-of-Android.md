@@ -194,6 +194,7 @@
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | debug | debug | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | This is a well-known term. Keep English name. 翻译成别的什么，总是感觉怪怪的。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
+| DEX | DEX | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Dalvik Executable,Dalvik虚拟机可执行文件 | lifangwang |
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
@@ -314,8 +315,6 @@
 | Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
 | JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
-### K
-| JNI | JNI是Java Native Interface的缩写，它提供了若干的API实现了Java和其他语言的通信（主要是C&C++） | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html |  | xiaohaibin |
 ### K
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
