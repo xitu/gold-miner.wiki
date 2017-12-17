@@ -126,6 +126,7 @@
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+|Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 
 ### C
 
