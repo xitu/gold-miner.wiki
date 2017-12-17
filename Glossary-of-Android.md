@@ -561,7 +561,6 @@
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
 | work with | 使用|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)| work with：从事、与...一起工作，在此英翻译为使用，而不是调整 | yanqiangmiffy|
@@ -569,6 +568,7 @@
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
+
 ### X
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -589,7 +589,7 @@
 | zipalign | zipalign | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android SDK中包含的一个工具，用于对APK进行优化，将APK中未压缩的数据进行对齐处理  | lifangwang |
 | Zlib | Zlib | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 
-### ``#``
+### `#`
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
