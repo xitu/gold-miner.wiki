@@ -293,7 +293,7 @@
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
 | iterate | 迭代 | [原文链接](https://developer.android.google.cn/studio/features.html) | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
-|interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+|interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)|这里翻译成注释感觉不太好|YoungKaka|
 | interface elements | 界面元素| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
