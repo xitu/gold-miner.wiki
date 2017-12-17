@@ -364,6 +364,7 @@
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
+| RenderScript | 渲染脚本（也可不译） | [原文链接](https://developer.android.com/guide/topics/renderscript/compute.html) | 此处专有名词既可直译，也可直接使用。Android操作系统上的一套API。它基于异构计算思想，专门用于密集型计算。 | SumiMakito |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA
