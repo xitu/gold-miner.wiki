@@ -74,6 +74,7 @@
 |-----|-----|-----|-------|-------|
 | AAPT | 安卓资源打包工具 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 该工具在SDK的build-tools目录下,该工具可以查看,创建,更新ZIP格式的文档附件(zip, jar, apk),也可将资源文件编译成二进制文件 | LiJiahaoCoder |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+| Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
