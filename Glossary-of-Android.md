@@ -526,7 +526,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-|variant | 变体|[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| 这里总觉得变体无法理解,或者应该有更好的翻译| YoungKaka|
+|variant | 变体|[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| 这里总觉得变体无法理解,或者应该有更好的翻译 不同的版本?| YoungKaka|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
