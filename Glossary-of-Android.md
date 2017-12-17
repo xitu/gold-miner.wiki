@@ -433,6 +433,7 @@
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
 |  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
+| Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 ### Q
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -462,7 +463,7 @@
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
 | RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
 | RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
-| Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
+
 ### S
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
