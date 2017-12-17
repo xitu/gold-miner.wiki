@@ -229,7 +229,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| implementation | 安装 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html) | | createBean |
+| implementation | 安装 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html) |安装比强推更合适些 | createBean |
 | implicit Intent | 隐式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
