@@ -85,6 +85,7 @@
 |AIDL | Android 接口定义语言 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。|SumiMakito|
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 |Android App|Android App/Android应用|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。|chenjerry18|
+| Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 |Android Emulator| 安卓模拟器|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
@@ -100,7 +101,6 @@
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang |
-| application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
