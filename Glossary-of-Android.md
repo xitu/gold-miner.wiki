@@ -428,6 +428,7 @@
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
+| whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
 | work with | 使用|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)| work with：从事、与...一起工作，在此英翻译为使用，而不是调整 | yanqiangmiffy|
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
