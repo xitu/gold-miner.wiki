@@ -75,6 +75,7 @@
 | AAPT | 安卓资源打包工具 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 该工具在SDK的build-tools目录下,该工具可以查看,创建,更新ZIP格式的文档附件(zip, jar, apk),也可将资源文件编译成二进制文件 | LiJiahaoCoder |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
+| Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
@@ -124,8 +125,10 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | change| 变化| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | change不应该翻译为变更，变更多指尺寸、大小、安排发生改变；此处改为“变化”更合适，多指产生新的状况  | yanqiangmiffy|
+| Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| Client apps | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -157,6 +160,7 @@
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
+| Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 
 ### E
@@ -192,6 +196,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Gallery | 图库 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | GC | 垃圾回收 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | GCC  | GCC  | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | GcmNetworkManager | GCM网络管理器 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
@@ -199,6 +204,7 @@
 | Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
+| Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 ### H
 
@@ -293,9 +299,11 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
-| out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
+| out-of-memory | 内存溢出 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+
 ### P
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -307,6 +315,7 @@
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt static library  | 预构建静态库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
+| pre-installed | 预装 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | print manager | 打印管理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入了打印框架 | SouthernBox |
 | print services | 打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
@@ -317,7 +326,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| | |[ ]( )| | |
+| QuickOffice | QuickOffice | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌旗下移动办公软件 | SouthernBox |
 
 ### R
 
