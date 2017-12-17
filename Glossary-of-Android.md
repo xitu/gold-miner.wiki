@@ -91,7 +91,7 @@
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
-| API hooks | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
+| API hook | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
 | API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie   |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APK means "安卓安装包" in Chinease, there is no need to translate it into Chinease. | LiJiahaoCoder |
 | app bars             | 应用栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
