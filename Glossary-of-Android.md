@@ -585,6 +585,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| zipalign | zipalign | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android SDK中包含的一个工具，用于对APK进行优化，将APK中未压缩的数据进行对齐处理  | lifangwang |
 | Zlib | Zlib | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 
 ### ``#``
