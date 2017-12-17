@@ -421,7 +421,6 @@
 |-----|-----|-----|-------|-------|
 | UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
-
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | | |[ ]( )| | |
