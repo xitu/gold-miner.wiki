@@ -136,6 +136,7 @@
 | circular dependencies | 循环依赖 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+|Clean Project| 清理工程|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Client apps | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
