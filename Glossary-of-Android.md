@@ -526,7 +526,8 @@
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-
+| work profile   | 工作配置文件 |[原文链接](https://developer.android.google.cn/distribute/google-play/work.html)| 
+"profile" 在此处解释为“配置文件”更佳 |shawnlinboy|
 ### X
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
