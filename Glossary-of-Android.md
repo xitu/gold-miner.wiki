@@ -100,6 +100,7 @@
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| assembler | 汇编器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 可参考中文维基百科词条 [汇编语言#工具](https://zh.wikipedia.org/wiki/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80#%E5%B7%A5%E5%85%B7) | Cielsk |
 | Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
 | assets | 资源 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 翻译为资源比较合适 | ReturnHttp402 |
