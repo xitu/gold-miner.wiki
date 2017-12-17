@@ -331,6 +331,7 @@
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
+| Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android平台中抓取日志的命令 | lifangwang |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
