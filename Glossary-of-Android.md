@@ -117,15 +117,16 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | background thread | 后台线程 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为背景线程 | ReturnHttp402 |
+| banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
-| bluetooth  | 蓝牙 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
-|breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-| broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
+|best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 |between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
 | bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
+| bluetooth  | 蓝牙 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
+| Bootloader | 启动引导程序 | [原文链接](https://source.android.com/setup/running) | Android 系统内核运行之前运行的一段小程序。 通过这段程序，可以初始化硬件设备、建立内存空间的映射图等。| SumiMakito |
+| breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
-|best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-| banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 
