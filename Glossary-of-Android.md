@@ -360,6 +360,7 @@
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segmen”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen
+| shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Signing | 签名 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 译文中多处Singing/sign被翻译为签署，签名更符合中文阅读习惯 | lifangwang |
