@@ -442,6 +442,7 @@
 | Thread-safe | 线程安全（的） | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | 形容词，用于形容一段代码或一个函数在多进程调用时可以正确处理逻辑、锁及变量关系。| SumiMakito |
 | Threshold | 阈值 | - | 令对象发生某种变化所需的某种条件的值，「阈」读音“yù”，「阀值」为常见错误写法。| SumiMakito |
 | tinting | 着色器 |[原文链接](https://developer.android.google.cn/design/material/index.html)| 通用术语 | ReturnHttp402 |
+| toolchain | 工具链 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 
 ### U
