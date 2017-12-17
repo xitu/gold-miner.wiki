@@ -304,6 +304,7 @@
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
 | Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
+| JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
 ### K
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
