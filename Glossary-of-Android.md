@@ -385,6 +385,7 @@
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
+| notification badge | 通知标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Badges) | 显示在APP图标右上角，显示这个APP未读或者未处理的通知数。 | corresponding |
 | Notification channel | 通知频道 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ManageChannels) | 开发者可以通过“通知频道”设置“通知”的通知重要性、声音、震动等信息。 | corresponding |
 | notification channel group | 通知频道组 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#CreateChannelGroup) | 在一个APP中，可以通过“通知频道组”去管理同一类别的“通知频道”。 | corresponding |
 | NotificationCompat | 通知开发组件(兼容旧版本) |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Design) | 支持API level 4 及其以后的版本 | corresponding |
