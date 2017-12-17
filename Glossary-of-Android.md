@@ -345,6 +345,7 @@
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
+| Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 |zhengtuqiang|
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
