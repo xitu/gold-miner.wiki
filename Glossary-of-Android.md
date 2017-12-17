@@ -328,6 +328,7 @@
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| link format | 符合格式要求的链接 | [原文链接](https://developer.android.google.cn/distribute/marketing-tools/linking-to-google-play.html) | 原文想表达的是“符合格式要求的链接” |  shawnlinboy |
 
 ### M
 
