@@ -448,8 +448,8 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
-| screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 获取当前屏幕截图  | lifangwang |
-| screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 录制当前屏幕 | lifangwang |
+| screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
+| screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
 | SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
 | SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | YangDejie   |
 | SDK Platform             | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件              | YangDejie   |
