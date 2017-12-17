@@ -478,6 +478,7 @@
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+|static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Step Counter | 计步器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，跟踪设备上一次重新启动以来的总步数 | SouthernBox |
 | Step Detector | 步测器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，根据分析加速度计，识别用户何时迈出步子 | SouthernBox |
