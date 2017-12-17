@@ -73,6 +73,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | AAPT | 安卓资源打包工具 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 该工具在SDK的build-tools目录下,该工具可以查看,创建,更新ZIP格式的文档附件(zip, jar, apk),也可将资源文件编译成二进制文件 | LiJiahaoCoder |
+| AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
@@ -352,8 +353,8 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | Make | Make | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 特定的工具名，无需翻译 | Cielsk |
+| macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | makefile | makefile | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 专有名词，中文社区大都使用英文原文，无需翻译 | Cielsk |
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) | 这里的make,保持因为不变的好,而且中文的这里一整块都没有翻译 | YoungKaka|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
@@ -553,6 +554,7 @@
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
 | work with | 使用|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)| work with：从事、与...一起工作，在此英翻译为使用，而不是调整 | yanqiangmiffy|
