@@ -338,6 +338,8 @@
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
 | Log | Log | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Log是Android中提供输出日志功能的工具类 | lifangwang |
+| Log Level | 日志等级 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log进行日志输出时，可以指定日志的等级,包括Verbose/Debug/Info/Warn/Error | lifangwang |
+| Log Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
@@ -496,7 +498,6 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Tablet | 平板电脑 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
-| Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Tango | Tango |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 直译是“探戈舞”，但这里指的是谷歌的增强现实技术，因此保留英文 | the4thDusk |
 | targetSdkVersion | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。              | YangDejie   |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
