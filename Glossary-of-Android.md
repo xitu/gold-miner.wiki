@@ -281,8 +281,8 @@
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
-|file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
 |Framelayout|帧布局|[原文链接](https://developer.android.com/reference/android/widget/FrameLayout.html)|  |huanglizhuo|
+|file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
@@ -323,13 +323,13 @@
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
 | Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
 |hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| Handler  | handler |||huanglizhuo|
+|HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
+|Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
-| Handler  | handler |||huanglizhuo|
-|HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
-|Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
 
@@ -364,9 +364,9 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Java Native Interface | Java Native Interface |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
+| Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 | JIT | 即时编译 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
-| Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
 | JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
 | JNI | JNI 是 Java Native Interface 的缩写，它提供了若干的 API 实现了 Java 和其他语言的通信（主要是 C&C++） | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  | xiaohaibin |
