@@ -520,7 +520,8 @@
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
 |Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
-|  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
+| picture-in-picture |  画中画 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 
+Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 ### Q
