@@ -94,7 +94,7 @@
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-| Android Instrumented Tests | Android Instrumented Tests | | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
+| Android Instrumented Tests | Android Instrumented Tests | [原文链接](https://developer.android.google.cn/studio/test/index.html) | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Android Studio | Android Studio |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 目前最常用的安卓应用集成开发工具之一，不必翻译 | the4thDusk |
