@@ -209,6 +209,7 @@
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
+| determine | 决定| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 不应翻译为“查看”，此处为“决定”的意思 |yanqiangmiffy|
 | Developer options | 开发者选项 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) |  | LiJiahaoCoder |
 | development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
