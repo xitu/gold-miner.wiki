@@ -383,6 +383,7 @@
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) | 这里的make,保持因为不变的好,而且中文的这里一整块都没有翻译 | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | memory management  | 内存管理| [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |   | xiaoyusilen|
+| Memory Monitor  | 内存管理| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  Memory Monitor 是Android Studio 提供的性能分析工具之一,保持英文 | xurui1995|
 | Memory Profiler | 内存分析器 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android性能分析器的一种，用于分析应用的内存使用情况 | lifangwang |
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
 | messaging app(s) | 通讯应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
