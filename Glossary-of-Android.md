@@ -495,6 +495,7 @@
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | Native Development Kit | Native Development Kit |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
+| native support   |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
