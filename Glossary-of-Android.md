@@ -455,6 +455,8 @@
 | macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | makefile | makefile | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 专有名词，中文社区大都使用英文原文，无需翻译 | Cielsk |
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
+| Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
+| managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
@@ -479,8 +481,6 @@
 | Multisample      |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
 | Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 |zhengtuqiang|
-| Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
-| managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
 | Multi-locale Support | 多语言支持| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在允许用户在“设置”中选择多个区域设置，以更好地支持双语使用情况。 |alicemmm|
