@@ -536,6 +536,7 @@
 Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
+|publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
 ### Q
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
