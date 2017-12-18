@@ -192,6 +192,7 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
+| CPU | CPU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 常见名词，不译 | Cielsk |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
