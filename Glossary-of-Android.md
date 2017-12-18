@@ -484,6 +484,7 @@
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| non-secure screen content           |  非安全屏幕内容 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | notification badge | 通知标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Badges) | 显示在APP图标右上角，表示这个APP有未读或未处理信息。 | corresponding |
 | Notification channel | 通知频道 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ManageChannels) | 开发者可以通过“通知频道”设置“通知”的通知重要性、声音、震动等信息。 | corresponding |
