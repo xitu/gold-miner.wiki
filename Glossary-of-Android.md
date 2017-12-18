@@ -211,6 +211,7 @@
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
+| detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
 | determine | 决定| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 不应翻译为“查看”，此处为“决定”的意思 |yanqiangmiffy|
 | Developer options | 开发者选项 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) |  | LiJiahaoCoder |
 | development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
@@ -221,6 +222,7 @@
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| distributed as | 发布 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |distribut 确实有“分发、分配”的意思，但是这里翻译应该为“发布”的意思| yanqiangmiffy |
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
@@ -572,6 +574,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| UI logic | UI逻辑 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |UI不应该翻译为“布局”，此处直译即可| yanqiangmiffy |
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
