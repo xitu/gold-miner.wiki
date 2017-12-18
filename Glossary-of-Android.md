@@ -226,6 +226,7 @@
 | device requirements | 设备的必备条件 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 原文翻译为“设备要求”，应该更加具体一些，设备的必备条件  | wzasd |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | devices | 设备 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“设备实例”，修改为更具有普适性的说法  | fredzzt |
+| Device type | 设备类型 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是手机、平板、电视等不同的设备类型  | Ryan Ducrohet |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
