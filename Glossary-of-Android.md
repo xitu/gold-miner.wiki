@@ -423,6 +423,7 @@
 | Log Level | 日志等级 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log进行日志输出时，可以指定日志的等级,包括Verbose/Debug/Info/Warn/Error | lifangwang |
 | Log Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
+| logical break             |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
