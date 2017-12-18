@@ -292,7 +292,7 @@
 | Google Cardboard | Google Cardboard |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实头戴式显示器，专用术语，不必翻译 | the4thDusk |
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
 | Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
-| GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
+| GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
 | Groovy | Groovy | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Groovy是一种基于JVM（Java虚拟机）的敏捷开发语言;Groovy 代码能够与 Java 代码很好地结合，也能用于扩展现有代码  | lifangwang |
