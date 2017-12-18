@@ -459,6 +459,7 @@
 | platform | 平台 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) |  | xiaosongfu |
 | Playback | 回放/播放 | [原文链接](https://developer.android.com/reference/android/media/session/PlaybackState.html) | 与媒体操作相关的文档中有所出现，此处「回放」是指从某种已存在的、记录的来源进行播放，也即「播放」，英文中使用“playback”而非“play”意在防止与“play”所带有的「玩、玩耍」之意相混淆。 | SumiMakito |
 | pluggable components | 可插拔组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| plugin | 插件 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | Prebuilt Libraries | 预构建库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
