@@ -422,6 +422,7 @@
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
+| Lock screen notification          |  锁定屏幕通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Log | Log | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Log是Android中提供输出日志功能的工具类 | lifangwang |
 | Log Level | 日志等级 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log进行日志输出时，可以指定日志的等级,包括Verbose/Debug/Info/Warn/Error | lifangwang |
 | Log Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
