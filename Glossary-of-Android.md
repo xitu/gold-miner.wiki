@@ -457,7 +457,6 @@
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
 | My Downloads | 我的下载 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：My Downloads。但是这里指的是：安卓系统程序中的“我的下载” | silencezwm |
 | Multi-locale Support | 多语言支持| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在允许用户在“设置”中选择多个区域设置，以更好地支持双语使用情况。 |alicemmm|
-|method | 方法|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|method字面应翻译为“方法"|Imissyou1314|
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
