@@ -168,7 +168,6 @@
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
 | Chrome OS | Chrome操作系统 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | ChromeBook笔记本电脑运行的操作系统 |zhengtuqiang|
 | circular dependencies | 循环依赖 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应和 dependencies 的翻译 “依赖” 保持一致，而不应译为 “相依关系” | Cielsk |
-| circular reveal | 圆形揭露 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 现有的中文文档译为“循环显示”，不符合原文的意思，指的是一种通过圆形展开和收缩显示视图的动画行为 | yuzhicong |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
@@ -609,6 +608,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
+| WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
