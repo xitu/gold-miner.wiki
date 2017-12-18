@@ -327,7 +327,7 @@
 |instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | IPC | 进程间通信 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Interprocess communication 进程间通信，是 Android 中为不同进程间通信提供的方案。|SumiMakito|
-
+|Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成设备|caiyongji|
 ### J
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
