@@ -664,6 +664,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | user's experience | 用户体验 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Unpublish | 取消发布 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 取消发布 | Danny Lau |
 
 ### V
 
