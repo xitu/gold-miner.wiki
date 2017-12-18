@@ -580,7 +580,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-|variant | 变体|[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| | YoungKaka|
+| variant | 不同版本 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| | wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
