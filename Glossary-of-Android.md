@@ -423,6 +423,7 @@
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
+| NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
