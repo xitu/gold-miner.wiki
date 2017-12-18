@@ -480,6 +480,7 @@
 | NX bit | NX 位 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | No eXecute bit 的缩写，即所谓 “禁止执行位”，是应用在 CPU 中的一种安全技术，“NX” 一般不译 | Cielsk |
 | Navigation control(s) | 导航控件 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | 设计相关| Vivienmm |
 | Navigation drawer | 抽屉式导航栏 | [原文链接](https://developer.android.com/training/implementing-navigation/nav-drawer.html) | 指隐藏于屏幕边缘（左或右）用来显示导航项目的容器，按原文及其展开折叠效果译为「抽屉式导航栏」。| SumiMakito |
+| Number Blocking | 号码拦截 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在支持平台中的号码拦截，并提供了一个框架API让服务提供商维护一个拦截号列表。 |alicemmm|
 
 ### O
 
