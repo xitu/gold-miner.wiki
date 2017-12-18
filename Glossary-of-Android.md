@@ -121,6 +121,7 @@
 | audio app(s) | 音频应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
+| Autosizing | 自动缩放 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)|  | yuzhicong |
 |ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
 | author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
