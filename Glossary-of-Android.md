@@ -83,7 +83,6 @@
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
 | ADB | 安卓调试工具 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. | LiJiahaoCoder |
-| Advanced SIMD (NEON) | 高级 SIMD(NEON) | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | “Advanced” 虽然大写表明词组为专业术语，但本身无特殊含义，原文词组的意思也是 “更高级的 SIMD 技术”，因而应该翻译；而 SIMD 和 NEON 均为业内专用缩写术语，不宜翻译，具体细节可参考中文维基百科词条 [高级SIMD（NEON）](https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#%E9%80%B2%E9%9A%8ESIMD%EF%BC%88NEON%EF%BC%89) | Cielsk |
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 |AIDL | Android 接口定义语言 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。|SumiMakito|
@@ -223,6 +222,7 @@
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | devices | 设备 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“设备实例”，修改为更具有普适性的说法  | fredzzt |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+|Directional Pad | 方向键 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | distributed as | 发布 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |distribut 确实有“分发、分配”的意思，但是这里翻译应该为“发布”的意思| yanqiangmiffy |
@@ -241,12 +241,13 @@
 | elapse| 结束| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 未翻译出 | yanqiangmiffy|
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
-| extension| 扩展名 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 单独成词时为 “扩展名”，组成词组时一般无此含义，如本文中术语词组：instruction set extension（指令集扩展） | Cielsk |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
+|Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 
 ### F
@@ -301,6 +302,7 @@
 |-----|-----|-----|-------|-------|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
 | Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
+|hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
@@ -322,7 +324,6 @@
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
 | include  | 导入 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 指 “将库文件内容载入到当前文件中”，意译为 “导入” 比原文的 “包括”、“包含” 更贴切 | Cielsk |
 | include search path | include 搜索路径 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 此处 “include” 特指 Android.mk 脚本中的 include 命令，保留英文为好 | Cielsk |
-| instruction set | 指令集 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
@@ -424,9 +425,7 @@
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
-| Native Interface | 原生接口 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
-| NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
@@ -450,7 +449,7 @@
 | OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
-| OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Well known as out-of-memory，也可翻译成内存溢出 | lifangwang |
+| OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
 
 ### P
 
@@ -478,6 +477,7 @@
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
+|Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 |  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
@@ -517,7 +517,6 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
-| scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
 | screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
 | SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
@@ -578,9 +577,8 @@
 | TID | TID | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 线程id | lifangwang |
 | tinting | 着色器 |[原文链接](https://developer.android.google.cn/design/material/index.html)| 通用术语 | ReturnHttp402 |
 | Toast | Toast | [原文链接](https://developer.android.com/guide/topics/ui/notifiers/toasts.html) | 不建议翻译，目前很多博客已接受这种用法并直接使用。指出现在屏幕顶层默认位于屏幕中下方的通知 UI 组件，因其类似面包机中的吐司（toast）一样弹出（popup）而得名。 | SumiMakito |
-| ToolBar | ToolBar | [原文链接](https://developer.android.google.cn/reference/android/widget/Toolbar.html) | This is a well-known term. Keep English name. | yazhi1992 |
-| Torch mode | 手电筒模式 | [原文链接](https://developer.andr
-oid.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
+| Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
+|Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
 | To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
 |This feature is disabled for Android 5.1 (API level 22) and lower, and for Android Wear. | Android 5.1(API等级22)以及更低版本的Android Wear 不支持此功能。 |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为没有指明安卓的版本号| silencezwm |
@@ -603,7 +601,6 @@ oid.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译
 | variant | 不同版本 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| | wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
-| Vector drawable(s) | 矢量可绘制对象 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 原文译为“可绘制矢量”，不够准确 | yuzhicong |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -613,6 +610,7 @@ oid.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译
 |ViewModel|视图模型|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。| SumiMakito|
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
 | visual | 可视的 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
+|VM Heap   |虚拟机堆 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Vertical swipe【Open a vertical menu on the screen and use the scroll wheel (also called the mouse wheel) to scroll through the menu items until you see the one you want. Click the menu item to select it.】|垂直滑动【打开屏幕上的垂直菜单，并使用滚动轮（也称为鼠标滚轮）滚动菜单项，直到您看到您想要的菜单。单击菜单项选择它。】 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 中文翻译未录入| silencezwm |
@@ -626,6 +624,7 @@ oid.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+|Wheel  |Wheel | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
 | work with | 使用|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)| work with：从事、与...一起工作，在此英翻译为使用，而不是调整 | yanqiangmiffy|
