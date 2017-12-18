@@ -638,6 +638,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
 |This feature is disabled for Android 5.1 (API level 22) and lower, and for Android Wear. | Android 5.1(API等级22)以及更低版本的Android Wear 不支持此功能。 |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为没有指明安卓的版本号| silencezwm |
 |Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
 
 ### U
 
