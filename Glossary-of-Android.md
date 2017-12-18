@@ -335,7 +335,7 @@
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
-|instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|instrumented test|设备化测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | IPC | 进程间通信 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Interprocess communication 进程间通信，是 Android 中为不同进程间通信提供的方案。|SumiMakito|
 |Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成仪器|caiyongji|
