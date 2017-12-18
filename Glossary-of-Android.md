@@ -687,6 +687,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
 | visual | 可视的 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 |  visual feedback | 视觉上反馈 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
+| visual property           |  视觉属性 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |VM Heap   |虚拟机堆 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
