@@ -376,7 +376,6 @@
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
 | JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
 | JNI | JNI 是 Java Native Interface 的缩写，它提供了若干的 API 实现了 Java 和其他语言的通信（主要是 C&C++） | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  | xiaohaibin |
-
 | JobScheduler | 任务调度| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
 ### K
 
