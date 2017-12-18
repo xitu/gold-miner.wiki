@@ -702,6 +702,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | web API           |  web API | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | WebAudio           |  WebAudio（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| WebGL           |  WebGL（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
