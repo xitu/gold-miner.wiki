@@ -559,6 +559,7 @@
 |-----|-----|-----|-------|-------|
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
+| screen | 界面 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文多处翻译为“屏幕”，实际上翻译为界面或者窗口更准确  | fredzzt |
 | screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
 | Screen orientation | 屏幕方向 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
