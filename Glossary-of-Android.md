@@ -214,7 +214,7 @@
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
-| dependency injection | 依赖注入 | [原文链接]https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
+| dependency injection | 依赖注入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
 | detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
