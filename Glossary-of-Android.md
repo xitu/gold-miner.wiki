@@ -648,6 +648,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | status bar | 状态栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| stencil      |  模具| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Step Counter | 计步器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，跟踪设备上一次重新启动以来的总步数 | SouthernBox |
 | Step Detector | 步测器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，根据分析加速度计，识别用户何时迈出步子 | SouthernBox |
 | STL | STL | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Standard Template Library 的缩写，C++ 常用英文术语，无需翻译 | Cielsk |
