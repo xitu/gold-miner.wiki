@@ -605,7 +605,8 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | sensor | 传感器 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
-| Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
+| Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito|
+| sensitive notification           |  敏感通知| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     通知级别    | YangDejie   |
 | sensor batching | 传感器批处理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen
 | shared library | 共享库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
