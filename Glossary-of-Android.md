@@ -543,6 +543,7 @@
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
 | system UI | 系统界面 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |strings| strings|[原文链接](https://developer.android.google.cn/studio/write/index.html)| strings在android中通常特指strings.xml文件并非泛指字符串|caiyongji|
+|Shared Preferences| Shared Preferences|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| Shared Preferences是android中可共享偏好的存储方法，不建议翻译|caiyongji|
 
 ### T
 
