@@ -367,6 +367,7 @@
 | include search path | include 搜索路径 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 此处 “include” 特指 Android.mk 脚本中的 include 命令，保留英文为好 | Cielsk |
 | inclusion tree | 导入树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要与 “include” 的翻译一致 | Cielsk |
 | incoming call         |  来电| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Indirect draw commands      |  间接绘制命令| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
