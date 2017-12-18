@@ -288,6 +288,7 @@
 | flavor dimensions | 产品特性区域 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#product-flavors) | 是Android做的产品特性的一个分组，用于构建时区分不同的版本，建议不翻译 |wzasd|
 | Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
 | flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| floating window        |  浮动窗口 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
