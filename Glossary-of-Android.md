@@ -97,7 +97,7 @@
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Instrumented Tests | Android Instrumented Tests | [原文链接](https://developer.android.google.cn/studio/test/index.html) | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
-| Android Extension Pack    |   Android 扩展包|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   OpenGL ES 3.1      | YangDejie   |
+| Android Extension Pack    |   Android 扩展包|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |        | YangDejie   |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Android-powered devices | Android 设备 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 直译为由 Android 驱动的设备，不如译为 Android 设备，不失原意也通俗易懂  | RockZhai |
@@ -266,6 +266,7 @@
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | evaluate | 求值 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 此处是对函数进行求值，而非对函数进行估值 | Cielsk |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
+| Extension   |   扩展|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
