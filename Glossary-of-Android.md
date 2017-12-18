@@ -297,6 +297,7 @@
 |Generate Signed APK|生成签名应用|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
 | Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| GNU | GNU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
