@@ -202,6 +202,7 @@
 | compatibility |兼容性 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | | xiaoyusilen |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
+| CoordinatorLayout | 约束布局 | [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | | MummyDing |
 | Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
