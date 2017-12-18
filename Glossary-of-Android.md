@@ -411,6 +411,7 @@
 | Layout Editor | 布局编辑器 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 相对于手工编写布局的XML文件，使用布局编辑器可以更方便的构建布局 | Ryan Ducrohet |
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
 |Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
+| level of detail visible           |  可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | LinearLayout | 线性布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/LinearLayout.html) |  | yazhi1992 |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
