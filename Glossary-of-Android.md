@@ -250,7 +250,7 @@
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | endpoint | 终端地址 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) |
- livmortis |
+ | livmortis |
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 
@@ -611,7 +611,6 @@
 | UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | UI logic | UI逻辑 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |UI不应该翻译为“布局”，此处直译即可| yanqiangmiffy |
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
-| Unix | Unix | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | | Cielsk |
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | | |[ ]( )| | |
