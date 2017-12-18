@@ -118,6 +118,7 @@
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | app theme | app 主题 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文翻译为“应用主题背景”，app是已经被大家接受的术语，无需翻译，theme这里是指UI的主题风格 | Ryan Ducrohet |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| assembler | 汇编器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 通用用法，可参考中文维基百科词条 [汇编语言#工具](https://zh.wikipedia.org/wiki/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80#%E5%B7%A5%E5%85%B7) | Cielsk |
 | Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文没有合适的对照词，不做翻译 |sahadev|
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
@@ -134,6 +135,7 @@
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 |Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
 
 ### B
 
@@ -148,6 +150,7 @@
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
 | behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| Best Practices for Testing | 测试最佳实践 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | 原文为测试最佳做法，practices 译为实践会更好一点 |xiaoyusilen|
 |between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
 | Binder | Binder | [原文链接](https://developer.android.com/reference/android/os/Binder.html) | 应保持原名不译。应用于进程间通信，用于提供调用服务的统一接口，简化进程间通信操作。| SumiMakito |
 | bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
@@ -195,8 +198,10 @@
 | concurrent document             | 并发文档  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | console | 控制台 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | | LiJiahaoCoder |
+| compatibility |兼容性 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | | xiaoyusilen |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
+| Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
@@ -370,6 +375,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Labeled icon| 带标签的图标| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | icon with labels|Vivienmm|
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | Language | 语言 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是字符、文字等使用哪国语言，区分于编程语言 | Ryan Ducrohet |
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
