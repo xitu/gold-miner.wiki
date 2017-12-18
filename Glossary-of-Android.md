@@ -241,6 +241,7 @@
 | elapse| 结束| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 未翻译出 | yanqiangmiffy|
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
+| extension| 扩展名 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 单独成词时为 “扩展名”，组成词组时一般无此含义，如本文中术语词组：instruction set extension（指令集扩展） | Cielsk |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
