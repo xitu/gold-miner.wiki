@@ -228,6 +228,7 @@
 | devices | 设备 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“设备实例”，修改为更具有普适性的说法  | fredzzt |
 | Device type | 设备类型 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是手机、平板、电视等不同的设备类型  | Ryan Ducrohet |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+|Directional Pad | 方向键 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | distributed as | 发布 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |distribut 确实有“分发、分配”的意思，但是这里翻译应该为“发布”的意思| yanqiangmiffy |
@@ -250,6 +251,8 @@
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
+|Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 
@@ -306,6 +309,7 @@
 |-----|-----|-----|-------|-------|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
 | Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
+|hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
@@ -483,6 +487,7 @@
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
+|Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 |  picture-in-picture |  picture-in-picture | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) ||alicemmm|
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
@@ -589,6 +594,7 @@
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
 | To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
 |This feature is disabled for Android 5.1 (API level 22) and lower, and for Android Wear. | Android 5.1(API等级22)以及更低版本的Android Wear 不支持此功能。 |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为没有指明安卓的版本号| silencezwm |
+|Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 
 ### U
 
@@ -617,6 +623,7 @@
 |ViewModel|视图模型|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。| SumiMakito|
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
 | visual | 可视的 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
+|VM Heap   |虚拟机堆 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Vertical swipe【Open a vertical menu on the screen and use the scroll wheel (also called the mouse wheel) to scroll through the menu items until you see the one you want. Click the menu item to select it.】|垂直滑动【打开屏幕上的垂直菜单，并使用滚动轮（也称为鼠标滚轮）滚动菜单项，直到您看到您想要的菜单。单击菜单项选择它。】 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 中文翻译未录入| silencezwm |
@@ -629,6 +636,7 @@
 | WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
+|Wheel  |Wheel | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
