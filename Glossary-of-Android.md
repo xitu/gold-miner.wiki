@@ -125,13 +125,12 @@
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 术语未被翻译，根据内容认为可译为「助手 API」，也表达了该 API 的作用。This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API.  | SumiMakito |
 | Assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
-| ART | ART 虚拟机 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| ART | ART/ART 虚拟机 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART | SouthernBox & huanglizhuo |
 | audio app(s) | 音频应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | Autofill | 自动填写 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)| 直译为“自动填充”，实际上是自动填充的均为文本内容，所以译为“自动填写”更合适 | yuzhicong |
 | Autosizing | 自动缩放 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)|  | yuzhicong |
-|ART|ART|[原文链接](https://developer.android.com/guide/platform/index.html#art)| Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART |huanglizhuo|
 | author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
