@@ -525,6 +525,7 @@
 | PID | PID | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 进程id | lifangwang |
 | platform | 平台 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) |  | xiaosongfu |
 | Playback | 回放/播放 | [原文链接](https://developer.android.com/reference/android/media/session/PlaybackState.html) | 与媒体操作相关的文档中有所出现，此处「回放」是指从某种已存在的、记录的来源进行播放，也即「播放」，英文中使用“playback”而非“play”意在防止与“play”所带有的「玩、玩耍」之意相混淆。 | SumiMakito |
+| Play Billing Library | 应用内购买结算依赖库 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |  官翻这里内容和原文不一致，所以认为 Play 应该指代的为 Google Play ，所以是 Google Play 提供给我们的一个用于应用内购买结算的一个依赖库，直译应该好一点～| RockZhai |
 | pluggable components | 可插拔组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | plugin | 插件 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
 |PMS|PMS| | PackageManagerService的缩写|huanglizhuo|
