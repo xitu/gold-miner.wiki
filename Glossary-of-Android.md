@@ -619,7 +619,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Screen orientation | 屏幕方向 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
 | Screen sharing           |  屏幕分享 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| screen density(densities)      |  屏幕像素密度 | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |         |  shawnlinboy   |
+| screen density(densities)      |  屏幕像素密度 | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |   新加翻译      |  shawnlinboy   |
 | SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
 | SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | YangDejie   |
 | SDK Platform             | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件              | YangDejie   |
