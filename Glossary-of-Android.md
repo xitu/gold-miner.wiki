@@ -443,6 +443,7 @@
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
+| managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
