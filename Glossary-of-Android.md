@@ -326,6 +326,7 @@
 | Groovy | Groovy | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Groovy是一种基于JVM（Java虚拟机）的敏捷开发语言;Groovy 代码能够与 Java 代码很好地结合，也能用于扩展现有代码  | lifangwang |
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
  |Google Payments| Google Payments|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|谷歌支付|Imissyou1314|
+| Google Checkout | Google Checkout | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | Google 收银台，谷歌支付的另一种描述，保持原文更合适一点 | Danny Lau |
 
 ### H
 
