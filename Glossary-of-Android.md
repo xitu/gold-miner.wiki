@@ -508,6 +508,7 @@
 | recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
+| RedHat Enterprise Linux | 红帽企业 Linux | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 红帽提供产品官方中文名，应遵照官方建议，可参考[官方中文网站](https://www.redhat.com/zh/technologies/linux-platforms/enterprise-linux) | Cielsk |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
 | RenderScript | 渲染脚本（也可不译） | [原文链接](https://developer.android.com/guide/topics/renderscript/compute.html) | 此处专有名词既可直译，也可直接使用。Android操作系统上的一套API。它基于异构计算思想，专门用于密集型计算。 | SumiMakito |
