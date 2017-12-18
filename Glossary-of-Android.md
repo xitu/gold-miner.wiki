@@ -169,7 +169,7 @@
 | circular dependencies | 循环依赖 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应和 dependencies 的翻译 “依赖” 保持一致，而不应译为 “相依关系” | Cielsk |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
-|Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)|未翻译|YoungKaka|
+|Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -323,7 +323,7 @@
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |instrumented test|工具测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
-|Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)|这是一种运行机制,应该翻译成即时运行机制更好一点|YoungKaka|
+|Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | IPC | 进程间通信 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Interprocess communication 进程间通信，是 Android 中为不同进程间通信提供的方案。|SumiMakito|
 
 ### J
@@ -381,7 +381,7 @@
 | Make | Make | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 特定的工具名，无需翻译 | Cielsk |
 | macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | makefile | makefile | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 专有名词，中文社区大都使用英文原文，无需翻译 | Cielsk |
-| Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) | 这里的make,保持因为不变的好,而且中文的这里一整块都没有翻译 | YoungKaka|
+| Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
