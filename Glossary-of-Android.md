@@ -173,26 +173,26 @@
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+|code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Code shrinking | 代码压缩 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
 |cold swap| 冷插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | compiler | 编译器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) |  | Cielsk |
+|completion| 补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 | component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Compound views | 复合视图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 |Configuration|配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | Context | 上下文/Context | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 译为「上下文」（抽象概念）时，可近似理解为与「环境变量」同概念的术语，指供代码正常运行的抽象环境（如外部变量）；当指代 Context 类时（实在概念），建议保持原名不译。（感谢 shawnlinboy 的建议） | SumiMakito & shawnlinboy |
-| Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
-| cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
-| Compound views | 复合视图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | concurrent document             | 并发文档  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
+| Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
+| cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
-|completion| 补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
-|code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 
 
 ### D
