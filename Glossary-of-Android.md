@@ -216,6 +216,8 @@
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | dependency injection | 依赖注入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
+| dependent shared libraries | 共享依赖库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和 “dependency” 的翻译一致，原译文 “相依的共享库” 也极难理解 | Cielsk |
+| dependent static libraries | 静态依赖库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和 “dependency” 的翻译一致，原译文 “相依的静态库” 也极难理解 | Cielsk |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
 | detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
