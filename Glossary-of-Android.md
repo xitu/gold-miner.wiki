@@ -471,6 +471,7 @@
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multiple APKs | 多类型Apks | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |是为了构建不同屏幕密度或者SDK版本，类型不同  |wzasd|
+| Multisample      |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
 | Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 |zhengtuqiang|
 | Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
