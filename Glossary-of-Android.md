@@ -269,6 +269,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 |Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
+| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
 |Field| 字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
 | Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
@@ -285,7 +286,7 @@
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
-| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
+| forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | For Mac, if you see a Warning: No DNS servers found error when starting the emulator, check to see whether you have an /etc/resolv.conf file. If not, enter the following command in a terminal window:ln -s /private/var/run/resolv.conf /etc/resolv.conf | 在Mac上，当你启动模拟器时，如果你看到一个警告：No DNS servers found error。，请检查你是否有一个/etc/resolv.conf文件。如果没有，请在终端窗口中输入以下命令： ln -s /private/var/run/resolv.conf /etc/resolv.conf|[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 没有对应的中文翻译| silencezwm |
 ### G
@@ -632,7 +633,7 @@
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| | |[ ]( )| | |
+| user's experience | 用户体验 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 
 ### V
 
