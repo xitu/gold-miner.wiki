@@ -273,6 +273,7 @@
 |Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
 | Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
 |Field| 字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
 | Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
