@@ -302,6 +302,7 @@
 |HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
 |Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+|handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
 
 ### I
 
