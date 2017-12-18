@@ -133,7 +133,6 @@
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | Autofill | 自动填写 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)| 直译为“自动填充”，实际上是自动填充的均为文本内容，所以译为“自动填写”更合适 | yuzhicong |
 | Autosizing | 自动缩放 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)|  | yuzhicong |
-| author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 |Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
@@ -182,7 +181,6 @@
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-| click More [图片] in the emulator panel. | 模拟器面板中点击 More [图片] |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为：请在模拟器面板中选择 …| silencezwm 
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
@@ -295,7 +293,6 @@
 | form | 格式 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“表单”，根据语境“a common form”，应该指的是格式 | fredzzt |
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
-| For Mac, if you see a Warning: No DNS servers found error when starting the emulator, check to see whether you have an /etc/resolv.conf file. If not, enter the following command in a terminal window:ln -s /private/var/run/resolv.conf /etc/resolv.conf | 在Mac上，当你启动模拟器时，如果你看到一个警告：No DNS servers found error。，请检查你是否有一个/etc/resolv.conf文件。如果没有，请在终端窗口中输入以下命令： ln -s /private/var/run/resolv.conf /etc/resolv.conf|[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 没有对应的中文翻译| silencezwm |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
 
@@ -456,7 +453,6 @@
 | Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
-| My Downloads | 我的下载 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：My Downloads。但是这里指的是：安卓系统程序中的“我的下载” | silencezwm |
 | Multi-locale Support | 多语言支持| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在允许用户在“设置”中选择多个区域设置，以更好地支持双语使用情况。 |alicemmm|
 ### N
 
@@ -644,8 +640,6 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 | touch input | 触屏输入设备 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
-| To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
-|This feature is disabled for Android 5.1 (API level 22) and lower, and for Android Wear. | Android 5.1(API等级22)以及更低版本的Android Wear 不支持此功能。 |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为没有指明安卓的版本号| silencezwm |
 |Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
 
@@ -681,7 +675,6 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |VM Heap   |虚拟机堆 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
-| Vertical swipe【Open a vertical menu on the screen and use the scroll wheel (also called the mouse wheel) to scroll through the menu items until you see the one you want. Click the menu item to select it.】|垂直滑动【打开屏幕上的垂直菜单，并使用滚动轮（也称为鼠标滚轮）滚动菜单项，直到您看到您想要的菜单。单击菜单项选择它。】 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 中文翻译未录入| silencezwm |
 
 ### W
 
