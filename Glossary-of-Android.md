@@ -544,6 +544,7 @@
 | Toast | Toast | [原文链接](https://developer.android.com/guide/topics/ui/notifiers/toasts.html) | 不建议翻译，目前很多博客已接受这种用法并直接使用。指出现在屏幕顶层默认位于屏幕中下方的通知 UI 组件，因其类似面包机中的吐司（toast）一样弹出（popup）而得名。 | SumiMakito |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
+| To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
 
 ### U
 
