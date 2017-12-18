@@ -188,7 +188,7 @@
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
 |completion| 补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 |code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
-| click More [图片] in the emulator panel. | 模拟器面板中点击 More [图片] |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为：请在模拟器面板中选择 …| silencezwm |
+
 
 ### D
 
@@ -292,6 +292,7 @@
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
+| Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
 | Handler  | handler |||huanglizhuo|
 |HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
 |Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
@@ -383,7 +384,7 @@
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) | 这里的make,保持因为不变的好,而且中文的这里一整块都没有翻译 | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | memory management  | 内存管理| [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |   | xiaoyusilen|
-| Memory Monitor  | 内存管理| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  Memory Monitor 是Android Studio 提供的性能分析工具之一,保持英文 | xurui1995|
+| Memory Monitor  | 内存管理| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  Memory Monitor 是Android Studio 提供的内存检测工具,保持英文 | xurui1995|
 | Memory Profiler | 内存分析器 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android性能分析器的一种，用于分析应用的内存使用情况 | lifangwang |
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
 | messaging app(s) | 通讯应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
