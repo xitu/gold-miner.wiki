@@ -419,6 +419,7 @@
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | link format | 符合格式要求的链接 | [原文链接](https://developer.android.google.cn/distribute/marketing-tools/linking-to-google-play.html) | 原文想表达的是“符合格式要求的链接” |  shawnlinboy |
+|localized| 当地| [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|应该翻译:本地|Imissyou1314|
 
 ### M
 
