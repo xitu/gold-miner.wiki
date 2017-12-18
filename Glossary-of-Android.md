@@ -253,7 +253,11 @@
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
+| For Mac, if you see a Warning: No DNS servers found error when starting the emulator, check to see whether you have an /etc/resolv.conf file. If not, enter the following command in a terminal window:
 
+ln -s /private/var/run/resolv.conf /etc/resolv.conf | 在Mac上，当你启动模拟器时，如果你看到一个警告：No DNS servers found error。，请检查你是否有一个/etc/resolv.conf文件。如果没有，请在终端窗口中输入以下命令： 
+ln -s /private/var/run/resolv.conf /etc/resolv.conf
+|[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 没有对应的中文翻译| silencezwm |
 ### G
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
