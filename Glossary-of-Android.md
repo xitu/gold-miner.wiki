@@ -538,6 +538,7 @@
 |Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | picture-in-picture |  画中画 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 
 Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
+| persistence behavior            |  持久化行为 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 |publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
