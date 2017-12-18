@@ -539,6 +539,7 @@
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
+| sensor | 传感器 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito
 | sensor batching | 传感器批处理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen
@@ -590,6 +591,7 @@
 | tinting | 着色器 |[原文链接](https://developer.android.google.cn/design/material/index.html)| 通用术语 | ReturnHttp402 |
 | Toast | Toast | [原文链接](https://developer.android.com/guide/topics/ui/notifiers/toasts.html) | 不建议翻译，目前很多博客已接受这种用法并直接使用。指出现在屏幕顶层默认位于屏幕中下方的通知 UI 组件，因其类似面包机中的吐司（toast）一样弹出（popup）而得名。 | SumiMakito |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
+| touch input | 触屏输入设备 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
 | To start the emulator: | 启动模拟器： |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：要启动模拟器，请执行以下操作：。不够精确| silencezwm |
 |This feature is disabled for Android 5.1 (API level 22) and lower, and for Android Wear. | Android 5.1(API等级22)以及更低版本的Android Wear 不支持此功能。 |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为没有指明安卓的版本号| silencezwm |
