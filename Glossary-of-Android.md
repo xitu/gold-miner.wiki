@@ -92,6 +92,7 @@
 |AIDL | Android 接口定义语言 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。|SumiMakito|
 |Allocation Tracker | Allocation Tracker | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存优化工具,保持英文 |xurui1995|
 |AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
+|Alternative layouts | 可供选择的布局 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) |  新加翻译 |shawnlinboy|
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 | Android App | Android App/Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。| chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
