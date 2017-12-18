@@ -188,7 +188,7 @@
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
 |completion| 补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 |code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
-
+| click More [图片] in the emulator panel. | 模拟器面板中点击 More [图片] |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 现在翻译为：请在模拟器面板中选择 …| silencezwm |
 
 ### D
 
