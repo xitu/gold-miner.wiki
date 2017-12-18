@@ -602,7 +602,7 @@
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
-
+| Watch Face API | Android穿戴设备 表盘API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |   | xiaohiabin |
 ### X
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
