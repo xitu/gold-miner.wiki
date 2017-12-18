@@ -149,7 +149,7 @@
 | broadcast receiver | broadcast receiver |[原文链接](https://developer.android.google.cn/training/monitoring-device-state/manifest-receivers.html)| This is a well-known term.  Keep English name. | Fred |
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-|Build Types| 构建类型|[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types)|构建不痛的类型，会比较通用，所以摘出|wzasd|
+|Build Types| 构建类型|[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types)|构建不同的类型，会比较通用，所以摘出|wzasd|
 |Build Variants| 构建不同版本 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)||wzasd|
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
 
