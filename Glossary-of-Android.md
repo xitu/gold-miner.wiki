@@ -426,10 +426,13 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
+| Native activity | Native activity |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)| 有的地方将Native activity翻译为native活动，那个确实是活动，而这里是与Java层一个意思的activity | sahadev |
+| native activities | native活动 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| 这里单拎出来是因为后面这个activity一般不作翻译，而这里需要翻译，这里不是那个activity | sahadev |
 | native app | 原生应用 | [原文链接](https://developer.android.google.cn/distribute/best-practices/grow/drive-installs.html#how-to) | developed for use on a particular platform or device. | freedomofme |
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | Native Development Kit | Native Development Kit |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
+| NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
