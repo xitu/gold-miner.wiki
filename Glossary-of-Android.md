@@ -386,6 +386,8 @@
 | Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
 | Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
+| Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
+| My Downloads | 我的下载 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：My Downloads。但是这里指的是：安卓系统程序中的“我的下载” | silencezwm |
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
