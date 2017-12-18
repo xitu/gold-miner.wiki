@@ -129,7 +129,7 @@
 | author | 开发者 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：作者。但是这里意思应该是：应用的开发者 | silencezwm |
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
-|Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)|未翻译|YoungKaka|
+|Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 
 ### B
 
@@ -317,7 +317,7 @@
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
 | iterate | 迭代 | [原文链接](https://developer.android.google.cn/studio/features.html) | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
-|interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)|这里翻译成注释感觉不太好|YoungKaka|
+|interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | interface elements | 界面元素| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
