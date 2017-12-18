@@ -12,7 +12,7 @@
 
 ## 任务执行方式：
 
-1. 报名：微信私聊 [LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 发送验证信息：**GitHub 昵称 + 抓虫**；
+1. 报名：微信私聊 [LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 发送验证信息：**GitHub 用户名 + 抓虫**；
 2. 是否报名成功：收到数字回复即报名成功，[LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 回复的数字为你负责的任务编号（本次任务基本类似，所以就不让自选了，直接分配）；
 3. 查看任务：下载[任务文件 Excel 表格](http://owih3rbbs.bkt.clouddn.com/%E6%8A%93%E8%99%AB%E4%BB%BB%E5%8A%A1%E5%88%86%E9%85%8D%E8%A1%A8%EF%BC%88%E5%8F%91%E5%B8%83%E7%89%88%EF%BC%89.xlsx)，找到自己的任务开始抓虫；
 4. 任务提交：将抓到的“虫子”按照 Glossary 模板提交到 [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)。提交时注意时注意你提交的是否已经被别人提交过，防止重复，此外还需要注意按照英文字母排序；
@@ -235,7 +235,6 @@
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
 | Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DSL | 领域专用语言 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 不像通用目的语言那样目标范围涵盖一切软件问题，而是专门针对某一特定问题的计算机语言 | wzasd |
-| dynamic dependencies | 动态依赖方式 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) | 原翻译“动态依赖关系”些许令人费解，这里指依赖库时不明确制定版本的一种依赖方式。 | livmortis |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 
 ### E
