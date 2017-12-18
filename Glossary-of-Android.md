@@ -443,7 +443,6 @@
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
-| managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
@@ -587,6 +586,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| sample project           |  示例项目（Android Studio） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | screen | 界面 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文多处翻译为“屏幕”，实际上翻译为界面或者窗口更准确  | fredzzt |
