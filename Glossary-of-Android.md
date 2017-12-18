@@ -600,6 +600,7 @@
 | variant | 不同版本 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| | wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
+| Vector drawable(s) | 矢量可绘制对象 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 原文译为“可绘制矢量”，不够准确 | yuzhicong |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
