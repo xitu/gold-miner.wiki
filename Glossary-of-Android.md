@@ -116,6 +116,7 @@
 | Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
 | assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
 | assets | 资源 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 翻译为资源比较合适 | ReturnHttp402 |
+| assets | 资源 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | assets原义有“资产、财产”的意思，在这里应该翻译为“资源”更为合适 | yanqiangmiffy |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 术语未被翻译，根据内容认为可译为「助手 API」，也表达了该 API 的作用。This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API.  | SumiMakito |
 | Assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
@@ -385,6 +386,7 @@
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
+| manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | memory management  | 内存管理| [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |   | xiaoyusilen|
@@ -433,6 +435,7 @@
 |-----|-----|-----|-------|-------|
 | object file | 目标文件 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
+| ongoing tasks | 正在进行的任务 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | ongoing不应翻译为“持续”的意思，此处为“正在进行的”比较合适 | yanqiangmiffy |
 | OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
@@ -486,6 +489,7 @@
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA
+| resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | RTTI | RTTI | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | RunTime Type Information 或 RunTime Type Identification 的缩写，常用英文术语，保持英文原文 | Cielsk |
