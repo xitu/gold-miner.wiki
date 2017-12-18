@@ -560,6 +560,7 @@
 | priority mode         |  优先模式 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | profiles | 数据 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文“collects execution profiles”中，翻译为“配置文件”，但翻译为数据更易于理解  | fredzzt |
+|Profile Your App Performance| 润色你的应用性能| [原文链接](https://developer.android.google.cn/studio/profile/index.html) ||shawnlinboy|
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 |Property Animation|属性动画|[原文链接](https://developer.android.com/guide/topics/graphics/prop-animation.html)||MummyDing|
