@@ -289,6 +289,7 @@
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
+| form | 格式 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“表单”，根据语境“a common form”，应该指的是格式 | fredzzt |
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | For Mac, if you see a Warning: No DNS servers found error when starting the emulator, check to see whether you have an /etc/resolv.conf file. If not, enter the following command in a terminal window:ln -s /private/var/run/resolv.conf /etc/resolv.conf | 在Mac上，当你启动模拟器时，如果你看到一个警告：No DNS servers found error。，请检查你是否有一个/etc/resolv.conf文件。如果没有，请在终端窗口中输入以下命令： ln -s /private/var/run/resolv.conf /etc/resolv.conf|[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 没有对应的中文翻译| silencezwm |
