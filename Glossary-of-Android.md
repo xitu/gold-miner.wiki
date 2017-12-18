@@ -115,7 +115,9 @@
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | Assembly | 汇编 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 无需保持英文，应与原文其他翻译保持一致 | Cielsk |
-| assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，可以不做翻译 |sahadev|
+| assets | assets | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 通常认为是资源的意思，中文中没有合适的对照词，也不做翻译 |sahadev|
+| assets | 资源 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 翻译为资源比较合适 | ReturnHttp402 |
+| assets | 资源 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | assets原义有“资产、财产”的意思，在这里应该翻译为“资源”更为合适 | yanqiangmiffy |
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 术语未被翻译，根据内容认为可译为「助手 API」，也表达了该 API 的作用。This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API.  | SumiMakito |
 | Assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
@@ -140,7 +142,8 @@
 | background thread | 后台线程 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为背景线程 | ReturnHttp402 |
 | backward compatibility | 向后兼容性 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-| Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Batterystats is a tool included in the Android framework that collects battery data on your device|xurui1995|
+| Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
+| Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
 | behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 |between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
@@ -163,6 +166,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
+| change| 变化| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | change不应该翻译为变更，变更多指尺寸、大小、安排发生改变；此处改为“变化”更合适，多指产生新的状况  | yanqiangmiffy|
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
 | Chrome OS | Chrome操作系统 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | ChromeBook笔记本电脑运行的操作系统 |zhengtuqiang|
@@ -189,7 +193,6 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
-| CPU | CPU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 常见名词，不译 | Cielsk |
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
@@ -210,10 +213,11 @@
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
-| dependency injection | 依赖注入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
+| dependency injection | 依赖注入 | [原文链接]https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
-| detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor 翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
+| detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
+| determine | 决定| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 不应翻译为“查看”，此处为“决定”的意思 |yanqiangmiffy|
 | Developer options | 开发者选项 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) |  | LiJiahaoCoder |
 | development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
@@ -223,6 +227,7 @@
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| distributed as | 发布 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |distribut 确实有“分发、分配”的意思，但是这里翻译应该为“发布”的意思| yanqiangmiffy |
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
@@ -234,6 +239,8 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| easier | 更容易| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 不宜翻译为轻松 | yanqiangmiffy|
+| elapse| 结束| [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) | 未翻译出 | yanqiangmiffy|
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
@@ -512,7 +519,6 @@
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
-| Screen orientation | 屏幕方向 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
 | SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
 | SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | YangDejie   |
@@ -619,6 +625,7 @@
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
+| work with | 使用|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)| work with：从事、与...一起工作，在此英翻译为使用，而不是调整 | yanqiangmiffy|
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
