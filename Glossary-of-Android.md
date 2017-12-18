@@ -668,6 +668,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
+| wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
@@ -678,7 +679,6 @@
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
 |WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
-| wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
 | Watch Face API | Android穿戴设备 表盘API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |   | xiaohiabin |
 ### X
