@@ -235,6 +235,7 @@
 | Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
 | Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DSL | 领域专用语言 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 不像通用目的语言那样目标范围涵盖一切软件问题，而是专门针对某一特定问题的计算机语言 | wzasd |
+| dynamic dependencies | 动态依赖方式 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) | 原翻译“动态依赖关系”些许令人费解，这里指依赖库时不明确制定版本的一种依赖方式。 | livmortis |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 
 ### E
