@@ -89,6 +89,7 @@
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 |AIDL | Android 接口定义语言 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。|SumiMakito|
 |Allocation Tracker | Allocation Tracker | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存优化工具,保持英文 |xurui1995|
+|AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
 | Android | 安卓 | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 | Android App | Android App/Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。| chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
@@ -491,6 +492,7 @@
 | Playback | 回放/播放 | [原文链接](https://developer.android.com/reference/android/media/session/PlaybackState.html) | 与媒体操作相关的文档中有所出现，此处「回放」是指从某种已存在的、记录的来源进行播放，也即「播放」，英文中使用“playback”而非“play”意在防止与“play”所带有的「玩、玩耍」之意相混淆。 | SumiMakito |
 | pluggable components | 可插拔组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | plugin | 插件 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
+|PMS|PMS| | PackageManagerService的缩写|huanglizhuo|
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | Prebuilt Libraries | 预构建库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
@@ -664,6 +666,7 @@
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
 | Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
+|WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
