@@ -76,8 +76,7 @@
 | AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
-| access point
- | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
+| access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
