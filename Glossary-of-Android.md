@@ -574,6 +574,8 @@
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+| Vertical swipe / Open a vertical menu on the screen and use the scroll wheel (also called the mouse wheel) to scroll through the menu items until you see the one you want. Click the menu item to select it.
+ | 垂直滑动 / 打开屏幕上的垂直菜单，并使用滚动轮（也称为鼠标滚轮）滚动菜单项，直到您看到您想要的菜单。单击菜单项选择它。 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 中文翻译未录入| silencezwm |
 
 ### W
 
