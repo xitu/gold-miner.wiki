@@ -165,6 +165,7 @@
 |Build Types| 构建类型|[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types)|构建不同的类型，会比较通用，所以摘出|wzasd|
 |Build Variants| 构建不同版本 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)|这里翻译成变体，其实是不同概念的版本，比如demo，full，是符合开发者的自己编写的名字来分类版本|wzasd|
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
+| Background Process | 后台进程| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | |alicemmm|
 
 ### C
 
