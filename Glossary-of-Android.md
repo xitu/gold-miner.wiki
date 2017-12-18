@@ -705,6 +705,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
+| vibration        |  振动| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    手机情景模式     | YangDejie   |
 | video conferencing app          |  视频会议应用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |ViewPager | ViewPager | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|控件名,Layout manager that allows the user to flip left and right through pages of data|xurui1995|
