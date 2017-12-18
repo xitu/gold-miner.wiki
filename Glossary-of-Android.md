@@ -663,6 +663,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Step Detector | 步测器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，根据分析加速度计，识别用户何时迈出步子 | SouthernBox |
 | STL | STL | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Standard Template Library 的缩写，C++ 常用英文术语，无需翻译 | Cielsk |
 | storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| storage buffers   |  存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | Surface |  Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
