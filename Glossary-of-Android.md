@@ -269,6 +269,7 @@
 | Extension   |   扩展|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
+| empty states | 空态 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)| 当一个视图没有内容时的状态| xurui1995 |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
