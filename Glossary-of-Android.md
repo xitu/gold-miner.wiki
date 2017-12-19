@@ -293,6 +293,7 @@
 | Entry point | 入口点 | [原文链接](https://developer.android.com/guide/index.html) | 指一段程序执行的入口点，如 Android 中 Java 层的应用入口点为 Application 类，与 C 语言的 main 函数类似。  | SumiMakito |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 | environment variables | 环境变量  |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 计算机中的高级语言中环境变量是很常用的一个名词 | wzasd |
+|External Storage | 外部存储 |[原文链接](https://developer.android.google.cn/about/versions/android-4.4.html#Behaviors) | 数据存储类型 | menogen |
 ### F
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
