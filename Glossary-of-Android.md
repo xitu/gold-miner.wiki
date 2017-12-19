@@ -609,6 +609,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
 | redacted version           |  删减版 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | RedHat Enterprise Linux | 红帽企业 Linux | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 红帽提供产品官方中文名，应遵照官方建议，可参考[官方中文网站](https://www.redhat.com/zh/technologies/linux-platforms/enterprise-linux) | Cielsk |
+| refactor | 重构 | [原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants) | 计算机中很常见词汇，代码的重新组织，以更适合修改功能，故摘录 | wzasd |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
