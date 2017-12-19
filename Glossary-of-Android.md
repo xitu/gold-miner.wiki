@@ -245,6 +245,7 @@
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
+| decoder     |  解码器|[原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) |   多媒体应用中常用术语      | menogen   |
 | debug     |   调试|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | debug build | 调试版本 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译成调试构建，太生硬了。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
