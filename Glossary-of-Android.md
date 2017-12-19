@@ -149,6 +149,8 @@
 |Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | average revenue per paying user (ARPPU) | 平均每付费用户收入(ARPPU)  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/game-services.html#best-practices)| 手游收入指标名词，可通过 总收入/APA 计算得出，APA（Active Payment Account）：活跃付费用户数。| jianhui1012 |
 | Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
+| access restrictions | 访问限制 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
+
 
 ### B
 
