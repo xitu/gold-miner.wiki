@@ -686,6 +686,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
 | secure lock screen           |  安全锁屏 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   锁屏级别  | YangDejie   |
+| Sensor Coordinate System | 传感器坐标系统 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_overview.html#sensors-coords)||MummyDing|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | sensor | 传感器 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito|
