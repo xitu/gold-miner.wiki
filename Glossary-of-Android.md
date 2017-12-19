@@ -305,7 +305,6 @@
 |Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
-| form | 格式 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“表单”，根据语境“a common form”，应该指的是格式 | fredzzt |
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
@@ -374,7 +373,6 @@
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | In-app products | 应用内商品 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 应用内可以用于购买的虚拟商品或服务之类  | RockZhai |
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
-| Include | 加入 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | “Include the flag”多处翻译为“包含标志”，实际上应该取“put in”的意思，即加入  | fredzzt |
 | inclusion tree | 导入树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要与 “include” 的翻译一致 | Cielsk |
 | incoming call         |  来电| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Indirect draw commands      |  间接绘制命令| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
