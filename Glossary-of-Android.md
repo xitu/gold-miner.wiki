@@ -512,6 +512,7 @@
 | Muted | 柔和(的) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 描述颜色不用低调 | ReturnHttp402 |
 |module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
+| Motion Sensors | 运动传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html)||MummyDing|
 |Multidex  |Multidex|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|主要功能是Dalvik可执行文件分包,保持英文|xurui1995|
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
