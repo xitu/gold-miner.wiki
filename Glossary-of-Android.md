@@ -285,6 +285,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 |Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
+| federated identity providers | 联合身份验证提供商 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#why-it-works)| 这里指的是Firebase 身份验证使用方式，翻译成联合身份验证提供商更好一点。| jianhui1012 |
 | Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
 |Field| 字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
