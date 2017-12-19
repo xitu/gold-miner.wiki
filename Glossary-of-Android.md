@@ -193,6 +193,7 @@
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+|codebase| 基准代码 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
 |code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |Code Editor|代码编辑器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
