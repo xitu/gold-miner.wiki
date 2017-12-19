@@ -293,6 +293,7 @@
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulators | 模拟器 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“模拟器/设备实例”，”How adb works”章节中多次将emulators翻译为“模拟器/设备”而实际上大多是模拟器所特有的行为，并不适用于真实设备  | fredzzt |
+| encoder | 编码器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |多媒体应用常用术语 |menogen |
 | endpoint | 终端地址 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) | |livmortis |
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | Entry point | 入口点 | [原文链接](https://developer.android.com/guide/index.html) | 指一段程序执行的入口点，如 Android 中 Java 层的应用入口点为 Application 类，与 C 语言的 main 函数类似。  | SumiMakito |
