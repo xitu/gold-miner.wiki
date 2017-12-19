@@ -34,7 +34,7 @@
 3. 本次活动为从零建立 Glossary，所以除了你负责的页面，你还可以在其他地方或者根据工作中的知识，进行 Glossary 填写；
 4. 如何提交：因为本次是抓虫，和以往不同。这次直接在 [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android) 页面，点击右上角 **Edit** 进行编辑。编辑好后点击页面右下角 **Save Page** 进行保存即可。
 
-**注：**本次主要从零开始创建 Glossary，大家看到翻译不当或者翻译错误之处，自己记录下，活动结束时统一收上来，交给 Android 团队进行修改。
+**注**：本次主要从零开始创建 Glossary，大家看到翻译不当或者翻译错误之处，自己记录下，活动结束时统一收上来，交给 Android 团队进行修改。
 
 ![](https://i.loli.net/2017/12/16/5a34e37d59b8c.jpg)
 
