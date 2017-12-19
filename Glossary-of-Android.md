@@ -720,7 +720,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| variant | 不同版本 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| | wzasd |
+| variant | 不同类型 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| variant 其实是变异体的意思，但是翻译变异体会有奇异，这里用类型区分，本质相同但是实际是另外一种形式的存在，但绝对不是变量| wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
