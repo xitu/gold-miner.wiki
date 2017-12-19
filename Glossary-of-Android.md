@@ -153,6 +153,7 @@
 | background thread | 后台线程 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为背景线程 | ReturnHttp402 |
 | backward compatibility | 向后兼容性 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| baseline | 基线 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
 | Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
 | behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
