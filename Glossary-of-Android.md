@@ -670,6 +670,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可| may7be
 | signing key | 签名密钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | wzasd |
 | SIMD | SIMD | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Single Instruction Multiple Data 的缩写，中文意思为单指令流多数据流，但英文缩写更常用，故不译最好 | Cielsk |
+| simultaneous | 同步 | [原文链接](https://developer.android.google.cn/distribute/best-practices/launch/launch-checklist.html) | Launch checklist | jelychow |
 | Single output | 唯一输出 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 计算机中常见的多输入单一输出模式 | wzasd |
 | Smart lock | 智能锁 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) |  | Vivienmm|
 | SMS | 短信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Short Messaging Service | SouthernBox |
