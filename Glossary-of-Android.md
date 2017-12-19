@@ -291,6 +291,7 @@
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
 | Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
+| Firebase Remote Config | Firebase Remote Config(远程配置) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
 | flavor | 概念 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 原文是风味，但是flavor dimension，在Android开发中是某一个代码块，查询朗文是有概念的意思，或者特性可能更好，译者更倾向于概念 |wzasd|
 | flavor dimensions | 产品特性区域 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#product-flavors) | 是Android做的产品特性的一个分组，用于构建时区分不同的版本，建议不翻译 |wzasd|
@@ -336,6 +337,7 @@
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
 | Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
+| Google Wallet | Google Wallet  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| 专用术语，不必翻译。| jianhui1012 |
 | GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
