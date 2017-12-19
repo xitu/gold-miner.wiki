@@ -721,8 +721,9 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| UI libraries | UI 库 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#why-it-works)| UI不需要翻译. | jianhui1012 |
 | UI logic | UI逻辑 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |UI不应该翻译为“布局”，此处直译即可| yanqiangmiffy |
+| UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
 | Unique product ID (also called its SKU) | 唯一商品 ID | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 每个应用内商品的唯一商品 ID  | RockZhai |
 | usability | 可用性 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | | Ryan Ducrohet |
