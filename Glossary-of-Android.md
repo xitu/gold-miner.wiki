@@ -752,7 +752,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | TrivialDrive_v2 | TrivialDrive_v2| [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google 在 GitHub 上提供的应用内购买官方示例应用 | RockZhai |
 | Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
-
+| Tween Animation | 补间动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) | |MummyDing|
 ### U
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
