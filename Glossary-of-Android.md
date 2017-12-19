@@ -679,6 +679,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
+| standalone tool | 独立工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 主要区别于集成开发中使用自带工具的情况。通常一个集成开发环境中包含多个工具，通过集成开发环境提供的入口可以启动它们，这种方式不是独立使用。一个独立工具是可以独立运行的 |Ryan Ducrohet|
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
