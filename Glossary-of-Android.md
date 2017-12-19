@@ -322,6 +322,7 @@
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Frame Animation | 帧动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) |  | MummyDing |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
