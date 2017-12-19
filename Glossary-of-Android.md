@@ -764,7 +764,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | whole archive | 无损存档  | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | GNU 文档规定 ld 的参数 --whole-archive 表示强制链接参数指定的静态库文件的全部内容，即必须链接未使用的库文件内容；原来的 “整个” 的直译法不如 “无损” 的意译法通顺 | Cielsk |
-| Widget(s) | 小部件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。 | Fred |
+| Widget(s) | 小部件/控件 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Should be used consistently.  Current documentation contains mixed use of 小部件 and 微件。/ 如前置词组为 UI组件名称，则译为“控件” | Fred & yuzhicong |
 | Wi-Fi | Wi-Fi | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 此处“Wi-Fi”保留即可，不需要翻译成WLAN | fredzzt |
 |WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
