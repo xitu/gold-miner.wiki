@@ -783,6 +783,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | vibration        |  振动| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    手机情景模式     | YangDejie   |
 | video conferencing app          |  视频会议应用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+|View Animation | 视图动画 | [原文链接](https://developer.android.com/guide/topics/graphics/view-animation.html)||MummyDing|
 |ViewPager | ViewPager | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|控件名,Layout manager that allows the user to flip left and right through pages of data|xurui1995|
 | view properties              | 视图属性  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
