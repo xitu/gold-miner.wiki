@@ -647,6 +647,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
 | RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
+| Remote Debugging | 远程调试 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  |menogen|
 | RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
 |response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
 |retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
