@@ -213,6 +213,7 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | console | 控制台 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | | LiJiahaoCoder |
 | compatibility |兼容性 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | | xiaoyusilen |
+| ConstraintLayout | 约束布局 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | | Ryan Ducrohet |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 | CoordinatorLayout | 约束布局 | [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | | MummyDing |
