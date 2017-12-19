@@ -270,7 +270,6 @@
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
 | Extension   |   扩展|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
-| under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
@@ -718,6 +717,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | user's experience | 用户体验 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Unpublish | 取消发布 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 取消发布 | Danny Lau |
+| under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
 
 ### V
 
