@@ -608,6 +608,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | RTTI | RTTI | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | RunTime Type Information 或 RunTime Type Identification 的缩写，常用英文术语，保持英文原文 | Cielsk |
+| run/run correctly | 运行/正确运行 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | 直译。表示应用程序运行中的一个时期。The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
