@@ -141,6 +141,7 @@
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 |Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| average revenue per paying user (ARPPU) | 平均每付费用户收入(ARPPU)  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/game-services.html#best-practices)| 手游收入指标名词，可通过 总收入/APA 计算得出，APA（Active Payment Account）：活跃付费用户数。| jianhui1012 |
 | Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
 
 ### B
@@ -336,6 +337,7 @@
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
+| Google Tag Manager | Google Tag Manager(Google 跟踪代码管理器) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
 | Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
 | Google Wallet | Google Wallet  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| 专用术语，不必翻译。| jianhui1012 |
 | GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
