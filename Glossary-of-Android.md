@@ -752,6 +752,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | UI widgets             | UI小部件  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | undefined symbol | undefined symbol | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 特定错误名无需翻译，因为原程序运行时的报错信息也是英文，此处保持英文原文方便使用者出错时检索原因 | Cielsk |
 | Unique product ID (also called its SKU) | 唯一商品 ID | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 每个应用内商品的唯一商品 ID  | RockZhai |
+| Uri | Uri |[原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 统一资源标志符（英语：Uniform Resource Identifier)是一个用于标识某一互联网资源名称的字符串。计算机用语 | wzasd |
 | usability | 可用性 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | | Ryan Ducrohet |
 | user experience| 用户体验 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | User Interface(UI)            | 用户界面  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
