@@ -574,6 +574,7 @@
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
 | OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
+|output buffer | 输出缓冲区 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  | menogen |
 
 ### P
 
