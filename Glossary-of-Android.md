@@ -111,7 +111,6 @@
 | Animation | 动画 | [原文链接](https://developer.android.com/training/animation/index.html) |         | MummyDing   |
 | Annotation(s) | 注解 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | Java 中一种代码级别的说明。可以声明在包、类、字段、方法、局部变量、方法参数等的前面，用来对这些元素进行说明，注释。| SumiMakito |
 | ANR | 应用无响应 | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | “Application not responding”的缩写，多用于描述应用程序 UI 线程被阻塞时导致的用户界面无响应问题。 | SumiMakito |
-| API | API | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | Application Programming Interface 的简称，即应用程序接口，社区常用英文原文，无需翻译 | Cielsk |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hook | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
 | API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie   |
