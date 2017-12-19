@@ -741,6 +741,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | targetSdkVersion | SDK目标版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。              | YangDejie   |
 | TaskStackBuilder | 通知的页面队栈管理者 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#DirectEntry) | 点击通知栏中的通知会直接跳转到对应的APP的某个界面，可以通过设置TaskStackBuilder指定之后返回的页面。 | corresponding |
 | tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
+| Temperature Sensors | 温度传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-temp) | |MummyDing|
 | texture      |   纹理| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | thin archive | 精简存档 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 专有名词，直译成 “瘦存档” 不便理解，参照 GNU ar 命令 T 参数含义，“精简” 更贴切 | Cielsk |
 |third-party payment| 第三方支付 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) | | Vivienmm|
