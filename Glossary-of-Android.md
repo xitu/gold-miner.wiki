@@ -343,6 +343,7 @@
 | GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
+|Gradle wrapper| Gradle wrapper|[原文链接](https://developer.android.google.cn/studio/write/lint.html)|Gradle wrapper是gradle的封装体，当执行gradlew命令时，gradle wrapper如果发现本地并没有安装gradle,会自动下载。保持原文更准确，无需翻译|Ryan Ducrohet|
 | Groovy | Groovy | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Groovy是一种基于JVM（Java虚拟机）的敏捷开发语言;Groovy 代码能够与 Java 代码很好地结合，也能用于扩展现有代码  | lifangwang |
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
  |Google Payments| Google Payments|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|谷歌支付|Imissyou1314|
