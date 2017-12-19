@@ -838,6 +838,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | WiMAX | WiMAX | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) | Worldwide Interoperability for Microwave Access 的简称，即全球互通微波存取，英文简称更常用，不译| Cielsk
 | window | 窗口| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |    | menogen |
 |WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
+| Wi-Fi Aware | Wi-Fi Aware |[原文链接](https://developer.android.com/guide/topics/connectivity/wifi-aware.html)| Android O 引入的一种 Wi-Fi 技术，能够将Wi-Fi的用处扩大到更大范围内，在无需蜂窝数据网络、Wi-Fi热点或GPS连接的情况下，就能获得就近连接的服务 |MummyDing|
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
 | Watch Face API | Android穿戴设备 表盘API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |   | xiaohiabin |
