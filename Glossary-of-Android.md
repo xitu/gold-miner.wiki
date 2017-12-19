@@ -681,6 +681,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Single output | 唯一输出 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 计算机中常见的多输入单一输出模式 | wzasd |
 | Smart lock | 智能锁 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) |  | Vivienmm|
 | SMS | 短信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Short Messaging Service | SouthernBox |
+| snapshot | 快照 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | snapshot代表当前某种事物的情况，这里指当前项目警告的集合 | Ryan Ducrohet |
 | sound        | 声音| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |      手机情景模式    | YangDejie   |
 | source set|源集|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
