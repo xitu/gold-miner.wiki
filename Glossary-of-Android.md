@@ -207,7 +207,8 @@
 | color palettes             | 调色板  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | compiler | 编译器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 |completion| 补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
-| component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| compat mode | 兼容模式 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  | menogen |   |
+ component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Compound views | 复合视图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | Compute shader       |  计算着色器| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |Configuration|配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
