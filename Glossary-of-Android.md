@@ -369,6 +369,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+|Hardware Acceleration | 硬件加速 | [原文链接](https://developer.android.com/guide/topics/graphics/hardware-accel.html) |  |MummyDing|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
 | Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
 |hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
