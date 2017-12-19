@@ -390,6 +390,7 @@
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
 |handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
+|H.264| H.264 |[原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia )| 一种视频编码标准| menogen|
 
 ### I
 
