@@ -440,6 +440,7 @@
 | link format | 符合格式要求的链接 | [原文链接](https://developer.android.google.cn/distribute/marketing-tools/linking-to-google-play.html) | 原文想表达的是“符合格式要求的链接” |  shawnlinboy |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
 | Lint |Lint工具|[原文出处](https://developer.android.google.cn/studio/write/lint.html)|Lint是一种静态代码扫描工具|Ryan Ducrohet|
+| Lint Report |Lint报告|[原文出处](https://developer.android.google.cn/studio/write/lint.html)|Lint扫描后的结果汇总|Ryan Ducrohet|
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
 | LLDB | LLDB  | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | LLDB调试器 | lifangwang |
 | location tracking | 位置跟踪 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
