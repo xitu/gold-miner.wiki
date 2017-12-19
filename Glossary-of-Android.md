@@ -278,7 +278,7 @@
 | endpoint | 终端地址 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) | |livmortis |
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
-
+| environment variables | 环境变量  |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 计算机中的高级语言中环境变量是很常用的一个名词 | wzasd |
 ### F
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
