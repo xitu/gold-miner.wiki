@@ -370,7 +370,6 @@
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | In-app products | 应用内商品 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 应用内可以用于购买的虚拟商品或服务之类  | RockZhai |
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
-| include  | 导入 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 指 “将库文件内容载入到当前文件中”，意译为 “导入” 比原文的 “包括”、“包含” 更贴切 | Cielsk |
 | Include | 加入 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | “Include the flag”多处翻译为“包含标志”，实际上应该取“put in”的意思，即加入  | fredzzt |
 | include search path | include 搜索路径 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 此处 “include” 特指 Android.mk 脚本中的 include 命令，保留英文为好 | Cielsk |
 | inclusion tree | 导入树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要与 “include” 的翻译一致 | Cielsk |
