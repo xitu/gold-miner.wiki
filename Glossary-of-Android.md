@@ -383,6 +383,7 @@
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
 |handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
 
 ### I
