@@ -309,6 +309,7 @@
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
+| Fused Location Provider | Fused Location Provider | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 提供融合的地理位置数据，这是一个Location相关的官方Api，故保留原文 | yuzhicong |
 
 ### G
 
