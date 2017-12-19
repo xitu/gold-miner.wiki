@@ -751,6 +751,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
+| wearables | 穿戴式设备 | [原文链接](https://developer.android.google.cn/wear/index.html) | Android文档里 可穿戴的东西特指，可穿戴的设备，所以译为 穿戴式设备 | yuzhicong |
 | wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | web API           |  web API | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | WebAudio           |  WebAudio（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
