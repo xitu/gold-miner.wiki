@@ -309,7 +309,7 @@
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
-| functional requirements | 功能性需求 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
+| functional requirement | 功能性需求 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | Fused Location Provider | Fused Location Provider | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 提供融合的地理位置数据，这是一个Location相关的官方Api，故保留原文 | yuzhicong |
 
 ### G
@@ -671,6 +671,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | STL | STL | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Standard Template Library 的缩写，C++ 常用英文术语，无需翻译 | Cielsk |
 | storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | storage buffers   |  存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
+| structural problem | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 如：表达式异常、变量未初始化等，这些问题属于结构性问题 | Ryan Ducrohet |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | Surface |  Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
