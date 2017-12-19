@@ -784,6 +784,8 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | transition  | 转场| [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |从一个场景到另一个场景的动画 |menogen|
 | Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
 | Tween Animation | 补间动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) | |MummyDing|
+| temporary cache files | 临时缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
+
 ### U
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
