@@ -79,6 +79,7 @@
 | Accessibility | 辅助功能 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#a11y) |  | yuzhicong |
 | Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
+| action                | action                                   | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
@@ -102,6 +103,7 @@
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Instrumented Tests | Android Instrumented Tests | [原文链接](https://developer.android.google.cn/studio/test/index.html) | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
 | Android Extension Pack    |   Android 扩展包|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |        | YangDejie   |
+| AndroidJUnitRunner    | AndroidJUnitRunner   |  [原文链接](https://developer.android.google.cn/studio/build/multidex.html) |          This is a well-known term. Keep English name | MiJack |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Android-powered devices | Android 设备 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 直译为由 Android 驱动的设备，不如译为 Android 设备，不失原意也通俗易懂  | RockZhai |
@@ -184,6 +186,7 @@
 | call           |  调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Canary Version |  金丝雀版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | Android Studio版本Bleeding Edge
 （一种最新的、因而也并非完美的技术）,大约周更。这是最早被发布的预览版本，为了能够在开发过程中获得生产环境的反馈。金丝雀版本会一直拥有最新的版本包括beta、stable发布版的更新。| wzasd |
+| category              | category                                 | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
@@ -233,6 +236,7 @@
 |-----|-----|-----|-------|-------|
 | Dalvik | Dalvik | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | This is a well-known term. Keep English name. | yazhi1992 |
 | dashboards | 信息中心 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 字面含义"仪表板",这里指Android文档中的信息中心页面 | xurui1995 |
+| dangerous permissions | 高危权限                                     | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) |                                          | MiJack|
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
@@ -241,6 +245,7 @@
 | debug build | 调试版本 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译成调试构建，太生硬了。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | Declare | 声明 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 声明变量，声明等，常见开发语言 | wzasd |
+| DEX                   | DEX                                      | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
@@ -390,6 +395,7 @@
 | incoming call         |  来电| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Indirect draw commands      |  间接绘制命令| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
+| intent filter         | intent 过滤器/ intent filter                | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
 | iterate | 迭代 | [原文链接](https://developer.android.google.cn/studio/features.html) | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
@@ -436,6 +442,7 @@
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | Language | 语言 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是字符、文字等使用哪国语言，区分于编程语言 | Ryan Ducrohet |
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
+| launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | Layout | 布局 |[原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html)|  | lekenny |
 | Layout Editor | 布局编辑器 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 相对于手工编写布局的XML文件，使用布局编辑器可以更方便的构建布局 | Ryan Ducrohet |
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
