@@ -477,6 +477,7 @@
 | metadata         |  元数据 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | minSdkVersion | 最低 SDK 版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan |
 | MMS | 彩信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Multimedia Messaging Service | SouthernBox |
+| MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
 | Muted | 柔和(的) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 描述颜色不用低调 | ReturnHttp402 |
 |module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
