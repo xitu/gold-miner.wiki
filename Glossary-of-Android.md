@@ -366,7 +366,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | icon | 图标 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
-| IDE | IDE | [原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html) |  | lekenny |
+| IDE | IDE | [原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html) | IDE，Integrated Development Environment | lekenny |
 | immersive | 沉浸式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | implementation | 安装 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html) |安装比强推更合适些 | createBean |
 | implicit Intent | 隐式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
