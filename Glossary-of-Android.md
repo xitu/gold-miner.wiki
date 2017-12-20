@@ -572,6 +572,7 @@
 | Navigation drawer | 抽屉式导航栏 | [原文链接](https://developer.android.com/training/implementing-navigation/nav-drawer.html) | 指隐藏于屏幕边缘（左或右）用来显示导航项目的容器，按原文及其展开折叠效果译为「抽屉式导航栏」。| SumiMakito |
 | Number Blocking | 号码拦截 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在支持平台中的号码拦截，并提供了一个框架API让服务提供商维护一个拦截号列表。 |alicemmm|
 | non-volatile memory | 非易失性存储器 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | 官方译为“非易失性内存”，非易失性内存应该是non-volatile RAM，技术文档还是该区分清楚RAM和ROM |wangjiewen|
+| NOVEMBER | 11月 | [原文链接](https://developer.android.google.cn/studio/index.html) | 官方没有翻译，此处应当翻译为“11月” | Jadyli |
 
 ### O
 
