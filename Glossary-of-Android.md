@@ -597,6 +597,7 @@
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
 | OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
 |output buffer | 输出缓冲区 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  | menogen |
+|overflow menu | 弹出菜单 | [原文链接](https://developer.android.google.cn/training/appbar/index.html) | 原译是“溢出菜单”，这里指点击应用栏的控件弹出类似popupwindow之类的菜单栏，应为“弹出菜单” | livmortis |
 
 ### P
 
