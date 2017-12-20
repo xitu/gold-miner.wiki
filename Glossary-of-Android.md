@@ -356,7 +356,7 @@
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Google Cardboard | Google Cardboard |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实头戴式显示器，专用术语，不必翻译 | the4thDusk |
-| Google Drive | Google Drive/Google云端硬盘 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Goolge官网的翻译是Google云端硬盘，但是国内网站(百度百科等)引用的比较多的还是Google Drive，所以建议用Google Drive。 | Jadyli |
+| Google Drive | Google Drive/Google 云端硬盘 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Goolge官网的翻译是Google云端硬盘，但是国内网站(百度百科等)引用的比较多的还是Google Drive，这是产品名，所以建议用Google Drive。 | Jadyli |
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
@@ -506,7 +506,7 @@
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
-| Manifest file | Manifest 文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
+| Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
