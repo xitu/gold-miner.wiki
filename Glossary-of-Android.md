@@ -749,6 +749,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
 | stable version | 稳定版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | 已经经过测试的成熟稳定版本，与开发版本preview version相对 | wzasd |
 | standalone tool | 独立工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 主要区别于集成开发中使用自带工具的情况。通常一个集成开发环境中包含多个工具，通过集成开发环境提供的入口可以启动它们，这种方式不是独立使用。一个独立工具是可以独立运行的 |Ryan Ducrohet|
+| state list drawable(s) | state list drawable(s) | [原文链接](https://developer.android.google.cn/design/material/index.html) | 官方译文译为“可绘制状态列表”，不能体现其是一种drawable的资源类型，保留原文更合适 | yuzhicong |
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
