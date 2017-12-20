@@ -354,7 +354,7 @@
 | general-purpose identifier | 通用标识符 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) |  | Danny Lau |
 | GLES31     |   GLES31|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   OpenGL ES 3.1      | YangDejie   |
 | Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
-| GNSS | GNSS | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 全球导航卫星系统(global navigation satellite system)的缩写 | yuzhicong |
+| GNSS | GNSS | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 全球导航卫星系统(global navigation satellite system)的缩写 | yuzhicong |
 | GNU | GNU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 |Google Cloud Platform|Google 云端平台|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
