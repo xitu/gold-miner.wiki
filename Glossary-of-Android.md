@@ -90,7 +90,7 @@
 | Animator  |  动画| [原文链接](https://developer.android.com/about/versions/android-4.4.html) | 动画 | menogen |  
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
-|AIDL | Android 接口定义语言 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。|SumiMakito|
+| AIDL | AIDL | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。翻译时可以注释下本词中文全称为 Android 接口定义语言 | SumiMakito & wangjiewen |
 |Allocation Tracker | Allocation Tracker | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存优化工具,保持英文 |xurui1995|
 |AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
 |Alternative layouts | 可供选择的布局 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) |  新加翻译 |shawnlinboy|
