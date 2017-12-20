@@ -529,6 +529,7 @@
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
 | Motion Sensors | 运动传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html)||MummyDing|
 |Multidex  |Multidex|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|主要功能是Dalvik可执行文件分包,保持英文|xurui1995|
+| Multidisplay | 多显示器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) |  | yuzhicong |
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multiple APKs | 多类型Apks | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |是为了构建不同屏幕密度或者SDK版本，类型不同  |wzasd|
