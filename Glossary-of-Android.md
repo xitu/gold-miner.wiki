@@ -607,6 +607,7 @@
 | pluggable components | 可插拔组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | plugin | 插件 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) |  | LiJiahaoCoder |
 |PMS|PMS| | PackageManagerService的缩写|huanglizhuo|
+| PNG | PNG | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUse9Patch) | Portable Network Graphic 的缩写，即便携式网络图形，一种无损压缩的位图图形格式；亦有非正式全名 PNG is Not GIF | Cielsk |
 | prebuilt binaries | 预构建二进制文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 翻译错误，“binaries” 意为二进制文件，而非 “库”；要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | Prebuilt Libraries | 预构建库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
 | prebuilt shared library  | 预构建共享库 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#var) | 要与文档 [使用预构建库](https://developer.android.google.cn/ndk/guides/prebuilts.html) 的术语 “prebuilt library” 翻译一致 | Cielsk |
