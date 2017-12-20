@@ -582,6 +582,7 @@
 | Number Blocking | 号码拦截 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在支持平台中的号码拦截，并提供了一个框架API让服务提供商维护一个拦截号列表。 |alicemmm|
 | non-volatile memory | 非易失性存储器 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | 官方译为“非易失性内存”，非易失性内存应该是non-volatile RAM，技术文档还是该区分清楚RAM和ROM |wangjiewen|
 | NOVEMBER | 11月 | [原文链接](https://developer.android.google.cn/studio/index.html) | 官方没有翻译，此处应当翻译为“11月” | Jadyli |
+| null | 空 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为null 指针异常，太别扭了，可以翻译为空指针异常或者直接用 NullPointException。 | Jadyli |
 
 ### O
 
@@ -812,7 +813,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
 | Tween Animation | 补间动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) | |MummyDing|
 | temporary cache files | 临时缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
-| Traceview | Traceview | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android的一个性能分析工具 | Jadyli |
+| Traceview | Traceview | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android 的一个性能分析工具 | Jadyli |
 | two-pane layout | 双窗格布局 | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) |  | Cielsk |
 
 ### U
