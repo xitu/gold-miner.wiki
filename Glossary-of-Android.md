@@ -669,20 +669,20 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
 | read-only relocations | 只读重定位 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 即 RELRO 技术，英文原文特意不使用缩写，故翻译（虽然 RELRO 更通用） | Cielsk |
 | real device | 真实设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) | 原文翻译为 "真实设备",我觉着 "真机" 更佳 | lekenny |
-|Rebuild Project| Rebuild Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | NFC 的一种工作模式 | SouthernBox |
+|Rebuild Project| Rebuild Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | recurring maintenance window | 定期维护时段 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
-| RemoteController           |  遥控器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  音乐控制接口     | menogen   |
-| RemoteControlClient           |  遥控器客户端 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  接收媒体控件事件的    | menogen   |
 | redacted version           |  删减版 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | RedHat Enterprise Linux | 红帽企业 Linux | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 红帽提供产品官方中文名，应遵照官方建议，可参考[官方中文网站](https://www.redhat.com/zh/technologies/linux-platforms/enterprise-linux) | Cielsk |
 | refactor | 重构 | [原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants) | 计算机中很常见词汇，代码的重新组织，以更适合修改功能，故摘录 | wzasd |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
+| RemoteController           |  遥控器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  音乐控制接口     | menogen   |
+| RemoteControlClient           |  遥控器客户端 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  接收媒体控件事件的    | menogen   |
 | RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
 | Remote Debugging | 远程调试 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  |menogen|
 | RenderScript | RenderScript | [原文链接](https://developer.android.com/guide/topics/renderscript/compute.html) | 专有名词不翻译。Android操作系统上的一套 API。它基于异构计算思想，专门用于密集型计算。 | SumiMakito |
