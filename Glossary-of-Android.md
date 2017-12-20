@@ -361,6 +361,7 @@
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
+|  Google Sign-In |  Google Sign-In | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 谷歌的登录产品，保持原文即可。 | Jadyli |
 | Google Tag Manager | Google Tag Manager(Google 跟踪代码管理器) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
 | Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
 | Google Wallet | Google Wallet  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| 专用术语，不必翻译。| jianhui1012 |
