@@ -69,6 +69,7 @@
 | AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | ABI | ABI | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | Application binary interface,应用程序二进制接口 | Jadyli |
+| A/B test(s) | A/B测试 |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)|  | the4thDusk |
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
 | Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
@@ -80,6 +81,7 @@
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
 | ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder & Jadyli |
+| AdMob | AdMob |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 谷歌的手机广告平台 | the4thDusk |
 | advanced graphics functionality   |   高级图形功能|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | Advanced SIMD (NEON) | 高级 SIMD(NEON) | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | “Advanced” 虽然大写表明词组为专业术语，但本身无特殊含义，原文词组的意思也是 “更高级的 SIMD 技术”，因而应该翻译；而 SIMD 和 NEON 均为业内专用缩写术语，不宜翻译，具体细节可参考中文维基百科词条 [高级SIMD（NEON）]
 | AdWords | Google广告服务 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html) | Google公司的广告服务产品，发布于2000年10月23日,官网地址：http://adwords.google.com | cancersyx |
@@ -224,6 +226,7 @@
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
 | CoordinatorLayout | 协调布局| [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | | MummyDing |
+| Core app quality | 核心应用质量 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)|  | the4thDusk |
 | Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cross-app | 跨平台app | [原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#ui-automator) | | livmortis |
@@ -257,6 +260,7 @@
 | dependency injection | 依赖注入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
 | design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
+| Desktop Head Unit (DHU) | DHU模拟器 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 原文中直接称为"模拟器"，指明是DHU模拟器更好。这是汽车应用的模拟器。 | the4thDusk |
 | detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
 | Developer options | 开发者选项 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) |  | LiJiahaoCoder |
 | development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
