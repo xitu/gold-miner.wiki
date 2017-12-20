@@ -648,6 +648,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | QuickOffice | QuickOffice | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌旗下移动办公软件 | SouthernBox |
+| QVGA | QVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Quarter VGA 的缩写，即 VGA 的四分之一尺寸，屏幕分辨率为320×240 | Cielsk |
 
 ### R
 
