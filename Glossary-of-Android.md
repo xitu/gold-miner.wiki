@@ -343,7 +343,7 @@
 | Gallery | 图库 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | GC | 垃圾回收 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
 | GCC  | GCC  | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
-| GcmNetworkManager | GCM网络管理器 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
+| GcmNetworkManager | GcmNetworkManager | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 类名，不用翻译。 | xurui1995 |
 |Generate Signed APK|生成签名应用|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
 | Gesture | 手势 | [原文链接](https://developer.android.com/training/gestures/index.html) | 比较通用且被接受较广泛的译名。 | SumiMakito |
