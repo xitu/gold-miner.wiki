@@ -811,6 +811,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Tile | Tile | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 快速设置是直接从通知栏中直接显示关键设置和操作的流行和简单的方法。在Android 7.0中，我们扩大了快速设置的范围，使其更加有用和便利。 |alicemmm|
 | Tween Animation | 补间动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) | |MummyDing|
 | temporary cache files | 临时缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
+| Traceview | Traceview | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android的一个性能分析工具 | Jadyli |
 | two-pane layout | 双窗格布局 | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) |  | Cielsk |
 
 ### U
