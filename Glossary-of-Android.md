@@ -290,6 +290,7 @@
 | Extension   |   扩展|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
+| elevation| 高度 |[原文链接](https://developer.android.google.cn/training/appbar/setting-up.html)| 在Material Design设计规范中，elevation普遍译为“高度”，指具有阴影效果的控件产生立体效果时，控件距离背景的高度（即Z轴长度），单位是dp。原译“仰角”不准确。 | livmortis |
 | empty states | 空态 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)| 当一个视图没有内容时的状态| xurui1995 |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
