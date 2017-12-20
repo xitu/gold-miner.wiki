@@ -70,7 +70,6 @@
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | ABI | ABI | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | Application binary interface,应用程序二进制接口 | Jadyli |
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
-| Accessibility | 辅助功能 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#a11y) |  | yuzhicong |
 | Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
 | action                | action                                   | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
