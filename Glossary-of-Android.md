@@ -448,7 +448,7 @@
 |-----|-----|-----|-------|-------|
 | Keyguard | 锁屏组件 | [原文链接](https://developer.android.com/reference/android/app/KeyguardManager.html) | 与“Lock screen”的概念并不冲突，此组件提供解锁（指纹、图案、PIN 或密码等）、锁屏通知显示、快速启动相机及显示日期/时间等功能的具体实现，由官方原版文档解释为有「控制键盘锁定及解锁」功能的组件。| SumiMakito |
 | Keystore | 密钥库 | [原文链接](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-keystore) | 存储密钥数据的容器。注意应译为「密钥」而非「秘钥」。| SumiMakito |
-| KitKat | 奇巧 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 指 Android 4.4 | SouthernBox |
+| KitKat | KitKat | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 不用翻译英文产品名称 | SouthernBox |
 | Kotlin | Kotlin | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Kotlin是JetBrains开发的基于JVM的语言，可以被用来开发Android程序 | lifangwang |
 | KSM | 内核同页合并 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Kernel Samepage Merging | SouthernBox |
 
@@ -456,7 +456,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| Label           |  标签(控件) | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Label |  标签(控件) | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Labeled icon| 带标签的图标| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | icon with labels|Vivienmm|
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | landscape | 横向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
@@ -487,7 +487,7 @@
 | Log Level | 日志等级 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log进行日志输出时，可以指定日志的等级,包括Verbose/Debug/Info/Warn/Error | lifangwang |
 | Log Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
-| logical break             |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| logical break |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | LOLLIPOP | 棒棒糖（Android 5.0） |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Android 5.0 -- November 2014: Lollipop. A flat one with beautiful shadows. But still tasty. | YangDejie |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
@@ -517,8 +517,8 @@
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
 | messaging app(s) | 通讯应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | messageStyle | 通知的聊天样式 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#messaging-style) | 通知的一种样式，适合聊天场景下使用。 | corresponding |
-| metadata |  元数据 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| MIME |  MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
+| metadata | 元数据 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| MIME | MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
 | minSdkVersion | 最低 SDK 版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan |
 | MMS | 彩信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Multimedia Messaging Service | SouthernBox |
 | MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
@@ -550,7 +550,7 @@
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | Native Development Kit | Native Development Kit |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
-| native support   |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
+| native support |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
@@ -621,7 +621,7 @@
 | print manager | 打印管理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入了打印框架 | SouthernBox |
 | print services | 打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | priority | 优先级 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 针对计算机中某些需要优先级的判断所需要的Glossary | wzasd   |
-| priority mode |  优先模式 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| priority mode |  优先模式 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | private key  | 私钥 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 密钥分为公钥还有私钥，这里是私钥，私有密钥，保证安全性 | wzasd   |
 | private mode | 独占模式 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/shared-preferences.html) | 原文:用专用模式打开它，从而仅允许您的应用访问文件。理由: 独占与共享相对 | wangjiewen |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
@@ -695,36 +695,36 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| sample project           |  示例项目（Android Studio） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| sample project |  示例项目（Android Studio）| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | scope | 范围 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | inspection scope检查范围 | Ryan Ducrohet |
 | screen | 界面 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文多处翻译为“屏幕”，实际上翻译为界面或者窗口更准确  | fredzzt |
 | screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
-| Screen capturing           |  屏幕采集 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Screen capturing |  屏幕采集 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | Screen orientation | 屏幕方向 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | screen record | 录屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 录制当前屏幕 | lifangwang |
-| Screen sharing           |  屏幕分享 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| screen density(densities)      |  屏幕像素密度 | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |   新加翻译      |  shawnlinboy   |
-| SDK              | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit                 | YangDejie   |
-| SDK Manager              | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager                | YangDejie   |
-| SDK Platform             | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件              | YangDejie   |
+| Screen sharing |  屏幕分享 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| screen density(densities) |  屏幕像素密度 | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |   新加翻译 | shawnlinboy |
+| SDK | 软件开发工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit | YangDejie   |
+| SDK Manager | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager | YangDejie |
+| SDK Platform | 平台开发软件工具包 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件 | YangDejie |
 | SDK tools | SDK自带工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |包含在SDK中的工具| Ryan Ducrohet |
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Select Deployment Target| Select Deployment Target|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
-| secure lock screen           |  安全锁屏 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   锁屏级别  | YangDejie   |
+| secure lock screen |  安全锁屏 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   锁屏级别  | YangDejie |
 | Sensor Coordinate System | 传感器坐标系统 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_overview.html#sensors-coords)||MummyDing|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
 | sensor | 传感器 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito|
-| sensitive notification           |  敏感通知| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     通知级别    | YangDejie   |
+| sensitive notification | 敏感通知| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     通知级别    | YangDejie |
 | sensor batching | 传感器批处理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen|
-| shader object      |  着色器对象| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| shader storage buffers   |   着色器存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
-| Shading language     |   着色语言 [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| shader object |  着色器对象| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| shader storage buffers | 着色器存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
+| Shading language | 着色语言 [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | shared library | 共享库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
@@ -753,17 +753,17 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | static library | 静态库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | status bar | 状态栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| stencil      |  模具| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| stencil |  模具| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | Step Counter | 计步器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，跟踪设备上一次重新启动以来的总步数 | SouthernBox |
 | Step Detector | 步测器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android 4.4 增加的传感器，根据分析加速度计，识别用户何时迈出步子 | SouthernBox |
 | STL | STL | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Standard Template Library 的缩写，C++ 常用英文术语，无需翻译 | Cielsk |
 | storage access framework | 存储访问框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| storage buffers   |  存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
+| storage buffers   |  存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | structural problem | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 如：表达式异常、变量未初始化等，这些问题属于结构性问题 | Ryan Ducrohet |
 | structural issue | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 等价于structural problem | Ryan Ducrohet |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
-| Surface |  Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Surface | Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | SVGA | SVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Super VGA 的缩写，即高级 VGA，屏幕分辨率为 800x600 | Cielsk |
 | sync adapter | 同步适配器 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | system audio           | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
