@@ -647,6 +647,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | NFC 的一种工作模式 | SouthernBox |
 | recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
+| recurring maintenance window | 定期维护时段 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
 | RemoteController           |  遥控器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  音乐控制接口     | menogen   |
 | RemoteControlClient           |  遥控器客户端 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  接收媒体控件事件的    | menogen   |
