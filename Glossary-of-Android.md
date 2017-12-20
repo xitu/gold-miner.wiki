@@ -129,6 +129,7 @@
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang |
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
+| Applications | 应用程序 | [原文链接](https://developer.android.google.cn/studio/install.html) | 原文没有翻译，中国的mac osx系统大多是中文，Applications文件夹在系统中显示为`应用程序` | Jadyli |
 | apps | 应用 | [原文链接](https://developer.android.google.cn/studio/index.html) |   | Jadyli |
 | app theme | app 主题 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文翻译为“应用主题背景”，app是已经被大家接受的术语，无需翻译，theme这里是指UI的主题风格 | Ryan Ducrohet |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
