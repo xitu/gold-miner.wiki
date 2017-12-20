@@ -506,7 +506,7 @@
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
-| Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
+| Manifest file | Manifest 文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
