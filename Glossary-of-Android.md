@@ -65,7 +65,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| AAPT | 安卓资源打包工具 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 该工具在SDK的build-tools目录下,该工具可以查看,创建,更新ZIP格式的文档附件(zip, jar, apk),也可将资源文件编译成二进制文件 | LiJiahaoCoder |
+| AAPT | AAPT | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 翻译时保留英文，在后面括号备注下 Android 资源打包工具。Android 资源打包工具在 SD K的 build-tools 目录下，该工具可以查看，创建，更新 ZIP 格式的文档附件(zip, jar, apk)，也可将资源文件编译成二进制文件 | LiJiahaoCoder & shawnlinboy |
 | AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | ABI | ABI | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | Application binary interface,应用程序二进制接口 | Jadyli |
