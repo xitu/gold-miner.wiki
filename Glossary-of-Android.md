@@ -701,6 +701,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
 |retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
 | right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
+| Ripple effect | 涟漪效果 | [原文链接](https://developer.android.com/reference/android/graphics/drawable/RippleDrawable.html) | Material Design 中引入的动画效果概念，依据字面意义结合动画效果翻译为「涟漪效果」，新华字典对于「涟漪」一词的描述为「水面被风吹起的细微波纹」。 | SumiMakito |
 
 ### S
 
