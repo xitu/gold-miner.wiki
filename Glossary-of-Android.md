@@ -595,6 +595,7 @@
 | Package Name | 应用的包名 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android每一个应用都有一个包名 | lifangwang |
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
 | PendingIntent | 等待的intent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的intent是立即执行，pendingIntent不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
+| peripheral device  | 外围设备 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) |  | Cielsk |
 | physics simulations | 物理仿真 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Picasso | Picasso | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known library. Keep English name | xurui1995 |
 | PID | PID | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 进程id | lifangwang |
