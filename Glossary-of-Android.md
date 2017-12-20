@@ -277,6 +277,7 @@
 | Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DSL | 领域专用语言 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 不像通用目的语言那样目标范围涵盖一切软件问题，而是专门针对某一特定问题的计算机语言 | wzasd |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
+| dynamic dependencies | 动态依赖方法 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html#using-apis) | 原译动态依赖关系，这里指不特定指示依赖库版本的一种添加依赖的方法，译为动态依赖方法更合适。| livmortis |
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
 
 ### E
