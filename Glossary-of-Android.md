@@ -273,7 +273,7 @@
 | Domain Specific Language (DSL) | 领域专用语言(SDL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法  | lifangwang |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Downloadable fonts | 可下载字体 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html#mm) | Android 8.0 new feature | yuzhicong |
-| Drawable(s) | 绘图对象 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片 | ReturnHttp402 |
+| Drawable(s) | Drawable(s) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片，翻译成绘图对象也不好 | ReturnHttp402 & Jadyli |
 | Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | DSL | 领域专用语言 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 不像通用目的语言那样目标范围涵盖一切软件问题，而是专门针对某一特定问题的计算机语言 | wzasd |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
