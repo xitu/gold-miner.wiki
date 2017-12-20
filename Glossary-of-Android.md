@@ -471,6 +471,7 @@
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | landscape | 横向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Language | 语言 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是字符、文字等使用哪国语言，区分于编程语言 | Ryan Ducrohet |
+| launcher | 启动器 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)|  | the4thDusk |
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
 | launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | Layout | 布局 |[原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html)|  | lekenny |
