@@ -105,6 +105,7 @@
 | Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Android-powered devices | Android 设备 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 直译为由 Android 驱动的设备，不如译为 Android 设备，不失原意也通俗易懂  | RockZhai |
 | Android Studio | Android Studio |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 目前最常用的安卓应用集成开发工具之一，不必翻译 | the4thDusk |
+| Android Support Repository |  Android 支持库 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为Android 支持存储库，应当直接翻译为Android 支持库 | Jadyli |
 | Android Profiler | Android Profiler |[原文链接](https://developer.android.com/studio/profile/android-profiler.html)| Android Studio 3.0 引入的性能监控工具,不作翻译 | MummyDing |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Android TV | Android TV |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的电视应用平台，不必翻译 | the4thDusk |
