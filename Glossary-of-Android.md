@@ -2,39 +2,32 @@
 
 本次活动是安卓文档捉虫，也就是将安卓官方的中文文档与英文文档进行比对，进行严格校对。挑出术语翻译不当的地方，然后填充 Android Glossary，这个 Glossary 之后就会成为全球开发者英译中的翻译规范。所以需要较高的水平，大家一定要认真对待中途有问题及时在群里沟通。
 
-
 ## 活动相关说明
 
 * 目标：改善 [Android 官方中文文档](https://developer.android.com/guide/index.html)翻译质量，统一 Android 技术术语翻译，完成 Android 文档的[中文 Glossary (术语表)](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)
 * 活动奖品：Google 帽衫、Google 运动折叠包、掘金鎏金水杯等。
 * 活动时间 2017.12.18-2018.01.17。
 
-
 ## 任务执行方式：
 
-1. 报名：微信私聊 [LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 发送验证信息：**GitHub 用户名 + 抓虫**；
-2. 是否报名成功：收到数字回复即报名成功，[LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 回复的数字为你负责的任务编号（本次任务基本类似，所以就不让自选了，直接分配）；
-3. 查看任务：下载[任务文件 Excel 表格](http://owih3rbbs.bkt.clouddn.com/%E6%8A%93%E8%99%AB%E4%BB%BB%E5%8A%A1%E5%88%86%E9%85%8D%E8%A1%A8%EF%BC%88%E5%8F%91%E5%B8%83%E7%89%88%EF%BC%89.xlsx)，找到自己的任务开始抓虫；
+1. 报名：先认真阅读本活动执行细则，学习完毕后，微信私聊 [LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 发送验证信息：**GitHub 用户名 + 明确注意事项**；
+2. 是否报名成功：收到 [LeviDing](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 回复报名成功即成功加入活动中；
+3. 开始你的抓虫活动吧；
 4. 任务提交：将抓到的“虫子”按照 Glossary 模板提交到 [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)。提交时注意时注意你提交的是否已经被别人提交过，防止重复，此外还需要注意按照英文字母排序；
 5. 任务审核：第一次审核时间为 12.23-12.24，如果管理员没有私聊你，就说明本阶段审核通过。第二次审核时间顺延至下个周末，以此类推；
 6. 排名公布：2018.01.13-14 为任务成果统计期，贡献排名将于 2018.01.15 公示，公示期一天，16 日统计获奖者快递信息，17 日开始进行礼物发放。
 
-下图为任务列表的截图：
-
-![](https://i.loli.net/2017/12/16/5a34cbde41a91.jpg)
-
-
 ## 如何抓虫
 
-1. 报名成功后会获得任务编号，下载[任务文件 Excel 表格](http://owih3rbbs.bkt.clouddn.com/%E6%8A%93%E8%99%AB%E4%BB%BB%E5%8A%A1%E5%88%86%E9%85%8D%E8%A1%A8%EF%BC%88%E5%8F%91%E5%B8%83%E7%89%88%EF%BC%89.xlsx)，找到对应编号任务，会看到对应的链接，这几个链接对应的页面就是你负责的；
-2. 将你负责页面的内容进行中英文比对（页面最下方可以切换语言），找到术语翻译不恰当的且适合添加到 Glossary 的，并添加到 Glossary 中；
+1. 查看 [Android 官方中文文档](https://developer.android.com/guide/index.html)；
+2. 将你查看的 [Android 官方中文文档](https://developer.android.com/guide/index.html)页面（任何页面）的内容进行中英文比对（页面最下方可以切换语言），找到术语翻译不恰当的且**适合添加到 Glossary 的**，并添加到 Glossary 中；
 
 ![](https://i.loli.net/2017/12/16/5a34cc00d391c.jpg)
 
 3. 本次活动为从零建立 Glossary，所以除了你负责的页面，你还可以在其他地方或者根据工作中的知识，进行 Glossary 填写；
 4. 如何提交：因为本次是抓虫，和以往不同。这次直接在 [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android) 页面，点击右上角 **Edit** 进行编辑。编辑好后点击页面右下角 **Save Page** 进行保存即可。
 
-**注**：本次主要从零开始创建 Glossary，大家看到翻译不当或者翻译错误之处，自己记录下，活动结束时统一收上来，交给 Android 团队进行修改。
+**注**：**本次主要从零开始创建 Glossary，大家看到翻译不当或者翻译错误之处，自己记录下，活动结束时统一收上来，交给 Android 团队进行修改。**
 
 ![](https://i.loli.net/2017/12/16/5a34e37d59b8c.jpg)
 
