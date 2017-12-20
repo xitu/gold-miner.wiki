@@ -79,7 +79,7 @@
 | Activity Manager | Activity 管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
-| ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder |
+| ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder & Jadyli |
 | advanced graphics functionality   |   高级图形功能|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | Advanced SIMD (NEON) | 高级 SIMD(NEON) | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | “Advanced” 虽然大写表明词组为专业术语，但本身无特殊含义，原文词组的意思也是 “更高级的 SIMD 技术”，因而应该翻译；而 SIMD 和 NEON 均为业内专用缩写术语，不宜翻译，具体细节可参考中文维基百科词条 [高级SIMD（NEON）]
 | AdWords | Google广告服务 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html) | Google公司的广告服务产品，发布于2000年10月23日,官网地址：http://adwords.google.com | cancersyx |
