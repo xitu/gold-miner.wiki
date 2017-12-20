@@ -456,7 +456,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| Label |  标签(控件) | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Label | 标签 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | Labeled icon| 带标签的图标| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | icon with labels|Vivienmm|
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | landscape | 横向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
