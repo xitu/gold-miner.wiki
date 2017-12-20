@@ -159,14 +159,12 @@
 | baseline | 基线 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
 | Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
-| behavior | 行为 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | 译为‘行为’是合适的  | xiaosongfu |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | Best Practices for Testing | 测试最佳实践 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | 原文为测试最佳做法，practices 译为实践会更好一点 |xiaoyusilen|
-|between|之间|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)|应当是在打开的编辑器标签之间导航不是之前导航|pcdack|
 | Binder | Binder | [原文链接](https://developer.android.com/reference/android/os/Binder.html) | 应保持原名不译。应用于进程间通信，用于提供调用服务的统一接口，简化进程间通信操作。| SumiMakito |
 | bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
-| blend mode     |   混合模式 [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| bluetooth  | 蓝牙 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
+| blend mode |   混合模式 [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| bluetooth | 蓝牙 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 | Bootloader | 启动引导程序 | [原文链接](https://source.android.com/setup/running) | Android 系统内核运行之前运行的一段小程序。 通过这段程序，可以初始化硬件设备、建立内存空间的映射图等。| SumiMakito |
 | breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
