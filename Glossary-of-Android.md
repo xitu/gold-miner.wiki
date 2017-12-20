@@ -93,7 +93,7 @@
 |AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
 |Alternative layouts | 可供选择的布局 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) |  新加翻译 |shawnlinboy|
 | Android | Android | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
-| Android App | Android App/Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android App和Android应用在原文中都存在，不统一。| chenjerry18 |
+| Android App | Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| 统一翻译成 Android 应用 | chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
