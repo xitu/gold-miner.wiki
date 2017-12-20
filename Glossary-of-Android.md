@@ -528,6 +528,7 @@
 | MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
 | Multimedia | 多媒体 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) | |  menogen |
 | Muted | 柔和(的) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 描述颜色不用低调 | ReturnHttp402 |
+| mock | 模拟(的) |[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html#mm)|  | yuzhicong |
 |module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
 | Motion Sensors | 运动传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html)||MummyDing|
