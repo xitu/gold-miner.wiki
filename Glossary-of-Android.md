@@ -316,6 +316,7 @@
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
 | Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
+| Firebase Cloud Messaging (FCM) | Firebase 云信息传递 (FCM) |  [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) | Google 官方提供了产品中文名称，但英文缩写无需翻译 | Cielsk |
 | Firebase Remote Config | Firebase Remote Config(远程配置) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
 | flavor | 概念 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 原文是风味，但是flavor dimension，在Android开发中是某一个代码块，查询朗文是有概念的意思，或者特性可能更好，译者更倾向于概念 |wzasd|
