@@ -463,6 +463,7 @@
 | Label           |  标签(控件) | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Labeled icon| 带标签的图标| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | icon with labels|Vivienmm|
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
+| landscape | 横向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Language | 语言 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是字符、文字等使用哪国语言，区分于编程语言 | Ryan Ducrohet |
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
 | launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
@@ -635,6 +636,7 @@
 Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
 | persistence behavior            |  持久化行为 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
+| portrait | 纵向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Position Sensors | 位置传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_position.html)||MummyDing|
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 |publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
