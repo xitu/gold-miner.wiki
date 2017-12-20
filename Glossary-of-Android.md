@@ -768,6 +768,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | storage buffers   |  存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | structural problem | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 如：表达式异常、变量未初始化等，这些问题属于结构性问题 | Ryan Ducrohet |
 | structural issue | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 等价于structural problem | Ryan Ducrohet |
+| Support-Annotations | Support-Annotations | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为支持注解库，这是库的名字，应该直接用英文 | Jadyli |
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | Surface | Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
