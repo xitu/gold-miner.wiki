@@ -177,9 +177,7 @@
 |build| 构建|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build APK(s)| 构建应用(s)|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 |Build Types| 构建类型|[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types)|构建不同的类型，会比较通用，所以摘出|wzasd|
-|Build Variant| Build Variant |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)|这里翻译成变体，其实是不同概念的类型，比如demo，full，是符合开发者的自己编写的名字来分类类型，variant有变异体的意思，所以应该为形式类型更加合适,因为分歧较多，建议不翻译|wzasd|
-|Build Variant| 构建变量 |[原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html#using-apis)|“构建变体”令人费解，“构建类型”其实是Build Types，Build Variant则是Build Types下的每一种构建类型的标识字段，用“变量”来称呼该“字段”比较合适|livmortis|
-|Build Variant| 构建配置 |[原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk)|我的理解是「构建配置」|may7be|
+| Build Variant | Build Variant |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)| 为了统一并且减少歧义，故保留英文，不进行翻译 | wzasd & livmortis & may7be |
 | Build System | 构建系统 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) |   | Jadyli |
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
 | Background Process | 后台进程| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | |alicemmm|
