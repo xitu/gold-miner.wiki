@@ -82,7 +82,7 @@
 | action                | action                                   | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
 | ActionBar | ActionBar | [原文链接](https://developer.android.google.cn/reference/android/support/v7/app/ActionBar.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | Action Bar | 操作栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| Actions on Google | Actions on Google | [原文链接]（https://developer.android.google.cn/distribute/best-practices/engage/index.html）| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
+| Actions on Google | Actions on Google | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Activity Manager | 活动管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
 | Adapter | 适配器 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
