@@ -427,6 +427,7 @@
 |Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | IPC | 进程间通信 | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Interprocess communication 进程间通信，是 Android 中为不同进程间通信提供的方案。|SumiMakito|
 |Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成仪器|caiyongji|
+|Instrumentation | Instrumentation|[原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#features)| Robotium和Espresso都是基于Android Instrumentation框架，前两者没有翻译，这里Instrumentation 也不建议翻译。|livmortis|
 |integer| 整数|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|不建议翻译成整数，应保留原样|Imissyou1314|
 | internal storage | 内部存储 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
 
