@@ -777,6 +777,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |strings| strings|[原文链接](https://developer.android.google.cn/studio/write/index.html)| strings在android中通常特指strings.xml文件并非泛指字符串|caiyongji|
 |Shared Preferences| Shared Preferences|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| Shared Preferences是android中可共享偏好的存储方法，不建议翻译|caiyongji|
 |SKU| SKU | [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|Stock Keeping Unit（库存量单位）|Imissyou1314|
+| Systrace | Systrace | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android的一个性能分析工具 | Jadyli |
 
 ### T
 
