@@ -224,6 +224,7 @@
 | CoordinatorLayout | 协调布局| [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | | MummyDing |
 | Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential | （身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
+| cross-app | 跨平台app | [原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#ui-automator) | | livmortis |
 | crossproduct | 向量积 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 是一种在向量空间中向量的二元运算，翻译中也称之为组合，不过使用数学名词应该比较合适 | wzasd |
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
