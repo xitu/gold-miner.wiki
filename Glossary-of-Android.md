@@ -624,6 +624,7 @@
 | priority | 优先级 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 针对计算机中某些需要优先级的判断所需要的Glossary | wzasd   |
 | priority mode |  优先模式 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | private key  | 私钥 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 密钥分为公钥还有私钥，这里是私钥，私有密钥，保证安全性 | wzasd   |
+| private mode | 独占模式 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/shared-preferences.html) | 原文:用专用模式打开它，从而仅允许您的应用访问文件。理由: 独占与共享相对 | wangjiewen |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | profiles | 数据 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文“collects execution profiles”中，翻译为“配置文件”，但翻译为数据更易于理解  | fredzzt |
 |Profile Your App Performance| 润色你的应用性能| [原文链接](https://developer.android.google.cn/studio/profile/index.html) ||shawnlinboy|
