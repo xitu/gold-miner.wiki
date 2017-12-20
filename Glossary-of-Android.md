@@ -187,8 +187,7 @@
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | call           |  调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| Canary Version |  金丝雀版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | Android Studio版本Bleeding Edge
-（一种最新的、因而也并非完美的技术）,大约周更。这是最早被发布的预览版本，为了能够在开发过程中获得生产环境的反馈。金丝雀版本会一直拥有最新的版本包括beta、stable发布版的更新。| wzasd |
+| Canary Version |  金丝雀版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | Android Studio版本Bleeding Edge（一种最新的、因而也并非完美的技术）,大约周更。这是最早被发布的预览版本，为了能够在开发过程中获得生产环境的反馈。金丝雀版本会一直拥有最新的版本包括beta、stable发布版的更新。| wzasd |
 | category              | category                                 | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
