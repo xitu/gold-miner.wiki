@@ -748,6 +748,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Support Library | Support Library |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred |
 | support library | 英文原文或支持库 |[原文链接](https://developer.android.google.cn/training/material/drawables.html)| 此处翻译为支持内容库不太通用 | ReturnHttp402 |
 | Surface |  Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| sync adapter | 同步适配器 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | system audio           | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
 | system UI | 系统界面 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
