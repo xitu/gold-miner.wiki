@@ -413,7 +413,7 @@
 | Indirect draw commands      |  间接绘制命令| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | intent filter         | intent 过滤器/ intent filter                | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
-| IntentService| 绑定服务|[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
+| IntentService| IntentService |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | Should keep English name. | xiaoyusilen |
 | interactions | 互动|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html#why-it-works) || createBean |
 | iterate | 迭代 | [原文链接](https://developer.android.google.cn/studio/features.html) | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
 |interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
