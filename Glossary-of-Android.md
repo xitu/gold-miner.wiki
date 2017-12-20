@@ -830,6 +830,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
+| VGA | VGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Video Graphics Array 的缩写，即视频图形阵列，一种电脑显示标准，一般指屏幕分辨率为 640x480 | Cielsk |
 | vibration        |  振动| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    手机情景模式     | YangDejie   |
 | video conferencing app          |  视频会议应用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |view | 视图 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
