@@ -679,7 +679,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | refactor | 重构 | [原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants) | 计算机中很常见词汇，代码的重新组织，以更适合修改功能，故摘录 | wzasd |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
-| release | release| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |release和debug在一起时，建议都不要翻译了。 | yazhi1992 |
+| release | release| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |release和debug在一起时，建议都不要翻译了。 | may7be|
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
 | RemoteController           |  遥控器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  音乐控制接口     | menogen   |
 | RemoteControlClient           |  遥控器客户端 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  接收媒体控件事件的    | menogen   |
