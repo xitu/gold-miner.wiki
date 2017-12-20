@@ -555,6 +555,7 @@
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
+| Neural Networks | 神经网络 | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | Android 8.1 new feature | yuzhicong |
 | NFC | 近场通信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication | SouthernBox |
 | Nine-Patch drawable(s) | Nine-Patch 图 | [原文链接](https://developer.android.google.cn/guide/practices/screens_support.html) | 请官方不要翻译成“九宫格图”，就算要强翻，国内普遍认可的翻译也是“点9图”，但仍然看起来很奇怪，建议保留 “Nine-Patch” 不翻 | shawnlinboy |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
