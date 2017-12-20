@@ -666,6 +666,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
 | read-only relocations | 只读重定位 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 即 RELRO 技术，英文原文特意不使用缩写，故翻译（虽然 RELRO 更通用） | Cielsk |
 | real device | 真实设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) | 原文翻译为 "真实设备",我觉着 "真机" 更佳 | lekenny |
 |Rebuild Project| Rebuild Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
@@ -682,26 +683,26 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
 | RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
+| RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
+| Remote Debugging | 远程调试 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  |menogen|
 | RenderScript | RenderScript | [原文链接](https://developer.android.com/guide/topics/renderscript/compute.html) | 专有名词不翻译。Android操作系统上的一套 API。它基于异构计算思想，专门用于密集型计算。 | SumiMakito |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 | resizing handle | 调整大小的控制柄 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | 原文:现在，您可以在每个角上看到大小调整手柄 | wangjiewen |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
 | resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA
-| resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
+|response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
+| resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
+|retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
+| right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
+| Ripple effect | 涟漪效果 | [原文链接](https://developer.android.com/reference/android/graphics/drawable/RippleDrawable.html) | Material Design 中引入的动画效果概念，依据字面意义结合动画效果翻译为「涟漪效果」，新华字典对于「涟漪」一词的描述为「水面被风吹起的细微波纹」。 | SumiMakito |
+
 | RTTI | RTTI | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | RunTime Type Information 或 RunTime Type Identification 的缩写，常用英文术语，保持英文原文 | Cielsk |
 | run/run correctly | 运行/正确运行 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | 直译。表示应用程序运行中的一个时期。The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
-| RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
-| Remote Debugging | 远程调试 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  |menogen|
-| RAM | 随机访问存储器| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  |alicemmm|
-|response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
-|retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
-| right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
-| Ripple effect | 涟漪效果 | [原文链接](https://developer.android.com/reference/android/graphics/drawable/RippleDrawable.html) | Material Design 中引入的动画效果概念，依据字面意义结合动画效果翻译为「涟漪效果」，新华字典对于「涟漪」一词的描述为「水面被风吹起的细微波纹」。 | SumiMakito |
 
 ### S
 
