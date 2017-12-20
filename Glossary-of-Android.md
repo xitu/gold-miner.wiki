@@ -89,6 +89,7 @@
 | ADB | 安卓调试工具 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. | LiJiahaoCoder |
 | advanced graphics functionality   |   高级图形功能|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | Advanced SIMD (NEON) | 高级 SIMD(NEON) | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | “Advanced” 虽然大写表明词组为专业术语，但本身无特殊含义，原文词组的意思也是 “更高级的 SIMD 技术”，因而应该翻译；而 SIMD 和 NEON 均为业内专用缩写术语，不宜翻译，具体细节可参考中文维基百科词条 [高级SIMD（NEON）]
+| AdWords | Google广告服务 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html) | Google公司的广告服务产品，发布于2000年10月23日,官网地址：http://adwords.google.com | cancersyx |
 | alarm        |  闹铃| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |(https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#%E9%80%B2%E9%9A%8ESIMD%EF%BC%88NEON%EF%BC%89) | Cielsk |
 | AlarmManger  |  闹铃管理器| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  闹铃功能服务 | menogen |  
 | Animator  |  动画| [原文链接](https://developer.android.com/about/versions/android-4.4.html) | 动画 | menogen |  
