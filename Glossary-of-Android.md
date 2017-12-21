@@ -652,6 +652,7 @@
 |Profile Your App Performance| 润色你的应用性能| [原文链接](https://developer.android.google.cn/studio/profile/index.html) ||shawnlinboy|
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 | Projects Overview | 项目概览 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_2) | 原文翻译错误 | Jadyli |
+| Project Svelte | 项目瘦身 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文未翻译 | yiguohan |
 | property | 属性 |[原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants)| 类包含的属性，在面向对象中很常用，故摘录 | wzasd |
 |Project|Project|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term when referring to **Project** Window|chenjerry18|
 |Property Animation|属性动画|[原文链接](https://developer.android.com/guide/topics/graphics/prop-animation.html)||MummyDing|
