@@ -605,6 +605,7 @@
 | Nine-Patch drawable(s) | Nine-Patch 图 | [原文链接](https://developer.android.google.cn/guide/practices/screens_support.html) | 请官方不要翻译成“九宫格图”，就算要强翻，国内普遍认可的翻译也是“点9图”，但仍然看起来很奇怪，建议保留 “Nine-Patch” 不翻 | shawnlinboy |
 | non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | non-secure screen content           |  非安全屏幕内容 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Normal Permission |  正常权限 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) | 正常权限不会直接给用户隐私权带来风险，与危险权限对立 | zhengtuqiang   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | notification area | 通知显示区域 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html) | 该区域一般在手机顶部状态栏左侧 | corresponding |
 | notification badge | 通知标识 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Badges) | 显示在APP图标右上角，表示这个APP有未读或未处理信息。 | corresponding |
@@ -646,6 +647,7 @@
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
 | PendingIntent | PendingIntent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的 intent 是立即执行，PendingIntent 不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
 | peripheral device  | 外围设备 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) |  | Cielsk |
+| permission  | 权限 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) | android 系统的安全机制之一 | zhengtuqiang |
 | physics simulations | 物理仿真 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Picasso | Picasso | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known library. Keep English name | xurui1995 |
 | PID | PID | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 进程id | lifangwang |
