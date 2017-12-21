@@ -163,6 +163,7 @@
 | backward compatibility | 向后兼容性 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | baseline | 基线 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
+| batch file | 批处理文件 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) | | LiJiahaoCoder |
 | Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
 |behind the scenes|在后台|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|原译将该词组忽略没有翻译，这里应该指“在后台”运行的操作。|livmortis|
