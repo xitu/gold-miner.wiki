@@ -509,6 +509,7 @@
 | Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
 | logical break |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | LOLLIPOP | Lollipop |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | A flat one with beautiful shadows. But still tasty. | YangDejie |
+| looper | looper | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#other) | 官方译文译作“环路”，应保留原文，指代的是Looper类的实例对象 | yuzhicong |
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |localized| 当地| [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|应该翻译:本地|Imissyou1314|
