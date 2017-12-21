@@ -728,7 +728,6 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | scope | 范围 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | inspection scope检查范围 | Ryan Ducrohet |
-| Scoped Directory Access | 作用域目录访问 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-samples.html) | Android 7.0 new feature | yuzhicong |
 | screen | 界面 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文多处翻译为“屏幕”，实际上翻译为界面或者窗口更准确  | fredzzt |
 | screen capture | 截屏 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 获取当前屏幕截图  | lifangwang |
 | Screen capturing |  屏幕采集 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
@@ -904,6 +903,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
+|Welcome screen  |欢迎界面 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#ndk) |原文翻译为"'Welcome'屏幕"  |yiguohan|
 |Wheel  |Wheel | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
