@@ -496,6 +496,7 @@
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| locale-specific | 特定语言环境 | [原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)| Android国际化选择语言环境 |wzasd|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
 | Lock screen notification          |  锁定屏幕通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Log | Log | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Log是Android中提供输出日志功能的工具类 | lifangwang |
