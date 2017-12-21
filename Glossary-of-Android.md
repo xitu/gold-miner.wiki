@@ -849,6 +849,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | user segment | 用户段 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 原文翻译为细分，实际意思是指的是不同的用户段。|jianhui1012 |
 | Unpublish | 取消发布 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 取消发布 | Danny Lau |
 | under real-world conditions | 真机的条件下 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：在真实的条件下。但是意思应该是：在真机的条件下 | silencezwm |
+|USB | USB |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 术语不需要翻译| silencezwm |
 
 ### V
 
