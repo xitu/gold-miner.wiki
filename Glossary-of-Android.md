@@ -276,7 +276,8 @@
 |Directional Pad | 方向键 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
-| Domain Specific Language (DSL) | 领域专用语言(DSL) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原文翻译为“域特定语言 (DSL)”，修改为更具有普适性的说法。不像通用目的语言那样目标范围涵盖一切软件问题，而是专门针对某一特定问题的计算机语言。 | lifangwang & wzasd |
+| Domain Specific Language (DSL) | 领域专用语言(DSL) | [原文链接]
+| Display size | 显示大小 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此处中文翻译源自Android7.0中文版 | yiguohan |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Downloadable fonts | 可下载字体 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html#mm) | Android 8.0 new feature | yuzhicong |
 | dpi | dpi/分辨率 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | 表示mdpi、hdpi、ldpi等文件夹名字时要用英文，其他场景可以翻译成高分辨率(hdpi)、中分辨率(mdpi) | Jadyli |
