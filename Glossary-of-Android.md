@@ -793,6 +793,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | simultaneous | 同步 | [原文链接](https://developer.android.google.cn/distribute/best-practices/launch/launch-checklist.html) | Launch checklist | jelychow |
 | Single output | 唯一输出 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 计算机中常见的多输入单一输出模式 | wzasd |
 | Smart lock | 智能锁 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) |  | Vivienmm|
+| smart reply | 智能回复 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#smart-reply) | Android佩戴设备可以设置智能回复。收到信息后，会自动生成智能的回应内容，供用户快速发送。 | corresponding |
 | SMS | 短信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Short Messaging Service | SouthernBox |
 | snapshot | 快照 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 通常snapshot使用的是引申义，即对一个事物的大致印象 | Ryan Ducrohet |
 | sound        | 声音| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |      手机情景模式    | YangDejie   |
