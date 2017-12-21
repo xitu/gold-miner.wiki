@@ -261,7 +261,7 @@
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
 | dependency injection | 依赖注入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | deprecated  | 已废弃 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  |sahadev|
-| design layout| 设计布局| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  |Vivienmm|
+| design layout | design layout| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | design layout 保留英文不译 | Vivienmm & jianhui1012 |
 | Desktop Head Unit (DHU) | DHU模拟器 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 原文中直接称为"模拟器"，指明是DHU模拟器更好。这是汽车应用的模拟器。 | the4thDusk |
 | detectors | 检测器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |dectecttor翻译为“检测器”比较合适，而不是“检测程序”| yanqiangmiffy |
 | Developer options | 开发者选项 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) |  | LiJiahaoCoder |
@@ -690,7 +690,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | RedHat Enterprise Linux | 红帽企业 Linux | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 红帽提供产品官方中文名，应遵照官方建议，可参考[官方中文网站](https://www.redhat.com/zh/technologies/linux-platforms/enterprise-linux) | Cielsk |
 | refactor | 重构 | [原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants) | 计算机中很常见词汇，代码的重新组织，以更适合修改功能，故摘录 | wzasd |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
-| RelativeLayout | 相对布局 | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | | yazhi1992 |
+| RelativeLayout | RelativeLayout | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | RelativeLayout 不翻译 | yazhi1992 & jianhui1012 |
 | release | release| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |release和debug在一起时，建议都不要翻译了。 | may7be|
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
 | RemoteController           |  遥控器 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  音乐控制接口     | menogen   |
