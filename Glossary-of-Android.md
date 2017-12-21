@@ -848,7 +848,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |Tap(touch) | Tap(touch) |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按（触摸）。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Touch and hold | Touch and hold |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：触摸并按住。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Type | Type |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：键入。因为后面有该功能介绍，所以不需要翻译| silencezwm |
-
+|Toggle trackball mode | Toggle trackball mode |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：切换轨迹球模式。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 ### U
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
