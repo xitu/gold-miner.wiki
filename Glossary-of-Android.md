@@ -164,6 +164,7 @@
 | baseline | 基线 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
 | Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
+|behind the scenes|在后台|[原文链接]https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|原译将该词组忽略没有翻译，这里应该指“在后台”运行的操作。|livmortis|
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | Best Practices for Testing | 测试最佳实践 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | 原文为测试最佳做法，practices 译为实践会更好一点 |xiaoyusilen|
 | Binder | Binder | [原文链接](https://developer.android.com/reference/android/os/Binder.html) | 应保持原名不译。应用于进程间通信，用于提供调用服务的统一接口，简化进程间通信操作。| SumiMakito |
