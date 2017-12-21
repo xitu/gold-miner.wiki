@@ -447,6 +447,7 @@
 |Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成仪器|caiyongji|
 |integer| 整数|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|不建议翻译成整数，应保留原样|Imissyou1314|
 | internal storage | 内部存储 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
+|Install an APK | Install an APK |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：安装 APK。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 
 ### J
 
@@ -563,6 +564,7 @@
 | managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
 | Multi-locale Support | 多语言支持| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在允许用户在“设置”中选择多个区域设置，以更好地支持双语使用情况。 |alicemmm|
+|Menu | Menu |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：菜单。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 ### N
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
