@@ -94,7 +94,7 @@
 | AIDL | AIDL | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。翻译时可以注释下本词中文全称为 Android 接口定义语言 | SumiMakito & wangjiewen |
 |Allocation Tracker | Allocation Tracker | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存优化工具,保持英文 |xurui1995|
 |AMS|AMS|| ActivityManagerService的缩写|huanglizhuo|
-|Alternative layouts | 可供选择的布局 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) |  新加翻译 |shawnlinboy|
+| Alternative layouts | 可供选择的布局 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) |  |shawnlinboy|
 | Android | Android | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 | Android App | Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| 统一翻译成 Android 应用 | chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
@@ -118,17 +118,17 @@
 | ANR | 应用无响应 | [原文链接](https://developer.android.com/guide/components/processes-and-threads.html) | “Application not responding”的缩写，多用于描述应用程序 UI 线程被阻塞时导致的用户界面无响应问题。 | SumiMakito |
 | API | API版本3 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-permission)| remove the virsion3| Imissyou1314 |
 | API hook | API 钩子 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#audio) | 直译。不仅在 Android 相关领域及话题下使用，在安全领域的博客文章中也十分常见。Literal translation. “API 钩子” has been accepted by many Xposed plugin developers and hackers. It is widely used in many blog posts even outside the Android topic. | SumiMakito |
-| API Level             | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie   |
+| API Level | API级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | API Level is an integer value that uniquely identifies the framework API revision offered by a version of the Android platform.              | YangDejie |
 | API version | API 版本 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | "安卓安装包", this is a common term, keep English name. | LiJiahaoCoder |
 | APK Packager | APK打包程序 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
-| app bars             | 应用栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| app bars | 应用栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | app's activities | 应用的activities | [原文链接](https://developer.android.google.cn/training/appbar/index.html) |原译“应用活动”，这里activities不必翻译 | livmortis |
 | Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang |
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
-| apps | 应用 | [原文链接](https://developer.android.google.cn/studio/index.html) |   | Jadyli |
+| apps | 应用 | [原文链接](https://developer.android.google.cn/studio/index.html) |  | Jadyli |
 | app theme | app 主题 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文翻译为“应用主题背景”，app是已经被大家接受的术语，无需翻译，theme这里是指UI的主题风格 | Ryan Ducrohet |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | assembler | 汇编器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 通用用法，可参考中文维基百科词条 [汇编语言#工具](https://zh.wikipedia.org/wiki/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80#%E5%B7%A5%E5%85%B7) | Cielsk |
