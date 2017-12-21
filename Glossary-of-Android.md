@@ -755,6 +755,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | shell | 命令解析器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
 | Shortcut | Shortcut | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | 这是从Android 7.1开始的新特性名词，意为"快捷方式", 但是和桌面上的图标有所不同，译为快捷方式具有歧义，所以保留原文。 | yuzhicong |
 | signature permission | 签名权限 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
+| signed | 签名的 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) | 原译为“签署”，加密领域习惯翻译签名。 | livmortis|
 | Signing | 签名 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 译文中多处Singing/sign被翻译为签署，签名更符合中文阅读习惯 | lifangwang |
 | Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可| may7be
 | signing key | 签名密钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | wzasd |
