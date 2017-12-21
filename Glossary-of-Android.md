@@ -215,7 +215,7 @@
  component | 组件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Compound views | 复合视图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | Compute shader |  计算着色器| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-|Configuration|配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| Configuration |配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | ContentResolver | ContentResolver |[原文链接](https://developer.android.com/about/versions/android-4.4.html)| Android 应用程序之间数据共享  | menogen |
 | Context | 上下文/Context | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 译为「上下文」（抽象概念）时，可近似理解为与「环境变量」同概念的术语，指供代码正常运行的抽象环境（如外部变量）；当指代 Context 类时（实在概念），建议保持原名不译。（感谢 shawnlinboy 的建议） | SumiMakito & shawnlinboy |
@@ -224,10 +224,10 @@
 | Configuring Build Variants | 配置构建变量 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Original translation for "varaiants" is "变体";"变量" is more suitable | lifangwang |
 | console | 控制台 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | | LiJiahaoCoder |
 | compatibility |兼容性 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | | xiaoyusilen |
-| ConstraintLayout | 约束布局 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | | Ryan Ducrohet |
+| ConstraintLayout | ConstraintLayout | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 保留英文 ConstraintLayout | Ryan Ducrohet |
 |consumption reques| 消耗请求| [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|消费请求|Imissyou1314|
 | contextual action | 上下文操作 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-text-selection) | | yazhi1992 |
-| CoordinatorLayout | 协调布局| [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | | MummyDing |
+| CoordinatorLayout | CoordinatorLayout | [原文链接](https://developer.android.com/reference/android/support/design/widget/CoordinatorLayout.html) | 保留英文 CoordinatorLayout | MummyDing |
 | Core app quality | 核心应用质量 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)|  | the4thDusk |
 | Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential |（身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
