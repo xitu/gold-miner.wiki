@@ -738,6 +738,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Select Deployment Target| Select Deployment Target|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
+| Secure Element |  安全元件 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) | 原译“安全元素”，这里是指移动技术NFC中的SE元件，结构为一个MCU+片上RAM。“安全元件”是通用译法。 | livmortis|
 | secure lock screen |  安全锁屏 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   锁屏级别  | YangDejie |
 | Sensor Coordinate System | 传感器坐标系统 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_overview.html#sensors-coords)||MummyDing|
 | Service| 服务 |[原文链接](https://developer.android.google.cn/reference/android/app/Service.html) | | yazhi1992 |
