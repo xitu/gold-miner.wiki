@@ -698,7 +698,8 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 | resizing handle | 调整大小的控制柄 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | 原文:现在，您可以在每个角上看到大小调整手柄 | wangjiewen |
 |resource-intensive | 资源密集型 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html#overview)| | xiaoyusilen |
-| resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA
+| resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
+| resource type | 资源类型 | [原文链接](https://developer.android.google.cn/guide/topics/resources/available-resources.html) | Android定义了很多属于自己的资源类型，故摘出 | wzasd |
 |response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
