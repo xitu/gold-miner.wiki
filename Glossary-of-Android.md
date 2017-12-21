@@ -468,6 +468,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Key | 密钥 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) | | LiJiahaoCoder|
 | Keyguard | 锁屏组件 | [原文链接](https://developer.android.com/reference/android/app/KeyguardManager.html) | 与“Lock screen”的概念并不冲突，此组件提供解锁（指纹、图案、PIN 或密码等）、锁屏通知显示、快速启动相机及显示日期/时间等功能的具体实现，由官方原版文档解释为有「控制键盘锁定及解锁」功能的组件。| SumiMakito |
 | Keychain | Keychain  | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#WhichShouldIUse) | 建议保留不译。| livmortis |
 | Keystore | 密钥库 | [原文链接](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-keystore) | 存储密钥数据的容器。注意应译为「密钥」而非「秘钥」。| SumiMakito |
