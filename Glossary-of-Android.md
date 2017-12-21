@@ -199,6 +199,7 @@
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
 | Chrome OS | Chrome操作系统 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | ChromeBook笔记本电脑运行的操作系统 |zhengtuqiang|
+| Chronometer | 计时器 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#custom) | 简易的计时器，可以用来正计时或者倒计时 | corresponding |
 | circular reveal | 循环展示动画 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 一种通过圆形展开和收缩显示视图的动画行为。"circular"有"循环"的意思，“reveal”有“展示”之意。而且在原文中应该是三个词 circular reveal animations 连起来是一个固定的 glossary。circular reveal animations 按原文翻译“循环展示动画即可。 | yiguohan |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
