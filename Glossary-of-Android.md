@@ -284,6 +284,7 @@
 | dpi | dpi/分辨率 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | 表示mdpi、hdpi、ldpi等文件夹名字时要用英文，其他场景可以翻译成高分辨率(hdpi)、中分辨率(mdpi) | Jadyli |
 | Drawable(s) | Drawable(s) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不能翻译成图片，翻译成绘图对象也不好 | ReturnHttp402 & Jadyli |
 | Drive | 驱动 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Dump | 转储 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html#Syntax) | | LiJiahaoCoder |
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 | dynamic dependencies | 动态依赖方法 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html#using-apis) | 原译动态依赖关系，这里指不特定指示依赖库版本的一种添加依赖的方法，译为动态依赖方法更合适。| livmortis |
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
