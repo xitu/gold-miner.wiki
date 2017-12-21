@@ -722,6 +722,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | RemoteControlClient           |  遥控器客户端 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  接收媒体控件事件的    | menogen   |
 | RemoteInput | 远程输入 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |  |xiaohaibin|
 | Remote Debugging | 远程调试 | [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  |menogen|
+| RemoteViews | 远程View | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#custom) | 用于描述在其他进程中的view组合 | corresponding |
 | RenderScript | RenderScript | [原文链接](https://developer.android.com/guide/topics/renderscript/compute.html) | 专有名词不翻译。Android操作系统上的一套 API。它基于异构计算思想，专门用于密集型计算。 | SumiMakito |
 | Reprocessing API | （图像）再处理 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 文档中没有给出译名，根据小节内容进行翻译。It has not yet been translated in the document. Literally translated. | SumiMakito |
 | resizing handle | 调整大小的控制柄 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | 原文:现在，您可以在每个角上看到大小调整手柄 | wangjiewen |
