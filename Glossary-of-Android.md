@@ -434,6 +434,7 @@
 |interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | interface elements | 界面元素| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
 |Interpolator|插值器|[原文链接](https://developer.android.com/reference/android/view/animation/Interpolator.html)||MummyDing|
+| interval of time |时段|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|这里指“时段”而非“时间间隔”：“密钥被授权使用的时段”|livmortis|
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |Instrumentation | Instrumentation|[原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#features)| 在Android自动化测试中，Robotium和Espresso都是基于Android Instrumentation框架，前两者没有翻译，这里Instrumentation 也不建议翻译。|livmortis|
