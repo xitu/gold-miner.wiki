@@ -616,6 +616,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| package domain | 软件包的标识域 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文翻译为“软件包网域” | yiguohan |
 | Package Name | 应用的包名 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android每一个应用都有一个包名 | lifangwang |
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
 | PendingIntent | PendingIntent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的 intent 是立即执行，PendingIntent 不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
