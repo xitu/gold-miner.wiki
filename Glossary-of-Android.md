@@ -316,6 +316,7 @@
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 | environment variables | 环境变量  |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 计算机中的高级语言中环境变量是很常用的一个名词 | wzasd |
 | ethernet | 以太网 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) |  | Cielsk |
+| excludeFromRecents | 不在recent列表中显示 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | activity的属性，在Manifest.xml中配置。设置为true时，不在recent(一直按Home键显示的)列表中显示，默认为false | corresponding |
 | extends | 继承 |[原文链接](https://developer.android.google.cn/training/appbar/setting-up.html) | “Make sure the activity extends AppCompatActivity”，原文翻译为“扩展”，这里是指类的继承 | livmorts |
 |External Storage | 外部存储 |[原文链接](https://developer.android.google.cn/about/versions/android-4.4.html#Behaviors) | 数据存储类型 | menogen |
 ### F
