@@ -752,6 +752,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | sample project |  示例项目（Android Studio）| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| sandbox | 沙盒 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) |         | zhengtuqiang   |
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | scope | 范围 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | inspection scope检查范围 | Ryan Ducrohet |
