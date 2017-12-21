@@ -836,7 +836,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Tween Animation | 补间动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) | |MummyDing|
 | temporary cache files | 临时缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
 | Traceview | Traceview | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android 的一个性能分析工具 | Jadyli |
-| two-pane layout | 双窗格布局 | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) |  | Cielsk |
+| two-pane layout | two-pane layout | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) | two-pane layout 保留不翻译 | Cielsk & jianhui1012 |
 
 ### U
 
