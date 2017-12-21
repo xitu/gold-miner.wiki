@@ -522,6 +522,7 @@
 |-----|-----|-----|-------|-------|
 | Make | Make | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 特定的工具名，无需翻译 | Cielsk |
 | macro function | 宏函数 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
+| Magnification gesture | 放大手势 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此翻译源自Android7.0中文版 | yiguohan |
 | makefile | makefile | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 专有名词，中文社区大都使用英文原文，无需翻译 | Cielsk |
 | Make Module|make组件 | [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
