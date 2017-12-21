@@ -842,6 +842,10 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | temporary cache files | 临时缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
 | Traceview | Traceview | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android 的一个性能分析工具 | Jadyli |
 | two-pane layout | two-pane layout | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) | two-pane layout 保留不翻译 | Cielsk & jianhui1012 |
+|Tap(touch) | Tap(touch) |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按（触摸）。因为后面有该功能介绍，所以不需要翻译| silencezwm |
+|Touch and hold | Touch and hold |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：触摸并按住。因为后面有该功能介绍，所以不需要翻译| silencezwm |
+
+|Type | Type |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：键入。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 
 ### U
 
