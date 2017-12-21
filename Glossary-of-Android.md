@@ -304,6 +304,7 @@
 | elevation| 高度 |[原文链接](https://developer.android.google.cn/training/appbar/setting-up.html)| 在Material Design设计规范中，elevation普遍译为“高度”，指具有阴影效果的控件产生立体效果时，控件距离背景的高度（即Z轴长度），单位是dp。原译“仰角”不准确。 | livmortis |
 | empty states | 空态 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)| 当一个视图没有内容时的状态| xurui1995 |
 | embedded JDK | 内置JDK |[原文链接](https://developer.android.google.cn/studio/troubleshoot.html)| 原译为捆绑的JDK，似有不妥| Yunme |
+| embedded space | 内置空间 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html#Syntax) | | LiJiahaoCoder |
 |Emulated Performance | 仿真性能 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulator | 模拟器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | emulators | 模拟器 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“模拟器/设备实例”，”How adb works”章节中多次将emulators翻译为“模拟器/设备”而实际上大多是模拟器所特有的行为，并不适用于真实设备  | fredzzt |
