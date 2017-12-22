@@ -78,8 +78,7 @@
 | Actions on Google | Actions on Google | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Activity Manager | Activity 管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
-|	Activity Transitions	|	Activity过渡	|	 [原文链接](https://developer.android.google.cn/training/material/animations.html)	|		|	MiJack	|
-
+|Activity Transitions|Activity过渡|[原文链接](https://developer.android.google.cn/training/material/animations.html)| |MiJack	|
 | Adapter | 适配器/Adapter | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | Adapter 可以翻译成适配器，但是同时 Adapter 也是 Android 中的类。所以应该按照语境区别对待。 | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
 | ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder & Jadyli |
