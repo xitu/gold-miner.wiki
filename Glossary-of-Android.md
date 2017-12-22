@@ -209,6 +209,7 @@
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| CMake | CMake |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 |codebase| 基准代码 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
 |code-completion| 编码补全|[原文链接](https://developer.android.google.cn/studio/write/index.html)| 强调补全动作而非‘完成’状态|caiyongji|
 | Code Coverage | 代码覆盖范围 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
@@ -807,6 +808,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | smart reply | 智能回复 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#smart-reply) | Android佩戴设备可以设置智能回复。收到信息后，会自动生成智能的回应内容，供用户快速发送。 | corresponding |
 | SMS | 短信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Short Messaging Service | SouthernBox |
 | snapshot | 快照 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 通常snapshot使用的是引申义，即对一个事物的大致印象 | Ryan Ducrohet |
+| SO file | SO文件 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK构建工具中编译C/C++后生成的文件 | sahadev |
 | sound        | 声音| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |      手机情景模式    | YangDejie   |
 | source set|源集|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
