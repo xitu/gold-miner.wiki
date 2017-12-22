@@ -652,6 +652,7 @@
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
 | OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
+| Oreo | Oreo | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html) | Smarter, faster and more powerful than ever. The world's favorite cookie is your new favorite Android release. API 26 or 27, Android 8.0, 8.1,  Android 奥利奥，17年发布的新版本 | lknlll |
 |output buffer | 输出缓冲区 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  | menogen |
 |overflow menu | 弹出菜单 | [原文链接](https://developer.android.google.cn/training/appbar/index.html) | 原译是“溢出菜单”，这里指点击应用栏的控件弹出类似popupwindow之类的菜单栏，应为“弹出菜单” | livmortis |
 
