@@ -126,6 +126,7 @@
 | API version | API 版本 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
 | APK | APK | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | "安卓安装包", this is a common term, keep English name. | LiJiahaoCoder |
 | APK Packager | APK打包程序 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
+| APK Validation | APK验证机制 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-apk-validation) | An APK is considered corrupt if a file is declared in the manifest but not present in the APK itself. | lknlll |
 | app bars | 应用栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
