@@ -320,6 +320,7 @@
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | Entry point | 入口点 | [原文链接](https://developer.android.com/guide/index.html) | 指一段程序执行的入口点，如 Android 中 Java 层的应用入口点为 Application 类，与 C 语言的 main 函数类似。  | SumiMakito |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
+| Event loop | Event loop |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | environment variables | 环境变量  |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 计算机中的高级语言中环境变量是很常用的一个名词 | wzasd |
 | ethernet | 以太网 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) |  | Cielsk |
 | excludeFromRecents | 不在recent列表中显示 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | activity的属性，在Manifest.xml中配置。设置为true时，不在recent(一直按Home键显示的)列表中显示，默认为false | corresponding |
@@ -455,6 +456,7 @@
 | interface elements | 界面元素| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
 |Interpolator|插值器|[原文链接](https://developer.android.com/reference/android/view/animation/Interpolator.html)||MummyDing|
 | interval of time |时段|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|这里指“时段”而非“时间间隔”：“密钥被授权使用的时段”|livmortis|
+| Input events | Input events |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 |instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
 |Instrumentation | Instrumentation|[原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#features)| 在Android自动化测试中，Robotium和Espresso都是基于Android Instrumentation框架，前两者没有翻译，这里Instrumentation 也不建议翻译。|livmortis|
@@ -790,6 +792,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Segment | （代码）段 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 与“Segmentation fault ”中的“Segment”类似，意指代码段，翻译时可根据长度选择较为合适的缩写「段」或完整的「代码段」。| SumiMakito|
 | sensitive notification | 敏感通知| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     通知级别    | YangDejie |
 | sensor batching | 传感器批处理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Sensor events | 传感器事件 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | Settings screen | 设置界面 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | 原文翻译为设置屏幕，这里翻译成设置界面更恰当一些| xiaoyusilen|
 | shader object |  着色器对象| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | shader storage buffers | 着色器存储缓冲区|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
@@ -960,6 +963,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | WiMAX | WiMAX | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) | Worldwide Interoperability for Microwave Access 的简称，即全球互通微波存取，英文简称更常用，不译| Cielsk
 | window | 窗口| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |    | menogen |
 |WMS| WMS| | WindowManagerService的缩写|huanglizhuo|
+| Window/Surface management | Window/Surface管理器 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | Wi-Fi Aware | Wi-Fi Aware |[原文链接](https://developer.android.com/guide/topics/connectivity/wifi-aware.html)| Android O 引入的一种 Wi-Fi 技术，能够将Wi-Fi的用处扩大到更大范围内，在无需蜂窝数据网络、Wi-Fi热点或GPS连接的情况下，就能获得就近连接的服务 |MummyDing|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
 | wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
