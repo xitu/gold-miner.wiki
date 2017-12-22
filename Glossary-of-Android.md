@@ -460,6 +460,7 @@
 | import | 导入 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | lekenny |
 | improve | 改良 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 根据具体的情境，也可以翻译为“改善”、“提高...质量”等 | Ryan Ducrohet |
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
+| In-app Billing Sandbox | 应用内购买结算沙盒| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 沙箱/沙盒，感觉沙盒读起来更舒服一些，有更好的翻译欢迎 issue | RockZhai |
 | In-app products | 应用内商品 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 应用内可以用于购买的虚拟商品或服务之类  | RockZhai |
 | In-app Promotions | 应用内促销 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) |  | RockZhai |
 | INAPP_PURCHASE_DATA | INAPP_PURCHASE_DATA | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 实现应用内购买商品 app key 中要签署的东西（这个技术点没有具体实现过，不过建议保留原文）| RockZhai |
