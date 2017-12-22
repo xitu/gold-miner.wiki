@@ -580,6 +580,7 @@
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | Material Theme | Material 主题 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 译文译为“材料主题” 指的是Material Design风格的主题，其中“Material”应保留原文不做翻译 | yuzhicong |
 | media files | 媒体文件 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html) | 原文:介质文件,很明显的翻译错误 | wangjiewen |
+| Media muxer | 音视频混流 | [原文链接](https://developer.android.google.cn/about/versions/jelly-bean.html) | Combine elementary audio and video streams into a single output file. | lknlll |
 | MediaStyle | 通知组件的多媒体样式 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#controllingMedia) | 通知组件的多媒体样式，替换API21后弃用的RemoteControlClient | corresponding |
 | meet | 满足 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |   | Ryan Ducrohet |
 | memory management  | 内存管理| [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |   | xiaoyusilen|
