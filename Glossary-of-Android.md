@@ -226,6 +226,7 @@
 | Compound views | 复合视图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | Compute shader |  计算着色器| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Configuration |配置|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| constructor |构造函数|[原文链接](https://developer.android.google.cn/training/basics/firstapp/starting-activity.html#RespondToButton)||lekenny|
 | content provider | content provider |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. | Fred |
 | ContentResolver | ContentResolver |[原文链接](https://developer.android.com/about/versions/android-4.4.html)| Android 应用程序之间数据共享  | menogen |
 | Context | 上下文/Context | [原文链接](https://developer.android.google.cn/reference/android/content/Context.html) | 译为「上下文」（抽象概念）时，可近似理解为与「环境变量」同概念的术语，指供代码正常运行的抽象环境（如外部变量）；当指代 Context 类时（实在概念），建议保持原名不译。（感谢 shawnlinboy 的建议） | SumiMakito & shawnlinboy |
