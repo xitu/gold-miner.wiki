@@ -100,6 +100,7 @@
 | Android App | Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| 统一翻译成 Android 应用 | chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
 | Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
+| Android build system | Android构建系统 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Instrumented Tests | Android Instrumented Tests | [原文链接](https://developer.android.google.cn/studio/test/index.html) | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
 | Android Extension Pack |   Android 扩展包|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
