@@ -89,7 +89,7 @@
 | alarm        |  闹铃| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |(https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#%E9%80%B2%E9%9A%8ESIMD%EF%BC%88NEON%EF%BC%89) | Cielsk |
 | AlarmManger  |  闹铃管理器| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  闹铃功能服务 | menogen |  
 | Alias| 别名| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |原文翻译为标识名，其实个人觉得也没问题，不过还是觉得译为「别名」更好。有不同意见的，可以提Issue. | may7be |
-| Alpha/Beta channel | Alpha/Beta 测试版本| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 用于指示测试版本为 Alpha / Beta，详解可以参考[这里](https://support.google.com/googleplay/android-developer/answer/3131213)| RockZhai |
+| Alpha/Beta channel | Alpha/Beta 测试渠道| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 用于指示测试版本为 Alpha / Beta，详解可以参考[这里](https://support.google.com/googleplay/android-developer/answer/3131213)| RockZhai |
 | Animator  |  Animator | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | Animation 更适合被被翻译成动画, Animator 建议保留原有英文名字 | menogen&hanliuxin5 |  
 | Animate Vector Drawables | Animate Vector Drawables |[原文链接](https://developer.android.google.cn/training/material/animations.html)|  | MiJack	|
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
