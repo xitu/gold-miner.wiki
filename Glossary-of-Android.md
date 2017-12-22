@@ -739,6 +739,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | POSIX threads | POSIX线程库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 |publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
+| PURCHASES_UPDATED | PURCHASES_UPDATED | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) | 用户兑换应用内购买商品（In-app product ）时可以立即收到信息所需要监听的特定 Intent  | RockZhai |
 | Pricing template | Pricing template | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 定价模板 | Danny Lau |
 |Pinch and spread | Pinch and spread |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：双指张合。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 ### Q
