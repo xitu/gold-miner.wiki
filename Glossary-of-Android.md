@@ -458,6 +458,7 @@
 | improve | 改良 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 根据具体的情境，也可以翻译为“改善”、“提高...质量”等 | Ryan Ducrohet |
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | In-app products | 应用内商品 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 应用内可以用于购买的虚拟商品或服务之类  | RockZhai |
+| In-app Promotions | 应用内促销 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) |  | RockZhai |
 | in-app search| 应用内搜索|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | | Vivienmm|
 | InboxStyle | 通知的收件箱样式 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#when-to-bundled-notifications) | 通知的一种样式，适用于一次性展示5条及以上的通知的场景 | corresponding |
 | inclusion tree | 导入树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要与 “include” 的翻译一致 | Cielsk |
