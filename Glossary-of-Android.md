@@ -785,6 +785,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
 |retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
+| reverse-engineer | 反向工程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 通俗点应该叫“反编译” | RockZhai |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
 | RippleDrawable | RippleDrawable | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
