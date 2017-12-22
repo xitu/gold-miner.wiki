@@ -90,6 +90,7 @@
 | AlarmManger  |  闹铃管理器| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  闹铃功能服务 | menogen |  
 | Alias| 别名| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |原文翻译为标识名，其实个人觉得也没问题，不过还是觉得译为「别名」更好。有不同意见的，可以提Issue. | may7be |
 | Animator  |  Animator | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | Animation 更适合被被翻译成动画, Animator 建议保留原有英文名字 | menogen&hanliuxin5 |  
+| Animate Vector Drawables | Animate Vector Drawables |[原文链接](https://developer.android.google.cn/training/material/animations.html)|  | MiJack	|
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | AIDL | AIDL | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。翻译时可以注释下本词中文全称为 Android 接口定义语言 | SumiMakito & wangjiewen |
