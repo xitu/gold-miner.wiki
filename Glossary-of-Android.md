@@ -88,7 +88,7 @@
 | alarm        |  闹铃| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |(https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#%E9%80%B2%E9%9A%8ESIMD%EF%BC%88NEON%EF%BC%89) | Cielsk |
 | AlarmManger  |  闹铃管理器| [原文链接](https://developer.android.com/about/versions/android-4.4.html) |  闹铃功能服务 | menogen |  
 | Alias| 别名| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |原文翻译为标识名，其实个人觉得也没问题，不过还是觉得译为「别名」更好。有不同意见的，可以提Issue. | may7be |
-| Animator  |  动画| [原文链接](https://developer.android.com/about/versions/android-4.4.html) | 动画 | menogen |  
+| Animator  |  Animator | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | Animation 更适合被被翻译成动画, Animator 建议保留原有英文名字 | menogen&hanliuxin5 |  
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | AIDL | AIDL | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。翻译时可以注释下本词中文全称为 Android 接口定义语言 | SumiMakito & wangjiewen |
@@ -111,7 +111,7 @@
 | Android-powered devices | Android 设备 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 直译为由 Android 驱动的设备，不如译为 Android 设备，不失原意也通俗易懂  | RockZhai |
 | Android Studio | Android Studio |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 目前最常用的安卓应用集成开发工具之一，不必翻译 | the4thDusk |
 | Android Support Library |  Android 支持库 | [原文链接](https://developer.android.google.cn/training/permissions/requesting.html) | 封装好的代码包 | zhengtuqiang |
-| Android Support Repository |  Android 支持库 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为Android 支持存储库，应当直接翻译为Android 支持库 | Jadyli |
+| Android Support Repository |  Android 支持资源仓库 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为Android 支持存储库，应当直接翻译为Android 支持库 | Jadyli&hanliuxin5 |
 | Android Profiler | Android Profiler |[原文链接](https://developer.android.com/studio/profile/android-profiler.html)| Android Studio 3.0 引入的性能监控工具,不作翻译 | MummyDing |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Android TV | Android TV |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的电视应用平台，不必翻译 | the4thDusk |
