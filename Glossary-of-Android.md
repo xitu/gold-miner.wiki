@@ -524,6 +524,7 @@
 | launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | Layout | 布局 |[原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html)|  | lekenny |
 | Layout Editor | 布局编辑器 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 相对于手工编写布局的XML文件，使用布局编辑器可以更方便的构建布局 | Ryan Ducrohet |
+| layout manager | layout manager | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
 |Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
 | level of detail visible           |  可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -531,6 +532,7 @@
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | Light Sensor | 光传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html)||MummyDing|
 | LinearLayout | LinearLayout | [原文链接](https://developer.android.google.cn/reference/android/widget/LinearLayout.html) | 常被翻译为线性布局，但是为了规范，统一保留英文不做翻译。 | yazhi1992 & jianhui1012 |
+| LinearLayoutManager  | LinearLayoutManager  | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | link format | 符合格式要求的链接 | [原文链接](https://developer.android.google.cn/distribute/marketing-tools/linking-to-google-play.html) | 原文想表达的是“符合格式要求的链接” |  shawnlinboy |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
 | Lint |Lint工具|[原文出处](https://developer.android.google.cn/studio/write/lint.html)|Lint是一种静态代码扫描工具|Ryan Ducrohet|
@@ -626,6 +628,7 @@
 | native library | native库 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | native support |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| navigation drawer | navigation drawer/导航抽屉 | 原文链接[https://developer.android.google.cn/training/material/index.html) |  | MiJack |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
@@ -678,6 +681,7 @@
 | package domain | 软件包的标识域 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文翻译为“软件包网域” | yiguohan |
 | Package Name | 应用的包名 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android每一个应用都有一个包名 | lifangwang |
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
+| PathInterpolator | PathInterpolator | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  不做翻译| MiJack |
 | PendingIntent | PendingIntent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的 intent 是立即执行，PendingIntent 不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
 | peripheral device  | 外围设备 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) |  | Cielsk |
 | permission  | 权限 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) | android 系统的安全机制之一 | zhengtuqiang |
@@ -777,6 +781,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |retention|留存|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/core-app-quality.html)|原文翻译为保留率，跟‘率’无关，应翻译为用户留存|caiyongji|
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
+| RippleDrawable | RippleDrawable | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | Ripple effect | 涟漪效果 | [原文链接](https://developer.android.com/reference/android/graphics/drawable/RippleDrawable.html) | Material Design 中引入的动画效果概念，依据字面意义结合动画效果翻译为「涟漪效果」，新华字典对于「涟漪」一词的描述为「水面被风吹起的细微波纹」。 | SumiMakito |
 | RTTI | RTTI | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | RunTime Type Information 或 RunTime Type Identification 的缩写，常用英文术语，保持英文原文 | Cielsk |
 | run/run correctly | 运行/正确运行 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
@@ -824,6 +829,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | shared library | 共享库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
+| shared elements | 共享元素 | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | shell | 命令解析器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
 | Shortcut | Shortcut | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | 这是从Android 7.1开始的新特性名词，意为"快捷方式", 但是和桌面上的图标有所不同，译为快捷方式具有歧义，所以保留原文。 | yuzhicong |
@@ -846,6 +852,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
 | stable version | 稳定版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | 已经经过测试的成熟稳定版本，与开发版本preview version相对 | wzasd |
+|  StaggeredGridLayoutManager  |  StaggeredGridLayoutManager  | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | standalone tool | 独立工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 主要区别于集成开发中使用自带工具的情况。通常一个集成开发环境中包含多个工具，通过集成开发环境提供的入口可以启动它们，这种方式不是独立使用。一个独立工具是可以独立运行的 |Ryan Ducrohet|
 | state list drawable(s) | state list drawable(s) | [原文链接](https://developer.android.google.cn/design/material/index.html) | 官方译文译为“可绘制状态列表”，不能体现其是一种drawable的资源类型，保留原文更合适 | yuzhicong |
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -942,6 +949,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | variant | 不同类型 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| variant 其实是变异体的意思，但是翻译变异体会有奇异，这里用类型区分，本质相同但是实际是另外一种形式的存在，但绝对不是变量| wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
+| Vector Drawables | Vector Drawables | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
 | VGA | VGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Video Graphics Array 的缩写，即视频图形阵列，一种电脑显示标准，一般指屏幕分辨率为 640x480 | Cielsk |
