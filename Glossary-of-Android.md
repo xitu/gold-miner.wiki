@@ -403,6 +403,7 @@
 | Google Drive | Google Drive/Google 云端硬盘 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Goolge官网的翻译是Google云端硬盘，但是国内网站(百度百科等)引用的比较多的还是Google Drive，这是产品名，所以建议用Google Drive。 | Jadyli |
 | Google Fit | Google Fit | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)|Google在2014年的I/O大会上发布的健康追踪平台，是一组API集合。维持原文 | cancersyx |
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
+| Google Play Developer API | Google Play 开发者 API | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | Google Play 开发者手册，但是 API 这种词语建议不翻译 | RockZhai |
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
 |  Google Sign-In |  Google Sign-In | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 谷歌的登录产品，保持原文即可。 | Jadyli |
