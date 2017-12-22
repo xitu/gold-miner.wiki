@@ -176,6 +176,7 @@
 |behind the scenes|在后台|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|原译将该词组忽略没有翻译，这里应该指“在后台”运行的操作。|livmortis|
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | Best Practices for Testing | 测试最佳实践 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) | 原文为测试最佳做法，practices 译为实践会更好一点 |xiaoyusilen|
+| Bézier curve | 贝塞尔曲线 | [原文链接](https://developer.android.google.cn/training/material/animations.html)	|  | MiJack |
 | BigTextStyle | 通知的长字符串样式 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#when-to-bundled-notifications) | 通知的一种样式，适用于显示长字符串的场景 | corresponding |
 | Binder | Binder | [原文链接](https://developer.android.com/reference/android/os/Binder.html) | 应保持原名不译。应用于进程间通信，用于提供调用服务的统一接口，简化进程间通信操作。| SumiMakito |
 | bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
@@ -203,6 +204,7 @@
 | C runtime library | c运行时库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | call | 调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | category | category | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
+| CardView | CardView | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack	|
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
@@ -410,6 +412,7 @@
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
 |Gradle wrapper| Gradle wrapper|[原文链接](https://developer.android.google.cn/studio/write/lint.html)|Gradle wrapper是gradle的封装体，当执行gradlew命令时，gradle wrapper如果发现本地并没有安装gradle,会自动下载。保持原文更准确，无需翻译|Ryan Ducrohet|
 | GridLayout | GridLayout |[原文链接](https://developer.android.com/reference/android/widget/GridLayout.html)| 常被翻译为网格布局，但是为了统一并减少歧义，将其保留不译。 | MummyDing & jianhui1012 |
+| GridLayoutManager | GridLayoutManager | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack |
 | Groovy | Groovy | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Groovy是一种基于JVM（Java虚拟机）的敏捷开发语言;Groovy 代码能够与 Java 代码很好地结合，也能用于扩展现有代码  | lifangwang |
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
  |Google Payments| Google Payments|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|谷歌支付|Imissyou1314|
