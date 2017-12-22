@@ -196,6 +196,7 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| C runtime library | c运行时库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | call | 调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | category | category | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
@@ -508,6 +509,7 @@
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
 |Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
 | level of detail visible           |  可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| libc | libc |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)| C runtime library的简称 | sahadev |
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | Light Sensor | 光传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html)||MummyDing|
 | LinearLayout | LinearLayout | [原文链接](https://developer.android.google.cn/reference/android/widget/LinearLayout.html) | 常被翻译为线性布局，但是为了规范，统一保留英文不做翻译。 | yazhi1992 & jianhui1012 |
@@ -599,6 +601,7 @@
 | native code| 原生代码 | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | 指的是在android应用程序中使用c/c++编写的代码  | lifangwang |
 | native debugging | 原生调试 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要和文档 [ ndk-gdb](https://developer.android.google.cn/ndk/guides/ndk-gdb.html?hl=zh-cn) 中的翻译一致 | Cielsk |
 | Native Development Kit | Native Development Kit |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
+| native library | native库 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | native support |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
@@ -698,6 +701,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 | portrait | 纵向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Position Sensors | 位置传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_position.html)||MummyDing|
+| POSIX threads | POSIX线程库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 |practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 |publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
 | Pricing template | Pricing template | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 定价模板 | Danny Lau |
