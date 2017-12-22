@@ -565,6 +565,7 @@
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
+| Marshmallow | Marshmallow | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/index.html) |  Android 6.0, 安卓棉花糖版本 | lknlll |
 | Make Project|make工程| [原文链接](https://developer.android.google.cn/studio/run/index.html) |  | YoungKaka|
 | Material Design | Material Design |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | 原文链接中没有翻译，但见过许多地方译为“材料设计” | yazhi1992 |
 | Material Theme | Material 主题 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 译文译为“材料主题” 指的是Material Design风格的主题，其中“Material”应保留原文不做翻译 | yuzhicong |
