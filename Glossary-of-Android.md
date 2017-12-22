@@ -241,12 +241,14 @@
 | Core App Quality Guidelines | 核心应用质量指南 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-migration.html) |  | xiaoyusilen | 
 | Credential |（身份）凭据 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#confirm-credential) | 教科书及许多博客文章中均可找到此种用法，可简称「凭据」。Widely used in textbooks and blog posts. | SumiMakito | 
 | cross-app | 跨平台app | [原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#ui-automator) | | livmortis |
+| cross-compiler | 交叉编译器 |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | crossproduct | 向量积 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 是一种在向量空间中向量的二元运算，翻译中也称之为组合，不过使用数学名词应该比较合适 | wzasd |
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
 | Call Screening | 呼叫筛选| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0允许默认的手机应用程序来屏幕来电。 |alicemmm|
 |currency|相应币种|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|”一个单位的相应币种“ 不合理 应该改成：一个单位的货币|Imissyou1314|
 |conversions|转化|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)||caiyongji|
+| Cygwin | Cygwin |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 
 ### D
 
@@ -380,6 +382,7 @@
 | general-purpose identifier | 通用标识符 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) |  | Danny Lau |
 | GLES31     |   GLES31|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   OpenGL ES 3.1      | YangDejie   |
 | Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| GLSurfaceView | GLSurfaceView |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | GNSS | GNSS | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 全球导航卫星系统(global navigation satellite system)的缩写 | yuzhicong |
 | GNU | GNU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
@@ -572,6 +575,7 @@
 | MIME | MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
 | minSdkVersion | 最低 SDK 版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan |
 | MMS | 彩信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Multimedia Messaging Service | SouthernBox |
+| MSys | MSys |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
 | Multimedia | 多媒体 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) | |  menogen |
 | Muted | 柔和(的) | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 描述颜色不用低调 | ReturnHttp402 |
@@ -638,8 +642,10 @@
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| OBB files | OBB文件 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | object file | 目标文件 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
+| OpenGLES | OpenGLES |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
@@ -938,7 +944,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |VM Heap   |虚拟机堆 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | Voice Action | 语音指令 |[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/android-wear.html#best-practices) | 用于让智能设备执行某种动作的语音指令 | zhengtuqiang |
 | VOIP | VOIP | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) | Voice over Internet Protocol 的缩写，即网络协议通话技术，英文缩写更常用，不译 | Cielsk |
-| Vulkan | Vulkan | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+| Vulkan | Vulkan |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)| Vulkan是一款低成本，跨平台的高性能3D图形渲染API | sahadev |
 
 ### W
 
