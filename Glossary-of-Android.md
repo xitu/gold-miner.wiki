@@ -405,6 +405,7 @@
 | Google Fit | Google Fit | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)|Google在2014年的I/O大会上发布的健康追踪平台，是一组API集合。维持原文 | cancersyx |
 | Google Payments | Google 支付中心| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) |  | RockZhai |
 | Google Play | Google Play | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 谷歌应用商店，保持原文 | JohnJiangLA |
+| Google Play Store | Google 应用商店 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 个人认为 Google Play 保持原文，而 遇到 Google Play Store 把应用商店翻译出来，术语表中两个词最后并为一个词存在即可，个人建议留 Google Play Store，Google Play 作为其一种缩写形式 | RockZhai |
 | Google Play Developer API | Google Play 开发者 API | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | Google Play 开发者手册，但是 API 这种词语建议不翻译 | RockZhai |
 | Google Play Developer Console | Google Play 开发者平台 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Console 虽然有“终端”的意思，但是感觉平台更为合理，Google Play 谷歌应用商店，保持原文 | RockZhai |
 | Google Play Purchase Flow | Google Play 购买流程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) |   | RockZhai |
