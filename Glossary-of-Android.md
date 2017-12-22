@@ -407,6 +407,7 @@
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
  |Google Payments| Google Payments|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|谷歌支付|Imissyou1314|
 | Google Checkout | Google Checkout | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | Google 收银台，谷歌支付的另一种描述，保持原文更合适一点 | Danny Lau |
+| GNU | GNU |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 
 ### H
 
@@ -524,6 +525,7 @@
 | Lint Report |Lint报告|[原文出处](https://developer.android.google.cn/studio/write/lint.html)|Lint扫描后的结果汇总|Ryan Ducrohet|
 | Listener | 监听器 | [原文出处](https://developer.android.com/guide/topics/ui/ui-events.html?hl=zh-cn) | Google 中“监听器”的搜寻结果较“侦听器”多，并且很多博客文章中也可找到此种用法。“Android 监听器” gets more results on Google. “监听器” is widely accepted and being used in many blog posts.  | SumiMakito |
 | LLDB | LLDB  | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | LLDB调试器 | lifangwang |
+| LLVM | LLVM |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | location tracking | 位置跟踪 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
