@@ -206,6 +206,7 @@
 | category | category | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | CardView | CardView | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack	|
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
+| charge-only | 仅充电 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-usb) | 6.0之后安卓设备通过USB连接的默认模式 | lknlll |
 | Chrome | Chrome 浏览器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌开发的网页浏览器 | SouthernBox |
 | ChromeBook | ChromeBook笔记本电脑 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | Chromebook是Google推出的笔记本电脑 |zhengtuqiang|
 | Chrome OS | Chrome操作系统 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | ChromeBook笔记本电脑运行的操作系统 |zhengtuqiang|
