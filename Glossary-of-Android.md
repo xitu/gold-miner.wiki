@@ -194,6 +194,7 @@
 | Build Variant | Build Variant |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html)| 这里翻译成变体，其实是不同概念的类型，比如demo，full，是符合开发者的自己编写的名字来分类类型，variant有变异体的意思，Build Variant则是Build Types下的每一种构建类型的标识字段,因为分歧较多，建议不翻译 | wzasd & livmortis & may7be |
 | Build System | 构建系统 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) |   | Jadyli |
 | Bundle | Bundle | [原文链接](https://developer.android.google.cn/reference/android/os/Bundle.html) | Android 用于传递信息的类，可不译  | lknlll |
+| Bundled fonts | 打包的字体库 | [原文链接](https://developer.android.google.cn/guide/topics/ui/look-and-feel/emoji-compat.html#bundled-fonts) | 使用本地打包好的 emoji 字体库来兼容 emoji 表情  | lknlll |
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
 | Background Process | 后台进程| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | |alicemmm|
 
