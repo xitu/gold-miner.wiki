@@ -364,6 +364,7 @@
 | foreground service | 前台服务 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html) |  | yuzhicong |
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
+| FragmentManager | FragmentManager | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |   | lekenny |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 | Framelayout | Framelayout |[原文链接](https://developer.android.com/reference/android/widget/FrameLayout.html)| Framelayout是Android的基本布局之一，也是Android的一个非常重要的布局类，应该直接用英文原文。| Jadyli |
 |file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
