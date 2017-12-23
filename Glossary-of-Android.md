@@ -278,6 +278,7 @@
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | Declare | 声明 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 声明变量，声明等，常见开发语言 | wzasd |
 | DEX                   | DEX                                      | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
+|DexClassLoader|DexClassLoader|[原文链接](https://developer.android.com/reference/dalvik/system/DexClassLoader.html)|一个用于从包含 dex 的文件文件中加载 class 的类加载器，多用于 dex 的动态加载代码热更新等|huanglizhuo|
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | dependency(dependencies) | 依赖 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) |  | xiaosongfu |
@@ -445,6 +446,7 @@
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
 | home screen | 主页面 |[原文链接](https://developer.android.google.cn/training/appbar/index.html)|原译为“主屏幕”，有歧义，这里指app的“主页面”|livmortis|
+|Hierarchy Viewer|Hierarchy Viewer|[原文链接](https://developer.android.com/studio/profile/hierarchy-viewer.html)|android用于检查布局嵌套和绘制的时间的工具官方只支持在模拟器中使用，但可以借用开源 [ViewServer](https://github.com/romainguy/ViewServer) 在真机上使用|huanglizhuo|
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
 |handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
@@ -583,6 +585,7 @@
 | Managed Profiles | 受管理的描述文件 | [原文链接](https://developer.android.google.cn/work/managed-profiles.html) | "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 |shawnlinboy|
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
+|MAT|MAT(Memory Analyzer Tool)||MAT是eclipse开发的一款Java内存分析利器，在Android Studio支持直接导出标准 hprof 然后用MAT进行分析|huanglizhuo|
 |maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
@@ -688,6 +691,7 @@
 | Oreo | Oreo | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html) | Smarter, faster and more powerful than ever. The world's favorite cookie is your new favorite Android release. API 26 or 27, Android 8.0, 8.1,  Android 奥利奥，17年发布的新版本 | lknlll |
 |output buffer | 输出缓冲区 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  | menogen |
 |overflow menu | 弹出菜单 | [原文链接](https://developer.android.google.cn/training/appbar/index.html) | 原译是“溢出菜单”，这里指点击应用栏的控件弹出类似popupwindow之类的菜单栏，应为“弹出菜单” | livmortis |
+|Overdraw| Overdraw |[原文链接](https://developer.android.com/topic/performance/rendering/overdraw.html)|这里虽然可以直译过度绘制，但开发中大家已经习惯直接使用overdraw，所以建议保留不翻译|huanglizhuo|
 
 ### P
 
@@ -986,6 +990,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | view shadows             | 视图阴影 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |                | YangDejie   |
 | ViewHolder | ViewHolder | [原文链接](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html) | RecyclerView 中引入的一个抽象类，如其名字一样，其作用是绑定 View 及其内部的子 View，以供 RecyclerView 使用，一般指此类名，故不便翻译。 | SumiMakito |
 |ViewModel|视图模型/ViewModel|[原文链接](https://developer.android.com/topic/libraries/architecture/viewmodel.html)|由“View”与“Model”直译而来，该词来源于 MVVM（Model-View-ViewModel）开发框架。视图模型是暴露公共属性和命令的视图的抽象。在视图模型中，绑定器在视图和数据绑定器之间进行通信。此术语使用翻译或原文应视情况而定，推荐注明 ViewModel 后再使用。| SumiMakito|
+|ViewStub|ViewStub|[原文链接](https://developer.android.com/reference/android/view/ViewStub.html)| ViewStub 是一个轻量级的View，没有尺寸，不绘制任何东西，常用来动态加载布局，以提高绘制性能，建议不翻译|huanglizhuo|
 | visibility | 可见性 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi992 |
 | visibility level |  可见性级别 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | visual | 可视的 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) |  | Ryan Ducrohet |
@@ -1045,6 +1050,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |-----|-----|-----|-------|-------|
 | zipalign | zipalign | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android SDK中包含的一个工具，用于对APK进行优化，将APK中未压缩的数据进行对齐处理  | lifangwang |
 | Zlib | Zlib | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+|Zygote| Zygote ||Android系统中几乎所有的应用进程都是由Zygote进程fork出来的，直译为受精卵，建议保留不翻译|huanglizhuo|
 
 ### `#`
 
