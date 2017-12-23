@@ -74,7 +74,7 @@
 | Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
 | action                | action                                   | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
-| Action Bar | 操作栏/ActionBar | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | This is a well-known term. Keep English name. You can translate it into 操作栏 of keep English name | SouthernBox & yazhi1992 |
+| Action Bar | 操作栏/ActionBar | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | This is a well-known term. Keep English name. You can translate it into 操作栏 or keep English name | SouthernBox & yazhi1992 |
 | Actions on Google | Actions on Google | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Activity Manager | Activity 管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
