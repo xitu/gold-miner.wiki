@@ -853,7 +853,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
 | shared elements | 共享元素 | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| shell | shell | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
+| shell | shell | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder & hanliuxin5 |
 | Shortcut | Shortcut | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | 这是从Android 7.1开始的新特性名词，意为"快捷方式", 但是和桌面上的图标有所不同，译为快捷方式具有歧义，所以保留原文。 | yuzhicong |
 | Signature | 应用签名 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | sign 是动词，也查了原文和翻译，术语表中应该是 signature 名词形式，而不是动词或者动名词，这个签名指的是对应用的签名，“签名”和“应用签名”认为都可以，但是感觉应用签名更具体一些 | RockZhai |
 | signature permission | 签名权限 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
