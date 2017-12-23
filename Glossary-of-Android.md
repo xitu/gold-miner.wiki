@@ -800,7 +800,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | reverse-engineer | 反向工程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 通俗点应该叫“反编译” | RockZhai |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
 | right-to-left (RTL) | right-to-left (RTL) |[原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)|阅读习惯是从右向左的语言，常见的RTL 语言有阿拉伯语|wzasd|
-| RippleDrawable | RippleDrawable | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
+| RippleDrawable | RippleDrawable | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | Ripple effect | 涟漪效果 | [原文链接](https://developer.android.com/reference/android/graphics/drawable/RippleDrawable.html) | Material Design 中引入的动画效果概念，依据字面意义结合动画效果翻译为「涟漪效果」，新华字典对于「涟漪」一词的描述为「水面被风吹起的细微波纹」。 | SumiMakito |
 | RTTI | RTTI | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | RunTime Type Information 或 RunTime Type Identification 的缩写，常用英文术语，保持英文原文 | Cielsk |
 | run/run correctly | 运行/正确运行 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
