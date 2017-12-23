@@ -254,6 +254,7 @@
 | cross-compiler | 交叉编译器 |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | crossproduct | 向量积 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 是一种在向量空间中向量的二元运算，翻译中也称之为组合，不过使用数学名词应该比较合适 | wzasd |
 | cryptography API(s) | 加密 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#boringSSL) | | yazhi1992 |
+|CTS|CTS(Compatibility Test Suite )|[原文链接](https://source.android.com/compatibility/cts/)|兼容性测试套件 (CTS) ,只有通过CTS测试的设备才有可能获得Android的商标，Google用来给android厂商进行兼容性测试的套件|huanglizhuo|
 | Cursor | 游标 | [原文链接](https://developer.android.com/guide/components/loaders.html) | Android 中用于操作数据集的辅助类，类似于 SQLite 中取出语句执行结果中数据的「游标」之概念。 | SumiMakito |
 | Custom Views | 自定义View | [原文链接](https://developer.android.google.cn/guide/topics/text/autofill.html) | 自定义View扩展现有的控件或完全自定义新的控件 | lknlll |
 | Call Screening | 呼叫筛选| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0允许默认的手机应用程序来屏幕来电。 |alicemmm|
@@ -441,6 +442,7 @@
 | Handler  | handler |||huanglizhuo|
 |HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
 |Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
+|HAXM| HAXM|[原文链接](https://developer.android.com/studio/run/emulator-acceleration.html)|Intel 的 Hardware Accelerated Execution Manager 的缩写，Android 中用于加速模拟器的启动|huanglizhuo|
 | HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
 | headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
@@ -763,6 +765,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 |-----|-----|-----|-------|-------|
 | qualifier | 限定符 | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) | | Cielsk |
 | QuickOffice | QuickOffice | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌旗下移动办公软件 | SouthernBox |
+|QuickBoot|QuickBoot 快速启动|[原文链接](https://developer.android.com/studio/run/emulator.html#quickboot)|AVD 27.0.2 中引进的快速模拟器启动机制，在第一次冷启动后，后续会保留上次模拟器状态，加速下次启动|huanglizhuo|
 | QVGA | QVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Quarter VGA 的缩写，即 VGA 的四分之一尺寸，屏幕分辨率为320×240 | Cielsk |
 
 ### R
