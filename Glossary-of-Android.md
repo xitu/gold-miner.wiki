@@ -261,6 +261,7 @@
 |currency|相应币种|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|”一个单位的相应币种“ 不合理 应该改成：一个单位的货币|Imissyou1314|
 |conversions|转化|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)||caiyongji|
 | Cygwin | Cygwin |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
+| cache files | 缓存文件 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
 
 ### D
 
@@ -500,6 +501,8 @@
 |integer| 整数|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|不建议翻译成整数，应保留原样|Imissyou1314|
 | internal storage | 内部存储 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
 |Install an APK | Install an APK |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：安装 APK。因为后面有该功能介绍，所以不需要翻译| silencezwm |
+| internal directory | 内部目录 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
+
 
 ### J
 
@@ -574,6 +577,7 @@
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |localized| 当地| [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|应该翻译:本地|Imissyou1314|
+| low on stroage | 低内存 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
 
 ### M
 
