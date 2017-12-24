@@ -110,7 +110,8 @@ Glossary 模板如下：
 | flavor dimensions | 产品特点区域 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#product-flavors) | 是Android做的产品特性的一个分组，用于构建时区分不同的版本，建议不翻译 |wzasd|
 | Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
 | flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
-| floating above|覆盖| [原文链接](https://developer.android.google.cn/training/appbar/setting-up.html) | 原译是“浮动在activity之上”，考虑修改为“覆盖在activity之上”        | livmortis |
+| floating above | 浮在...上 | [原文链接](https://developer.android.google.cn/training/appbar/setting-up.html) | 例如“浮动在
+ activity 之上” | livmortis & hanliuxin5 |
 | floating window        |  浮动窗口 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | foreground service | 前台服务 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html) |  | yuzhicong |
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
