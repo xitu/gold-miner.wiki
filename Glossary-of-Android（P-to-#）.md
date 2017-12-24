@@ -129,7 +129,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Runtime | 运行时 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#afw) | 直译。表示应用程序运行中的一个时期。The “run” stands for “运行” and the “time” stands for “时” or “时期”. A literal translation which indicates a specific phase of the app. | SumiMakito |
 | Runtime Permissions| 运行时权限 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime-permissions) | | yazhi1992 |
 | RunTime Type Information | 运行时类型识别 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 也有 Run-time Type Identification 的写法，二者含义相同，但根据 C++ 的运行机制，译做 “识别” 比 “信息” 更合适 | Cielsk |
-
+| RRO|Runtime Resource Overlay||运行时资源替换的缩写，是android 5.0 后引入的一个机制，由 [sony](https://developer.sonymobile.com/2014/04/22/sony-contributes-runtime-resource-overlay-framework-to-android-code-example/) 贡献|huanglizhuo|
 ### S
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
