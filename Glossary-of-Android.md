@@ -68,7 +68,6 @@
 | AAPT | AAPT | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | 翻译时保留英文，在后面括号备注下 Android 资源打包工具。Android 资源打包工具在 SDK 的 build-tools 目录下，该工具可以查看，创建，更新 ZIP 格式的文档附件(zip, jar, apk)，也可将资源文件编译成二进制文件 | LiJiahaoCoder & shawnlinboy |
 | AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
-| ABI | ABI | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | Application binary interface,应用程序二进制接口 | Jadyli |
 | A/B test(s) | A/B测试 |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)|  | the4thDusk |
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
 | Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
@@ -102,7 +101,6 @@
 | Android | Android | [原文链接](https://developer.android.google.cn/about/index.html) |  | SouthernBox |
 | Android App | Android 应用 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| 统一翻译成 Android 应用 | chenjerry18 |
 | Android Auto | Android Auto |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| 简单词组成的术语,保持英文 | xurui1995 |
-| Android Binary Interfaces|Android 二进制接口 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|ABI|chenjerry18|
 | Android build system | Android构建系统 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 |Android Emulator| Android Emulator |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Android Instrumented Tests | Android Instrumented Tests | [原文链接](https://developer.android.google.cn/studio/test/index.html) | Android Instrumented Test 是专有名词，建议不翻译，这个是指基于 Instrumentation 测试框架所做的测试，备注下相应的中文说明就可以了 | RoarTiger |
@@ -134,7 +132,7 @@
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | app's activities | 应用的activities | [原文链接](https://developer.android.google.cn/training/appbar/index.html) |原译“应用活动”，这里activities不必翻译 | livmortis |
-| Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang |
+| Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang&chenjerry18&Jadyli |
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | apps | 应用 | [原文链接](https://developer.android.google.cn/studio/index.html) |  | Jadyli |
 | app theme | app 主题 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文翻译为“应用主题背景”，app是已经被大家接受的术语，无需翻译，theme这里是指UI的主题风格 | Ryan Ducrohet |
