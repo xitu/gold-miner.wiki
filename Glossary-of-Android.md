@@ -348,7 +348,7 @@
 |-----|-----|-----|-------|-------|
 |Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
 | federated identity providers | 联合身份验证提供商 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#why-it-works)| 这里指的是Firebase 身份验证使用方式，翻译成联合身份验证提供商更好一点。| jianhui1012 |
-| Feed | 注入 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：Feed。但是content feed翻译为：内容注入会更好些| silencezwm |
+| feed | feed |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 原文 content feed 是指某种内容来源, [feed](https://zh.wikipedia.org/wiki/%E6%B6%88%E6%81%AF%E4%BE%86%E6%BA%90)本身不适作翻译| silencezwm&hanliuxin5 |
 |Field| 字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | FileProvider | FileProvider |[原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html)| Android N 开始需要使用FileProvider来访问应用的私有文件内容 | yuzhicong |
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
