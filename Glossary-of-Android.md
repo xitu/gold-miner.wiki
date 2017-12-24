@@ -1031,7 +1031,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Window/Surface management | Window/Surface管理器 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | Wi-Fi Aware | Wi-Fi Aware |[原文链接](https://developer.android.com/guide/topics/connectivity/wifi-aware.html)| Android O 引入的一种 Wi-Fi 技术，能够将Wi-Fi的用处扩大到更大范围内，在无需蜂窝数据网络、Wi-Fi热点或GPS连接的情况下，就能获得就近连接的服务 |MummyDing|
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
-| wrapper | 封装 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+| wrapper | 包装器 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev&hanliuxin5|
 | WSVGA | WSVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Wide Super VGA 的缩写，即 SVGA 的宽屏样式，屏幕分辨率为 1024x576 或 1024x600 | Cielsk |
 | Watch Face API | Android穿戴设备 表盘API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |   | xiaohiabin |
 
