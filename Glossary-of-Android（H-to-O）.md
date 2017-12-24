@@ -1,3 +1,42 @@
+### 填写说明
+
+注意事项请见：[Android 谷歌官方文档抓虫活动执行细则](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)
+
+Glossary 模板如下：
+
+| 英文 |中文 | 出处 | 备注 | 贡献者 |
+|-----|-----|-----|-------|-------|
+| 英文 | 中文翻译 |[原文链接](https://developer.android.google.cn/...)| 注意事项 & 其他需要说明的 | 填写 GitHub ID |
+
+---
+
+### H
+
+| 英文 |中文 | 出处 | 备注 | 贡献者 |
+|-----|-----|-----|-------|-------|
+|Hardware Acceleration | 硬件加速 | [原文链接](https://developer.android.com/guide/topics/graphics/hardware-accel.html) |  |MummyDing|
+| Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
+| Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
+|hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| handheld | 手持型设备 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#back-compat) | 一般情况下为手机 | corresponding |
+| Handler  | handler |||huanglizhuo|
+|HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
+|Hardware Abstraction Layer|硬件抽象层|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer|huanglizhuo|
+|HAXM| HAXM|[原文链接](https://developer.android.com/studio/run/emulator-acceleration.html)|Intel 的 Hardware Accelerated Execution Manager 的缩写，Android 中用于加速模拟器的启动|huanglizhuo|
+| HCE | 主机卡模拟 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Host Card Emulation，应用于 NFC | SouthernBox |
+| headers/header files | 头文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
+| Heads-up notification | 浮动通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
+| Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
+| home screen | 主页面 |[原文链接](https://developer.android.google.cn/training/appbar/index.html)|原译为“主屏幕”，有歧义，这里指app的“主页面”|livmortis|
+|Hierarchy Viewer|Hierarchy Viewer|[原文链接](https://developer.android.com/studio/profile/hierarchy-viewer.html)|android用于检查布局嵌套和绘制的时间的工具官方只支持在模拟器中使用，但可以借用开源 [ViewServer](https://github.com/romainguy/ViewServer) 在真机上使用|huanglizhuo|
+|hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
+|handle| 操作|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| 原文翻译成句柄，get a handle to 建议翻译成掌握|caiyongji|
+|H.264| H.264 |[原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia )| 一种视频编码标准| menogen|
+| HIDL | HIDL | [原文链接](https://source.android.com/devices/architecture/hidl/) | HAL接口定义语言，android O新内容 |wangjiewen|
+| HPROF | HPROF | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Heap and CPU Profiling Agent,一个性能调优工具 | Jadyli |
+|HTTP-based API| HTTP的API|[原文链接](https://developer.android.google.cn/google/play/billing/billing_subscriptions.html)|基于Http的API|Imissyou1314|
+
 ### I
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
