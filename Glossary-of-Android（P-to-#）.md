@@ -17,7 +17,7 @@ Glossary 模板如下：
 | package domain | 软件包的标识域 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文翻译为“软件包网域” | yiguohan |
 | Package Name | 应用的包名 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android每一个应用都有一个包名 | lifangwang |
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
-| PathInterpolator | PathInterpolator | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  不做翻译| MiJack |
+| PathInterpolator | PathInterpolator | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  不做翻译| MiJack |
 | PendingIntent | PendingIntent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的 intent 是立即执行，PendingIntent 不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
 | peripheral device  | 外围设备 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) |  | Cielsk |
 | permission  | 权限 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) | android 系统的安全机制之一 | zhengtuqiang |
@@ -173,15 +173,15 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | shared library | 共享库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
 | SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
-| shared elements | 共享元素 | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
+| shared elements | 共享元素 | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | shell | shell | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder & hanliuxin5 |
 | Shortcut | Shortcut | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | 这是从Android 7.1开始的新特性名词，意为"快捷方式", 但是和桌面上的图标有所不同，译为快捷方式具有歧义，所以保留原文。 | yuzhicong |
 | Signature | 应用签名 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | sign 是动词，也查了原文和翻译，术语表中应该是 signature 名词形式，而不是动词或者动名词，这个签名指的是对应用的签名，“签名”和“应用签名”认为都可以，但是感觉应用签名更具体一些 | RockZhai |
 | signature permission | 签名权限 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
 | signed | 签名的 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) | 原译为“签署”，加密领域习惯翻译签名。 | livmortis|
-| Signing | 签名 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 译文中多处Singing/sign被翻译为签署，签名更符合中文阅读习惯 | lifangwang |
-| Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可| may7be
+| Signing | 签署 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 动词时翻译成签署，名词时翻译成签名 | lifangwang |
+| Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可 | may7be & yiguohan |
 | signing key | 签名密钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | wzasd |
 | SIMD | SIMD | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Single Instruction Multiple Data 的缩写，中文意思为单指令流多数据流，但英文缩写更常用，故不译最好 | Cielsk |
 | simultaneous | 同步 | [原文链接](https://developer.android.google.cn/distribute/best-practices/launch/launch-checklist.html) | Launch checklist | jelychow |
@@ -197,7 +197,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
 | stable version | 稳定版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | 已经经过测试的成熟稳定版本，与开发版本preview version相对 | wzasd |
-|  StaggeredGridLayoutManager  |  StaggeredGridLayoutManager  | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
+|  StaggeredGridLayoutManager  |  StaggeredGridLayoutManager  | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | standalone tool | 独立工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 主要区别于集成开发中使用自带工具的情况。通常一个集成开发环境中包含多个工具，通过集成开发环境提供的入口可以启动它们，这种方式不是独立使用。一个独立工具是可以独立运行的 |Ryan Ducrohet|
 | state list drawable(s) | state list drawable(s) | [原文链接](https://developer.android.google.cn/design/material/index.html) | 官方译文译为“可绘制状态列表”，不能体现其是一种drawable的资源类型，保留原文更合适 | yuzhicong |
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -294,7 +294,7 @@ Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画
 | variant | 不同类型 |[原文链接 ]( https://developer.android.google.cn/studio/run/index.html)| variant 其实是变异体的意思，但是翻译变异体会有奇异，这里用类型区分，本质相同但是实际是另外一种形式的存在，但绝对不是变量| wzasd |
 | variant-aware | variant-aware |[原文链接 ](https://developer.android.google.cn/studio/build/build-variants.html#build-types)| 应该是Gradle 3.0.0的新特性 翻译为不同版本的自我适应，这里还是不翻译为好| wzasd|
 | vector graphic             | 矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    面向对象的图像或绘图图像     | YangDejie   |
-| Vector Drawables | Vector Drawables | 原文链接[https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
+| Vector Drawables | Vector Drawables | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | vendor-specific | 厂商特有的 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Verbose | Verbose | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android日志等级的一种，最低等级 | lifangwang |
 | VGA | VGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Video Graphics Array 的缩写，即视频图形阵列，一种电脑显示标准，一般指屏幕分辨率为 640x480 | Cielsk |
