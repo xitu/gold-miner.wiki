@@ -52,3 +52,10 @@
 9. 最终根据贡献度排序并公示一天，之后发放奖品。
 
 ---
+
+因为 Glossary of Android 量比较大，为了方便管理，并且防止误操作，顾将其进行了分割：
+
+- [Glossary of Android（A to C）](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android%EF%BC%88A-to-C%EF%BC%89)
+- [Glossary of Android（D to G）](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android%EF%BC%88D-to-H%EF%BC%89)
+- [Glossary of Android（H to O）](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android%EF%BC%88H-to-O%EF%BC%89)
+- [Glossary of Android（P to #）](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android%EF%BC%88P-to-%23%EF%BC%89)
