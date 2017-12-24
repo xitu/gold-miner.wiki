@@ -1,5 +1,9 @@
 ### 填写说明
 
+注意事项请见：[Android 谷歌官方文档抓虫活动执行细则](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)
+
+Glossary 模板如下：
+
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | 英文 | 中文翻译 |[原文链接](https://developer.android.google.cn/...)| 注意事项 & 其他需要说明的 | 填写 GitHub ID |
