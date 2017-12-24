@@ -122,7 +122,7 @@ Glossary 模板如下：
 | launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | Layout | 布局 |[原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html)|  | lekenny |
 | Layout Editor | 布局编辑器 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 相对于手工编写布局的XML文件，使用布局编辑器可以更方便的构建布局 | Ryan Ducrohet |
-| layout manager | layout manager | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
+| layout manager | layout manager | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
 |Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
 | level of detail visible           |  可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -130,7 +130,7 @@ Glossary 模板如下：
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | Light Sensor | 光传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html)||MummyDing|
 | LinearLayout | LinearLayout | [原文链接](https://developer.android.google.cn/reference/android/widget/LinearLayout.html) | 常被翻译为线性布局，但是为了规范，统一保留英文不做翻译。 | yazhi1992 & jianhui1012 |
-| LinearLayoutManager  | LinearLayoutManager  | 原文链接[https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
+| LinearLayoutManager  | LinearLayoutManager  | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | link format | 符合格式要求的链接 | [原文链接](https://developer.android.google.cn/distribute/marketing-tools/linking-to-google-play.html) | 原文想表达的是“符合格式要求的链接” |  shawnlinboy |
 | Linker|链接器|[原文出处](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap)||SumiMakito|
 | Lint |Lint工具|[原文出处](https://developer.android.google.cn/studio/write/lint.html)|Lint是一种静态代码扫描工具|Ryan Ducrohet|
@@ -229,7 +229,7 @@ Glossary 模板如下：
 | native library | native库 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | native support |   原生支持|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie |
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| navigation drawer | navigation drawer/导航抽屉 | 原文链接[https://developer.android.google.cn/training/material/index.html) |  | MiJack |
+| navigation drawer | navigation drawer/导航抽屉 | [原文链接](https://developer.android.google.cn/training/material/index.html) |  | MiJack |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
 | ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
