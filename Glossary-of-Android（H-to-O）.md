@@ -65,6 +65,7 @@ Glossary 模板如下：
 | iterate | 迭代 | [原文链接](https://developer.android.google.cn/studio/features.html) | 原文翻译为“循环访问”欠妥，一般使用“迭代”翻译该词，无论指代程序还是工作 | wenmin92 |
 |interface|接口|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | interface elements | 界面元素| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | 设计相关 | Vivienmm|
+| Interoperability | 互通性/互操性 | [原文链接](https://developer.android.com/kotlin/get-started.html) | 原意指计算机系统或软件间可互相利用信息的能力，在 Android 文档中本词语主要出现于描述 Java 与 Kotlin 之间的可互通性之处。| SumiMakito |
 |Interpolator|插值器|[原文链接](https://developer.android.com/reference/android/view/animation/Interpolator.html)||MummyDing|
 | interval of time |时段|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|这里指“时段”而非“时间间隔”：“密钥被授权使用的时段”|livmortis|
 | Input events | Input events |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
