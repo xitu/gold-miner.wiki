@@ -184,7 +184,7 @@ Glossary 模板如下：
 | MediaStyle | 通知组件的多媒体样式 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#controllingMedia) | 通知组件的多媒体样式，替换API21后弃用的RemoteControlClient | corresponding |
 | meet | 满足 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |   | Ryan Ducrohet |
 | memory management  | 内存管理| [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |   | xiaoyusilen|
-| Memory Monitor  | 内存管理| [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  Memory Monitor 是Android Studio 提供的内存检测工具,保持英文 | xurui1995|
+| Memory Monitor | 内存监控器 | [原文链接](https://developer.android.com/studio/profile/am-memory.html) | Memory Monitor 是Android Studio 提供的内存检测工具 | xurui1995 & SumiMakito |
 | Memory Profiler | 内存分析器 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android性能分析器的一种，用于分析应用的内存使用情况 | lifangwang |
 | Menu categories  | 菜单分类 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) |  设计相关 | Vivienmm|
 | messaging app(s) | 通讯应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
