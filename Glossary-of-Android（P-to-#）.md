@@ -213,7 +213,7 @@ Glossary 模板如下：
 | structural issue | 结构性问题 |[原文链接](https://developer.android.google.cn/studio/write/lint.html) | 等价于structural problem | Ryan Ducrohet |
 | Support-Annotations | Support-Annotations | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为支持注解库，这是库的名字，应该直接用英文 | Jadyli |
 | Support Library | Support Library 或支持库 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred & ReturnHttp402 & hanliuxin5|
-| Surface | Surface控件 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Surface | Surface | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie & hanliuxin5 |
 | SVGA | SVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Super VGA 的缩写，即高级 VGA，屏幕分辨率为 800x600 | Cielsk |
 | sync adapter | 同步适配器 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | system audio           | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
