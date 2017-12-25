@@ -71,7 +71,7 @@ Glossary 模板如下：
 | Input events | Input events |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
 | instrumentation | instrumentation | [原文链接](https://developer.android.google.cn/studio/intro/migrate.html) | instrumentation 不应该翻译成仪器，直接使用 instrumentation 更好 | pcdack & livmortis & hanliuxin5 |
-|instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| instrumentation runner | instrumentation runner |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| | chenjerry18 & hanliuxin5 |
 |instrumented test|设备化测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||Yunme|
 | instant message        |  即时通讯| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |Instant Run| Instant Run|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
