@@ -180,3 +180,4 @@ Glossary 模板如下：
 | Google Checkout | Google Checkout | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | Google 收银台，谷歌支付的另一种描述，保持原文更合适一点 | Danny Lau |
 | GNU | GNU |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 |Google Cloud module | Google云模块 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)| | silencezwm |
+|Google Cloud Messaging | Google云消息 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)| | silencezwm |
