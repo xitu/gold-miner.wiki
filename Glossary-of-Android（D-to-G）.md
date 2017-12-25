@@ -62,6 +62,7 @@ Glossary 模板如下：
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
 |Drag an item | Drag an item |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：拖动对象。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Double tap | Double tap |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按两次。因为后面有该功能介绍，所以不需要翻译| silencezwm |
+|Developer Services | 开发者服务 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)|中文版本未翻译 | silencezwm |
 ### E
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
