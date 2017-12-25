@@ -70,8 +70,7 @@ Glossary 模板如下：
 | interval of time |时段|[原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures)|这里指“时段”而非“时间间隔”：“密钥被授权使用的时段”|livmortis|
 | Input events | Input events |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 |input method engine|输入法引擎|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|IME|chenjerry18|
-|instrumentation|instrumentation|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|instrumentation不应该翻译成仪器，直接使用instrumentation更好|pcdack|
-|Instrumentation | Instrumentation|[原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#features)| 在Android自动化测试中，Robotium和Espresso都是基于Android Instrumentation框架，前两者没有翻译，这里Instrumentation 也不建议翻译。|livmortis|
+| instrumentation | instrumentation | [原文链接](https://developer.android.google.cn/studio/intro/migrate.html) | instrumentation 不应该翻译成仪器，直接使用 instrumentation 更好 | pcdack & livmortis & hanliuxin5 |
 |instrumentation runner| 测试工具运行器|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 |instrumented test|设备化测试|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||Yunme|
 | instant message        |  即时通讯| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
