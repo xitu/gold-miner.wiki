@@ -62,8 +62,7 @@ Glossary 模板如下：
 |Property Animation|属性动画|[原文链接](https://developer.android.com/guide/topics/graphics/prop-animation.html)||MummyDing|
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
 |Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
-| picture-in-picture |  画中画 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | 
-Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
+| picture-in-picture |  画中画 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
 | persistence behavior            |  持久化行为 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 | portrait | 纵向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
