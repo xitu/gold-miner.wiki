@@ -171,7 +171,7 @@ Glossary 模板如下：
 | Shading language | 着色语言 [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | shared library | 共享库 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | shared-object file | 共享目标文件 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#basics) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
-| SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 |
+| SharedPreferences| SharedPreferences|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | This is a well-known term. Keep English name. | xurui1995 & hanliuxin5 |
 | shared elements | 共享元素 | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
 | shared services | 共享服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | shell | shell | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder & hanliuxin5 |
@@ -220,7 +220,6 @@ Glossary 模板如下：
 | System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
 | system UI | 系统界面 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |strings| strings|[原文链接](https://developer.android.google.cn/studio/write/index.html)| strings在android中通常特指strings.xml文件并非泛指字符串|caiyongji|
-|Shared Preferences| Shared Preferences|[原文链接](https://developer.android.google.cn/training/data-storage/shared-preferences.html)| Shared Preferences是android中可共享偏好的存储方法，不建议翻译|caiyongji|
 |SKU| SKU | [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|Stock Keeping Unit（库存量单位）|Imissyou1314|
 | Systrace | Systrace | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Android的一个性能分析工具 | Jadyli |
 |Service Connection| ServiceConnection | [原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html)|服务链接|Imissyou1314|
