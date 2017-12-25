@@ -153,7 +153,7 @@ Glossary 模板如下：
 | SDK tools | SDK tools | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |包含在SDK中的工具| Ryan Ducrohet & hanliuxin5 |
 | SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Select Deployment Target| Select Deployment Target|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
-| search field | 搜索框 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm|
+| search field | 搜索区域 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm & hanliuxin5 |
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
 | Secure Element |  安全元件 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) | 原译“安全元素”，这里是指移动技术NFC中的SE元件，结构为一个MCU+片上RAM。“安全元件”是通用译法。 | livmortis|
 | secure lock screen |  安全锁屏 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   锁屏级别  | YangDejie |
