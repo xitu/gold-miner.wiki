@@ -270,7 +270,7 @@ Glossary 模板如下：
 | obfuscate | 混淆| [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 混淆，一般提到混淆要涉及到 Proguard | RockZhai |
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
 | OpenGLES | OpenGLES |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
-| OTA | 空中下载技术 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox |
+| OTA | OTA | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox & hanliuxin5 |
 | Optimization Tips | 优化技巧 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | 原文中未做翻译，可直译为优化技巧 | JohnJiangLA |
 |OpenGL ES|OpenGL ES|[原文链接](https://developer.android.com/guide/platform/index.html)| OpenGL（Open Graphics Library）大家已经习惯使用OpenGL |huanglizhuo|
 | OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
