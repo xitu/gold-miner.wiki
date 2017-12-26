@@ -51,7 +51,6 @@ Glossary 模板如下：
 | private mode | 独占模式 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/shared-preferences.html) | 原文:用专用模式打开它，从而仅允许您的应用访问文件。理由: 独占与共享相对 | wangjiewen |
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | profiles | 数据 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文“collects execution profiles”中，翻译为“配置文件”，但翻译为数据更易于理解  | fredzzt |
-|Profile Your App Performance| 润色你的应用性能| [原文链接](https://developer.android.google.cn/studio/profile/index.html) ||shawnlinboy|
 | ProgressBar | ProgressBar | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Progress) | 对应 Android 中的android.widget.ProgressBar 类 | corresponding & Cielsk |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 | Projects Overview | 项目概览 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_2) | 原文翻译错误 | Jadyli |
