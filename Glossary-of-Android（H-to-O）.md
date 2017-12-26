@@ -233,7 +233,7 @@ Glossary 模板如下：
 | navigation bar | 导航栏 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | navigation drawer | navigation drawer/导航抽屉 | [原文链接](https://developer.android.google.cn/training/material/index.html) |  | MiJack |
 | NDK | NDK |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK为Native Development Kit的缩写 | sahadev |
-| ndkCompile | ndk编译 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为ndkCompile |sahadev|
+| ndkCompile | ndkCompile | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) |  | Cielsk |
 | NEON | NEON | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 文中无 “氖” 的含义，而是 ARM 高级 SIMD 技术的业内代称 | Cielsk |
 | Neural Networks | 神经网络 | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | Android 8.1 new feature | yuzhicong |
 | NFC | NFC | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication 近场通信 | SouthernBox & Cielsk |
