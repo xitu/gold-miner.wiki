@@ -58,7 +58,6 @@ Glossary 模板如下：
 | dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 | dynamic dependencies | 动态依赖方法 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html#using-apis) | 原译动态依赖关系，这里指不特定指示依赖库版本的一种添加依赖的方法，译为动态依赖方法更合适。| livmortis |
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
-|Drag an item | Drag an item |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：拖动对象。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Double tap | Double tap |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按两次。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Developer Services | 开发者服务 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)|中文版本未翻译 | silencezwm |
 ### E
