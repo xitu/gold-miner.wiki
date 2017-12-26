@@ -94,7 +94,7 @@ Glossary 模板如下：
 | JNI | JNI | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) | JNI 是 Java Native Interface 的缩写，它提供了若干的 API 实现了 Java 和其他语言的通信（主要是 C&C++） | xiaohaibin & Cielsk |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
-| JVM | Java虚拟机 | [原文链接](https://developer.android.google.cn/studio/build/index.html) |  | lifangwang |
+| JVM | JVM | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Java 虚拟机 | lifangwang & 	Cielsk |
 | JobScheduler | JobScheduler | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  | alicemmm & hanliuxin5 |
 
 ### K
