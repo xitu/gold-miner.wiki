@@ -178,8 +178,6 @@ Glossary 模板如下：
 | Shortcut | Shortcut | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) | 这是从Android 7.1开始的新特性名词，意为"快捷方式", 但是和桌面上的图标有所不同，译为快捷方式具有歧义，所以保留原文。 | yuzhicong |
 | Signature | 应用签名 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | sign 是动词，也查了原文和翻译，术语表中应该是 signature 名词形式，而不是动词或者动名词，这个签名指的是对应用的签名，“签名”和“应用签名”认为都可以，但是感觉应用签名更具体一些 | RockZhai |
 | signature permission | 签名权限 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
-| signed | 签名的 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) | 原译为“签署”，加密领域习惯翻译签名。 | livmortis|
-| Signing | 签署 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 动词时翻译成签署，名词时翻译成签名 | lifangwang |
 | Sign Your App | 应用签名 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译为签署您的应用，这里翻译成应用签名即可 | may7be & yiguohan |
 | signing key | 签名密钥 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/migrate-merge-apps.html#why-it-happens) | Contains public and private keys | wzasd |
 | SIMD | SIMD | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Single Instruction Multiple Data 的缩写，中文意思为单指令流多数据流，但英文缩写更常用，故不译最好 | Cielsk |
