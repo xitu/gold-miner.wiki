@@ -89,7 +89,6 @@ Glossary 模板如下：
 | RAM | 内存（随机访问存储器） | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) |  | alicemmm & yiguohan |
 | read-only relocations | 只读重定位 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 即 RELRO 技术，英文原文特意不使用缩写，故翻译（虽然 RELRO 更通用） | Cielsk |
 | ReaderMode | 读卡器模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | NFC 的一种工作模式 | SouthernBox |
-| real device | 真实设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) | 原文翻译为 "真实设备",我觉着 "真机" 更佳 | lekenny |
 | real-time service | 实时服务| [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | service 的一种特殊形式 | RockZhai |
 |Rebuild Project| Rebuild Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
