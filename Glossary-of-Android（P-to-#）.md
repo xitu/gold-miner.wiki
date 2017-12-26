@@ -52,7 +52,7 @@ Glossary 模板如下：
 | Product flavors | 产品特性 | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 原译文是“产品风味”，不符合上下文语境 | lifangwang |
 | profiles | 数据 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文“collects execution profiles”中，翻译为“配置文件”，但翻译为数据更易于理解  | fredzzt |
 |Profile Your App Performance| 润色你的应用性能| [原文链接](https://developer.android.google.cn/studio/profile/index.html) ||shawnlinboy|
-| ProgressBar | ProgressBar | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Progress) | 对应 Android 中的android.widget.ProgressBar 类 | corresponding |
+| ProgressBar | ProgressBar | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Progress) | 对应 Android 中的android.widget.ProgressBar 类 | corresponding & Cielsk |
 | ProGuard | ProGuard |[原文链接](https://baike.baidu.com/item/ProGuard/5627019?fr=aladdin)| A free tool to compress, optimize, and confuse Java bytecode files, keep English name. | LiJiahaoCoder |
 | Projects Overview | 项目概览 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_2) | 原文翻译错误 | Jadyli |
 | Project Svelte | 项目瘦身 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文未翻译 | yiguohan |
