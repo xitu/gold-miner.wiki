@@ -151,7 +151,6 @@ Glossary 模板如下：
 | SDK Manager | SDK管理器 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | Software Development Kit Manager | YangDejie |
 | SDK Platform | SDK Platform | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一般是提供一些特殊功能函数的头文件和库文件 | YangDejie & hanliuxin5 |
 | SDK tools | SDK tools | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |包含在SDK中的工具| Ryan Ducrohet & hanliuxin5 |
-| SE | 安全元件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Secure Element，通常是安全芯片 | SouthernBox |
 | Select Deployment Target| Select Deployment Target|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | search field | 搜索区域 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#in-app-search) | 设计相关 | Vivienmm & hanliuxin5 |
 | SearchFragment | SearchFragment | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | A fragment to handle searches | xurui1995|
