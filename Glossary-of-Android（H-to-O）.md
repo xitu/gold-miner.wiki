@@ -46,8 +46,6 @@ Glossary 模板如下：
 | immersive | 沉浸式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | implementation | 安装 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html) |安装比强推更合适些 | createBean |
 | implicit Intent | 隐式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
-| import | 导入 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | lekenny |
-| improve | 改良 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 根据具体的情境，也可以翻译为“改善”、“提高...质量”等 | Ryan Ducrohet |
 | In-app Billing| 应用内购买结算|[原文链接](https://developer.android.google.cn/google/play/billing/billing_integrate.html#billing-add-aidl)|the Library don't should translation | Imissyou1314|
 | In-app Billing Sandbox | 应用内购买结算沙盒| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 沙箱/沙盒，感觉沙盒读起来更舒服一些，有更好的翻译欢迎 issue | RockZhai |
 | In-app products | 应用内商品 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 应用内可以用于购买的虚拟商品或服务之类  | RockZhai |
