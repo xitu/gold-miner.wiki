@@ -21,12 +21,12 @@ Glossary 模板如下：
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
-| decoder     |  解码器|[原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) |   多媒体应用中常用术语      | menogen   |
-| debug     |   调试|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| decoder |  解码器|[原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) |   多媒体应用中常用术语 | menogen   |
+| debug | 调试 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | debug build | 调试版本 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译成调试构建，太生硬了。| may7be|  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | Declare | 声明 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 声明变量，声明等，常见开发语言 | wzasd |
-| DEX                   | DEX                                      | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
+| DEX | DEX  | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
 |DexClassLoader|DexClassLoader|[原文链接](https://developer.android.com/reference/dalvik/system/DexClassLoader.html)|一个用于从包含 dex 的文件文件中加载 class 的类加载器，多用于 dex 的动态加载代码热更新等|huanglizhuo|
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
 | density-independent pixels | 密度无关像素 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
@@ -60,6 +60,7 @@ Glossary 模板如下：
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
 |Double tap | Double tap |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按两次。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Developer Services | 开发者服务 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)|中文版本未翻译 | silencezwm |
+
 ### E
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
@@ -68,7 +69,7 @@ Glossary 模板如下：
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Environment Sensors | 环境传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html) |  | MummyDing |
 | explicit Intent | 显式 Intent | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BindService) | | yazhi1992 |
-| Extension   |   扩展|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Extension   | 扩展 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
 | extraction | 提取 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 与其他地方统一说法 | ReturnHttp402 |
 | element | 标签 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 现在翻译为：元素。但是配置文件中，比如<uses-permission> 应该称为：标签| silencezwm |
 | elevation| 高度 |[原文链接](https://developer.android.google.cn/training/appbar/setting-up.html)| 在Material Design设计规范中，elevation普遍译为“高度”，指具有阴影效果的控件产生立体效果时，控件距离背景的高度（即Z轴长度），单位是dp。原译“仰角”不准确。 | livmortis |
@@ -88,14 +89,15 @@ Glossary 模板如下：
 | excludeFromRecents | excludeFromRecents | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | activity的属性，在Manifest.xml中配置。设置为true时，不在recent(一直按Home键显示的)列表中显示，默认为false | corresponding&Cielsk |
 | extends | 继承 |[原文链接](https://developer.android.google.cn/training/appbar/setting-up.html) | “Make sure the activity extends AppCompatActivity”，原文翻译为“扩展”，这里是指类的继承 | livmorts |
 |External Storage | 外部存储 |[原文链接](https://developer.android.google.cn/about/versions/android-4.4.html#Behaviors) | 数据存储类型 | menogen |
+
 ### F
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-|Feature|特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
+| Feature |特性|[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html)|Feature在此应该翻译为特性的意思，旨在突出android8.0的新特性、新特点|yanqiangmiffy|
 | federated identity providers | 联合身份验证提供商 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#why-it-works)| 这里指的是Firebase 身份验证使用方式，翻译成联合身份验证提供商更好一点。| jianhui1012 |
 | feed | feed |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 原文 content feed 是指某种内容来源, [feed](https://zh.wikipedia.org/wiki/%E6%B6%88%E6%81%AF%E4%BE%86%E6%BA%90)本身不适作翻译| silencezwm&hanliuxin5 |
-|Field| 字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| Field | 字段 |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | FileProvider | FileProvider |[原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html)| Android N 开始需要使用FileProvider来访问应用的私有文件内容 | yuzhicong |
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
@@ -103,21 +105,21 @@ Glossary 模板如下：
 | Firebase Cloud Messaging (FCM) | Firebase 云信息传递 (FCM) |  [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) | Google 官方提供了产品中文名称，但英文缩写无需翻译 | Cielsk |
 | Firebase Remote Config | Firebase Remote Config(远程配置) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
+| flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | flavor | 特点 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 原文是风味，但是flavor dimension，在Android开发中是某一个代码块，查询朗文是有概念的意思，或者特性可能更好，译者更倾向于概念 |wzasd|
 | flavor dimensions | 产品特点区域 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#product-flavors) | 是Android做的产品特性的一个分组，用于构建时区分不同的版本，建议不翻译 |wzasd|
-| Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
-| flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | floating window |  浮动窗口 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
 | foreground service | 前台服务 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html) |  | yuzhicong |
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | FragmentManager | FragmentManager | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |   | lekenny |
 | FragmentTransaction | FragmentTransaction | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |   | lekenny |
-| Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 | Framelayout | Framelayout |[原文链接](https://developer.android.com/reference/android/widget/FrameLayout.html)| Framelayout是Android的基本布局之一，也是Android的一个非常重要的布局类，应该直接用英文原文。| Jadyli |
-|file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
-|Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
-|Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
+| Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
+| file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
+| Firebase | Firebase | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html) |  | huanglizhuo |
+| Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| | chenjerry18 |
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Font size | 字体大小 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此处中文翻译源自Android7.0中文版 | yiguohan |
 | Frame Animation | 帧动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) |  | MummyDing |
@@ -134,7 +136,7 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | Gallery | 图库 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | GC | 垃圾回收 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) |  | yazhi1992 |
-| GCC  | GCC  | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| GCC | GCC | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | GcmNetworkManager | GcmNetworkManager | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 类名，不用翻译。 | xurui1995 |
 |Generate Signed APK|生成签名应用|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
