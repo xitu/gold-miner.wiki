@@ -115,7 +115,6 @@ Glossary 模板如下：
 | resource qualifiers | 资源限定符 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | resource type | 资源类型 | [原文链接](https://developer.android.google.cn/guide/topics/resources/available-resources.html) | Android定义了很多属于自己的资源类型，故摘出 | wzasd |
 |response codes| 响应代码|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|响应码|Imissyou1314|
-| Restriction(s) | 限制 | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | | xiaosongfu |
 | resumed state | 恢复状态 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |resume为“继续、重新开始”的意思，resumed为“恢复”，此处翻译应该为“恢复状态”| yanqiangmiffy |
 | reverse-engineer | 逆向工程 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 通俗点应该叫“反编译” | RockZhai & Cielsk |
 | Reuse | 复用 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 一般开发中对于reuse更多解释为复用 |sahadev|
