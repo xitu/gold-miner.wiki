@@ -193,7 +193,7 @@ Glossary 模板如下：
 | method | 方法 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/starting-activity.html#RespondToButton) |    原文翻译为'函数'      | lekenny   |
 | milestones | 重要事件 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html#framemetrics_api) | 原文采用直译“里程碑”，不符合语境，应该译作“重要事件” | yuzhicong |
 | MIME | MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
-| minSdkVersion | 最低 SDK 版本 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan |
+| minSdkVersion | minSdkVersion | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan |
 | MMS | 彩信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Multimedia Messaging Service | SouthernBox |
 | MSys | MSys |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
