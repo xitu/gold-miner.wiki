@@ -127,7 +127,7 @@ Glossary 模板如下：
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
-| fullScreenIntent | 响应紧急状态的全屏事件 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Heads-up) | 通知来的时候，跳过在通知区域点击通知这一步，直接执行fullScreenIntent代表的事件。常用的场景为来电话。 | corresponding |
+| fullScreenIntent | fullScreenIntent | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Heads-up) | 通知来的时候，跳过在通知区域点击通知这一步，直接执行 fullScreenIntent 代表的事件。常用的场景为来电话。 | corresponding & Cielsk |
 | functional requirement | 功能性需求 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
 | Fused Location Provider | Fused Location Provider | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 提供融合的地理位置数据，这是一个Location相关的官方Api，故保留原文 | yuzhicong |
 
