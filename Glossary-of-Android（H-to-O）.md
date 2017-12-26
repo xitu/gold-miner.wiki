@@ -172,7 +172,6 @@ Glossary 模板如下：
 | managed configurations| 配置可管理 |[原文链接](https://developer.android.google.cn/work/managed-configurations.html) | “托管配置”有点不明其意 |shawnlinboy|
 | Math | Math | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | Math是个标准库，不作翻译 |sahadev|
 |MAT|MAT(Memory Analyzer Tool)||MAT是eclipse开发的一款Java内存分析利器，在Android Studio支持直接导出标准 hprof 然后用MAT进行分析|huanglizhuo|
-|maintained| 保留|[原文链接](https://developer.android.google.cn/studio/write/draw9patch.html)| |caiyongji|
 | Manifest file | 清单文件 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  用于描述程序的名称、版本号、构成文件等内容 | SouthernBox |
 | manifest | manifest | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html) |  manifest是个XML的描述文件，比较统一的英文名字，此处不应该翻译 | yanqiangmiffy |
 | Marshmallow | Marshmallow | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/index.html) |  Android 6.0, 安卓棉花糖版本 | lknlll |
