@@ -157,7 +157,7 @@ Glossary 模板如下：
 | low-power | 低电量 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | low-power sensors | 低功耗传感器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |localized| 当地| [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|应该翻译:本地|Imissyou1314|
-| low on stroage | 存储空间不足 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  | wangjiewen & hanliuxin5 |
+| low on storage | 存储空间不足 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  | wangjiewen & hanliuxin5 & Cielsk |
 
 ### M
 
