@@ -210,8 +210,7 @@ Glossary 模板如下：
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multiple APKs | 多类型Apks | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |是为了构建不同屏幕密度或者SDK版本，类型不同  |wzasd|
 | Multisample      |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| Multi-window | 多窗口 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android7.0支持多窗口 |alicemmm|
-| Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 |zhengtuqiang|
+| Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 | zhengtuqiang & Cielsk |
 | managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
 | Multi-locale Support | 多语言支持| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在允许用户在“设置”中选择多个区域设置，以更好地支持双语使用情况。 |alicemmm|
