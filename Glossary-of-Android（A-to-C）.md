@@ -94,7 +94,7 @@ Glossary 模板如下：
 | ART | ART/ART 虚拟机 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART | SouthernBox & huanglizhuo |
 | AsyncTask | AsyncTask | [原文链接](https://developer.android.com/reference/android/os/AsyncTask.html) | AsyncTask is a well-known Android class name, which should not be translated. | MummyDing & shawnlinboy |
 | audio app(s) | 音频应用 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
-| AudioManager | 音频管理器 | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) | | yazhi1992 |
+| AudioManager | AudioManager  | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) |Android开发类，不翻译 | yazhi1992&Cielsk |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
 | Autofill | 自动填写 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)| 直译为“自动填充”，实际上是自动填充的均为文本内容，所以译为“自动填写”更合适 | yuzhicong |
 | Autosizing | 自动缩放 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)|  | yuzhicong |
