@@ -232,7 +232,6 @@ Glossary 模板如下：
 | taskAffinity | taskAffinity | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | 在Manifest.xml中配置，表示希望该Activity进入的task | corresponding |
 | TaskStackBuilder | TaskStackBuilder |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#DirectEntry) | 点击通知栏中的通知会直接跳转到对应的APP的某个界面，可以通过设置 TaskStackBuilder 指定之后返回的页面。 | corresponding & hanliuxin5 |
 | Telephony | Telephony | [原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) | Android中phone框架，电话、短信通讯应用相关 | menogen|
-| tell | 告知 | [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 原文为告诉，对于组件之间的事件触发应当为告知 |sahadev|
 | Temperature Sensors | 温度传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-temp) | |MummyDing|
 | temporal validity interval | 有效时段 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) |结合上下文，这里指密钥被授权使用的“有效时间段”，是使密钥有效的一段时间，而不是密钥两次有效时间的间隔，原译“时间有效性间隔”不准确。| livmortis|
 | Testing with Static Responses | 静态响应测试| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) |  | RockZhai |
