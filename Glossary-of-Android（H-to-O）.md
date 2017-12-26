@@ -79,7 +79,6 @@ Glossary 模板如下：
 |Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成仪器|caiyongji|
 |integer| 整数|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|不建议翻译成整数，应保留原样|Imissyou1314|
 | internal storage | 内部存储 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
-|Install an APK | Install an APK |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：安装 APK。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 | internal directory | 内部目录 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
 
 
