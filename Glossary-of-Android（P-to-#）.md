@@ -68,7 +68,6 @@ Glossary 模板如下：
 | portrait | 纵向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Position Sensors | 位置传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_position.html)||MummyDing|
 | POSIX threads | POSIX线程库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
-|practices|实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/create-great-experiences.html)| 原文显然不是说“做法”，而是实践|caiyongji|
 |publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
 | PURCHASES_UPDATED | PURCHASES_UPDATED | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) | 用户兑换应用内购买商品（In-app product ）时可以立即收到信息所需要监听的特定 Intent  | RockZhai |
 | Pricing template | Pricing template | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 定价模板 | Danny Lau |
