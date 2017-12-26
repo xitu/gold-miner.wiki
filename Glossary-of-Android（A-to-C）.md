@@ -104,7 +104,6 @@ Glossary 模板如下：
 | average revenue per paying user (ARPPU) | 平均每付费用户收入(ARPPU)  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/game-services.html#best-practices)| 手游收入指标名词，可通过 总收入/APA 计算得出，APA（Active Payment Account）：活跃付费用户数。| jianhui1012 |
 | Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
 | access restrictions | 访问限制 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
-|Add a file | Add a file |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：添加文件。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 
 ### B
 
