@@ -99,30 +99,29 @@ Glossary 模板如下：
 | feed | feed |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 原文 content feed 是指某种内容来源, [feed](https://zh.wikipedia.org/wiki/%E6%B6%88%E6%81%AF%E4%BE%86%E6%BA%90)本身不适作翻译| silencezwm&hanliuxin5 |
 | Field | 字段 |[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | FileProvider | FileProvider |[原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html)| Android N 开始需要使用FileProvider来访问应用的私有文件内容 | yuzhicong |
+| file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
 | finished | 销毁 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原翻译为“完成”，实际是Activity的销毁 | fredzzt |
 | Firebase | Firebase |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 专用名词，不必翻译 | the4thDusk |
 | Firebase Analytics | Firebase Analytics（分析） |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 建议与Google Analytics（分析）一致，翻译为Firebase Analytics（分析） | the4thDusk |
 | Firebase Cloud Messaging (FCM) | Firebase 云信息传递 (FCM) |  [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) | Google 官方提供了产品中文名称，但英文缩写无需翻译 | Cielsk |
 | Firebase Remote Config | Firebase Remote Config(远程配置) |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/in-app-a-b-testing.html#how-to-do-it)| 专用术语，不必翻译。| jianhui1012 |
+| Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| | chenjerry18 |
 | FirebaseUI  | FirebaseUI |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| Unnecessary literal translation. It was translated as 'Firebase界面'. | jianhui1012 |
 | flag | 标志 | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | flavor | 特点 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#build-types) | 原文是风味，但是flavor dimension，在Android开发中是某一个代码块，查询朗文是有概念的意思，或者特性可能更好，译者更倾向于概念 |wzasd|
 | flavor dimensions | 产品特点区域 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#product-flavors) | 是Android做的产品特性的一个分组，用于构建时区分不同的版本，建议不翻译 |wzasd|
 | floating window |  浮动窗口 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | Flow | 流程 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#fingerprint-authentication) | 译为「流」较为含糊，也可指“stream”概念的「流」，此处使用“workflow”即「工作流程」中的「流程」指代更为明确。"流" is relatively ambiguous, since it may refers to the "stream"  but not the intended "flow" or “workflow”. “流程,” a simplified version of “工作流程” seems to be more accurate while conveying the meaning. | SumiMakito |
+| Font size | 字体大小 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此处中文翻译源自Android7.0中文版 | yiguohan |
 | foreground service | 前台服务 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html) |  | yuzhicong |
 | format string | 格式化字符串 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) |  | Cielsk |
+| forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Fragment(s) | Fragment |[原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html)| Unnecessary literal translation.  Actual name of a building block in Android apps. | Fred |
 | FragmentManager | FragmentManager | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |   | lekenny |
 | FragmentTransaction | FragmentTransaction | [原文链接](https://developer.android.google.cn/training/basics/fragments/fragment-ui.html) |   | lekenny |
+| Frame Animation | 帧动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) |  | MummyDing |
 | Framelayout | Framelayout |[原文链接](https://developer.android.com/reference/android/widget/FrameLayout.html)| Framelayout是Android的基本布局之一，也是Android的一个非常重要的布局类，应该直接用英文原文。| Jadyli |
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
-| file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
-| Firebase | Firebase | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html) |  | huanglizhuo |
-| Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| | chenjerry18 |
-| forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
-| Font size | 字体大小 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此处中文翻译源自Android7.0中文版 | yiguohan |
-| Frame Animation | 帧动画 | [原文链接](https://developer.android.com/guide/topics/resources/animation-resource.html) |  | MummyDing |
 | framing | 手机硬件外观框 |[原文链接](https://developer.android.google.cn/distribute/marketing-tools/device-art-generator.html)| framing 本意为“框架”，但在这里结合语境，翻译成“手机硬件外观框”会更好| shawnlinboy |
 | full bleed | 无边距 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 印刷领域术语，指没有边距的打印。为便于理解，可直接译作「无边距」，而非原文中的「全出血」 | SouthernBox |
 | Full-screen Immersive mode | 全屏模式 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中加入 | SouthernBox |
