@@ -57,7 +57,7 @@ Glossary 模板如下：
 | Android Framework |   Android 框架层|[原文链接](https://developer.android.google.cn/training/permissions/requesting.html) | Android 四层结构中的框架层 | zhengtuqiang |
 | AndroidJUnitRunner | AndroidJUnitRunner |  [原文链接](https://developer.android.google.cn/studio/build/multidex.html) |          This is a well-known term. Keep English name | MiJack |
 | Android Manifest | Android Manifest | [原文链接](https://developer.android.google.cn/guide/topics/manifest/manifest-intro.html?hl=zh-cn) | This is a well-known term.  Keep English name. | Fred |
-| Android Open Source Project（AOSP） |  Android 开放源代码项目 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
+| Android Open Source Project（AOSP） |  Android 开放源代码项目（AOSP） | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) | 官方项目中文名称 | Cielsk |
 | Android-powered devices | Android 设备 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | 直译为由 Android 驱动的设备，不如译为 Android 设备，不失原意也通俗易懂  | RockZhai |
 | Android Studio | Android Studio |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 目前最常用的安卓应用集成开发工具之一，不必翻译 | the4thDusk |
 | Android Support Library |  Android 支持库 | [原文链接](https://developer.android.google.cn/training/permissions/requesting.html) | 封装好的代码包 | zhengtuqiang |
