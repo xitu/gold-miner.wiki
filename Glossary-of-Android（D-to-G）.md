@@ -118,7 +118,6 @@ Glossary 模板如下：
 | Framework | 框架 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 | Framelayout | Framelayout |[原文链接](https://developer.android.com/reference/android/widget/FrameLayout.html)| Framelayout是Android的基本布局之一，也是Android的一个非常重要的布局类，应该直接用英文原文。| Jadyli |
 |file structure pop-up| 弹出式文件结构菜单|[原文链接](https://developer.android.google.cn/studio/intro/keyboard-shortcuts.html)| | pcdack |
-|Firebase Analytics|Firebase Analytics|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase|Firebase|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/google-analytics-for-firebase.html)||huanglizhuo|
 |Firebase Test Lab | Firebase 测试实验室 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| |chenjerry18|
 | forward compatible | 向前兼容 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
