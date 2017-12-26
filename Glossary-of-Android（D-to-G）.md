@@ -150,7 +150,7 @@ Glossary 模板如下：
 | GNU | GNU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | Google App Engine SDK| Google App Engine SDK|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| A glossary with no translation|chenjerry18|
 | Google Cloud Platform | Google Cloud Platform |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| | chenjerry18 & Jadyli |
-| Google Cloud Print | 谷歌云打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Google Cloud Print | Google 云打印 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox & Cielsk |
 | Google Cardboard | Google Cardboard |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实头戴式显示器，专用术语，不必翻译 | the4thDusk |
 | Google Drive | Google Drive/Google 云端硬盘 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Goolge官网的翻译是Google云端硬盘，但是国内网站(百度百科等)引用的比较多的还是Google Drive，这是产品名，所以建议用Google Drive。 | Jadyli |
 | Google Fit | Google Fit | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)|Google在2014年的I/O大会上发布的健康追踪平台，是一组API集合。维持原文 | cancersyx |
