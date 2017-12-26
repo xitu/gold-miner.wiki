@@ -90,7 +90,7 @@ Glossary 模板如下：
 | Java Native Interface | Java Native Interface |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 | Jack&Jill| Jack&Jill|[原文链接](https://developer.android.com/guide/platform/index.html#art)|已经废弃使用的编译toolchain |huanglizhuo|
 | Jelly Bean| Jelly Bean |[原文链接](https://developer.android.google.cn/about/versions/jelly-bean.html)|Android 4.1, 4.2, 4.3 |lknlll|
-| JIT | 即时编译 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Dalvik 虚拟机中使用 | SouthernBox |
+| JIT | JIT | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Dalvik 虚拟机中使用 | SouthernBox & Cielsk |
 | JNI | JNI | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) | JNI 是 Java Native Interface 的缩写，它提供了若干的 API 实现了 Java 和其他语言的通信（主要是 C&C++） | xiaohaibin & Cielsk |
 | job(s) | 任务 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| Job is used to execute business logic.  Context https://developer.android.com/topic/performance/scheduling.html | Fred |
 | JUnit | JUnit | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Keep the English term since it is well known.|chenjerry18|
