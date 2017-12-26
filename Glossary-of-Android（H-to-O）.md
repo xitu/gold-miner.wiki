@@ -190,7 +190,6 @@ Glossary 模板如下：
 | messaging app(s) | 通讯应用 | [原文链接](hhttps://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | messageStyle | messageStyle | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#messaging-style) | 通知的一种样式，适合聊天场景下使用。 | corresponding & Cielsk |
 | metadata | 元数据 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
-| method | 方法 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/starting-activity.html#RespondToButton) | 原文翻译为'函数' | lekenny |
 | milestones | 重要事件 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html#framemetrics_api) | 原文采用直译“里程碑”，不符合语境，应该译作“重要事件” | yuzhicong |
 | MIME | MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
 | minSdkVersion | minSdkVersion | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan & Cielsk |
