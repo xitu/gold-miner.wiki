@@ -41,7 +41,6 @@ Glossary 模板如下：
 | pre-installed | 预装 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Pressure Sensor | 压力传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html)| | MummyDing & hanliuxin5 |
 | printing framework | 打印框架 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入 | SouthernBox |
-| presentation | 演讲| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | presentation只有“演讲”，没有“文稿”之意 | shawnlinboy |
 | preview version | 预览版本| [原文链接](https://developer.android.google.cn/studio/archive.html) | 具有新特性的版本，可能会不太稳定 | wzasd |
 | print manager | 打印管理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 在 Android 4.4 中引入了打印框架 | SouthernBox |
 | print services | 打印服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
