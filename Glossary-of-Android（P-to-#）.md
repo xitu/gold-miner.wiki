@@ -332,14 +332,14 @@ Glossary 模板如下：
 | work profile | 工作用描述文件 | [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) |  "profile"在这里翻译成”描述文件”更佳，且与“iOS”的“描述文件”翻译保持一致，本身他们也是一个作用性质 | shawnlinboy |
 | wrapper | 包装器 | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev&hanliuxin5|
 | WSVGA | WSVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Wide Super VGA 的缩写，即 SVGA 的宽屏样式，屏幕分辨率为 1024x576 或 1024x600 | Cielsk |
-| Watch Face API | Android穿戴设备 表盘API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) |   | xiaohiabin |
+| Watch Face API | Watch Face API | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/wear-app-quality.html) | 具体的 API 名称，保留原文不翻译，以免造成误解。 | xiaohiabin & the4thDusk |
 
 ### X
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
-| XML             | XML  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    可扩展标记语言，标准通用标记语言的子集，是一种用于标记电子文件使其具有结构性的标记语言。     | YangDejie   |
-| XML vector graphic             | XML矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    基于 XML 的面向对象的图像或绘图图像     | YangDejie   |
+| XML | XML | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 可扩展标记语言，标准通用标记语言的子集，是一种用于标记电子文件使其具有结构性的标记语言。 | YangDejie |
+| XML vector graphic | XML矢量图形  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 基于 XML 的面向对象的图像或绘图图像 | YangDejie |
 
 ### Y
 
