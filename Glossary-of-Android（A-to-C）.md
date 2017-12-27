@@ -19,9 +19,9 @@ Glossary 模板如下：
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | A/B test(s) | A/B测试 |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)|  | the4thDusk |
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
-| Accessibility | 可达性 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) |  | Ryan Ducrohet |
+| Accessibility | 无障碍 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 安卓的 Accessibility 是指帮助有障碍人士使用的特性。一般安卓机上将其翻译为“辅助功能”、“无障碍”等。 | Ryan Ducrohet & the4thDusk |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
-| action                | action                                   | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent         | MiJack |
+| action | action  | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | Action Bar | 操作栏/ActionBar | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | This is a well-known term. Keep English name. You can translate it into 操作栏 or keep English name | SouthernBox & yazhi1992 |
 | Actions on Google | Actions on Google | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
