@@ -177,3 +177,4 @@ Glossary 模板如下：
 | GNU | GNU |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 |Google Cloud module | Google云模块 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)| | silencezwm |
 |Google Cloud Messaging | Google云消息 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)| | silencezwm |
+| GPS | GPS | [原文链接](https://developer.android.google.cn/reference/android/location/package-summary.html) | 这个很通用，不做翻译 | yazhi1992 |
