@@ -163,6 +163,7 @@ Glossary 模板如下：
 | Google VR SDK | Google VR SDK |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 谷歌虚拟现实开发工具包，专用术语，不必翻译 | the4thDusk |
 | Google Wallet | Google Wallet  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/firebase-authentication.html#key-features)| 专用术语，不必翻译。| jianhui1012 |
 | GOT | GOT | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Global Offset Table 的缩写，即 “全局偏移表”，常用术语，不译 | Cielsk |
+| GPU Rendering | GPU 渲染 | [原文链接](https://developer.android.google.cn/studio/profile/inspect-gpu-rendering.html) | 另外常见于开发者模式中将 Profile GPU Rendering 译为 GPU 呈现 | yazhi1992 |
 | Gradle | Gradle | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/build-with-android-studio.html) | This is a well-known term. Keep English name. | xiaosongfu |
 |Gradle Console| Gradle 终端|[原文链接](https://developer.android.google.cn/studio/run/index.html)|Gradle 保持英文|YoungKaka|
 |Gradle wrapper| Gradle wrapper|[原文链接](https://developer.android.google.cn/studio/write/lint.html)|Gradle wrapper是gradle的封装体，当执行gradlew命令时，gradle wrapper如果发现本地并没有安装gradle,会自动下载。保持原文更准确，无需翻译|Ryan Ducrohet|
