@@ -220,6 +220,7 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | Tablet | 平板电脑 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | | JohnJiangLA |
 | tag   |   标签|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   控件属性     | YangDejie   |
+| TalkBack | TalkBack | - | TalkBack 是由 Google 提供的服务，可提供语音反馈，让用户能够免视操作。比较常见的译法是保留英文不做翻译，但偶尔也见过被译为 话语提示 | yazhi1992 |
 | Tango | Tango |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 直译是“探戈舞”，但这里指的是谷歌的增强现实技术，因此保留英文 | the4thDusk |
 | targetSdkVersion | targetSdkVersion | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。| YangDejie & hanliuxin5 |
 | taskAffinity | taskAffinity | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | 在Manifest.xml中配置，表示希望该Activity进入的task | corresponding |
