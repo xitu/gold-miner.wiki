@@ -63,6 +63,7 @@ Glossary 模板如下：
 | Android Support Repository |  Android 支持资源仓库 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为Android 支持存储库，应当直接翻译为Android 支持库 | Jadyli&hanliuxin5 |
 | Android Profiler | Android Profiler |[原文链接](https://developer.android.com/studio/profile/android-profiler.html)| Android Studio 3.0 引入的性能监控工具,不作翻译 | MummyDing |
 | Android Testing Support Library| Android 测试支持库|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
+| Android Test Orchestrator | Android Test Orchestrator | [原文链接](https://developer.android.google.cn/training/testing/junit-runner.html#using-android-test-orchestrator) | 可以在设备上实现完全的测试隔离的工具，一般不做翻译 | yazhi1992 |
 | Android TV | Android TV |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的电视应用平台，不必翻译 | the4thDusk |
 | Android Wear | Android Wear |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 安卓的智能手表应用平台，不必翻译 | the4thDusk |
 | animated drawable             | 动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
