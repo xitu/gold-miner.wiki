@@ -65,6 +65,7 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Espresso | Espresso | [原文链接](https://developer.android.com/training/testing/espresso/index.html) | Espresso 是一个比较常见的自动化测试框架，一般不做翻译 | yazhi1992 |
 | Extras | 附加 | [原文链接](https://developer.android.com/guide/components/intents-filters.html) | 中文页面里写作的是Extra, 考虑到其他的intent属性都被翻译作了恰当的中文,并且'附加'一词能够较好的阐述了该参数的作用 | hanliuxin5 |
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Environment Sensors | 环境传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html) |  | MummyDing |
