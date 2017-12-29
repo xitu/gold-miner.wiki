@@ -196,6 +196,7 @@ Glossary 模板如下：
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
 | Motion Sensors | 运动传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html)||MummyDing|
 | mount | 挂载 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html) | 原文:装载. 理由: 使用习惯问题,挂载外部存储.装和挂动作内容还是不一样的. | wangjiewen |
+| MP4 | MP4 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 一种视频文件格式 | SouthernBox |
 |Multidex  |Multidex|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|主要功能是Dalvik可执行文件分包,保持英文|xurui1995|
 | Multidisplay | 多显示器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) |  | yuzhicong |
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
