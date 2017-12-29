@@ -188,7 +188,7 @@ Glossary 模板如下：
 | MIME | MIME | [原文链接](https://developer.android.google.cn/training/basics/intents/sending.html#Build) | 多用途互联网邮件扩展（MIME，Multipurpose Internet Mail Extensions）是一个互联网标准,由多部分（multiple parts）组成的消息体;包含非ASCII字符的头信息（Header information） | wzasd |
 | minSdkVersion | minSdkVersion | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | minSdkVersion 表示的是该 APP 支持的最低版本的 SDK | yiguohan & Cielsk |
 | MMS | 彩信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Multimedia Messaging Service | SouthernBox |
-| Miracast |  有效值 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Wi-Fi Alliance 的 Wi-Fi 认证项目 | SouthernBox |
+| Miracast |  Miracast | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Wi-Fi Alliance 的 Wi-Fi 认证项目 | SouthernBox |
 | MSys | MSys |[原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html)|  | sahadev |
 | MTP | 媒体传输协议/MTP | [原文链接](https://developer.android.com/reference/android/mtp/package-summary.html) | Media Transfer Protocol 的缩写，依据维基百科可翻译为「媒体传输协议」，但在 Android 开发圈中较为熟知，故也可直接使用「MTP」。 | SumiMakito |
 | Multimedia | 多媒体 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) | |  menogen |
