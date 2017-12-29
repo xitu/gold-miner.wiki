@@ -68,6 +68,8 @@ Glossary 模板如下：
 | PURCHASES_UPDATED | PURCHASES_UPDATED | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) | 用户兑换应用内购买商品（In-app product ）时可以立即收到信息所需要监听的特定 Intent  | RockZhai |
 | Pricing template | Pricing template | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 定价模板 | Danny Lau |
 |Pinch and spread | Pinch and spread |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：双指张合。因为后面有该功能介绍，所以不需要翻译| silencezwm |
+|Play Store | 应用商店 |[原文链接](https://developer.android.google.cn/distribute/best-practices/launch/beta-tests.html)| 现在中文版本翻译为：Play 商店 | silencezwm |
+
 ### Q
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
