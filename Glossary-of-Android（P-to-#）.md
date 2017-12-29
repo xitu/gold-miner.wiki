@@ -244,6 +244,7 @@ Glossary 模板如下：
 | toolbar | 工具栏 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | lekenny |
 | Torch mode | 手电筒模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#camera) | 原文被译为「火炬模式」，相比这种译名，根据用途翻译为「手电筒模式」更为合适。The original translation “火炬模式” is totally literal. According to the original meaning of “torch mode” is “to use the flash unit to illuminate the surroundings,” translate it into “手电筒模式” would be better.  | SumiMakito |
 | touch input | 触屏输入设备 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
+| touch feedback | 触摸反馈 |[原文链接](https://developer.android.google.cn/design/patterns/new.html#kitkat)| KitKat 开始提供的新特性，当某样东西被点击，它的颜色会轻微地变亮或者变暗 | yazhi1992 |
 | TV app | 电视应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)| 直译，可运行于电视上的安卓应用 | the4thDusk |
 |Trackball  | Trackball | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | TrivialDrive_v2 | TrivialDrive_v2| [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google 在 GitHub 上提供的应用内购买官方示例应用 | RockZhai |
