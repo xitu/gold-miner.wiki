@@ -29,6 +29,7 @@ Glossary 模板如下：
 |Activity Transitions|Activity过渡|[原文链接](https://developer.android.google.cn/training/material/animations.html)| |MiJack	|
 | Adapter | 适配器/Adapter | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | Adapter 可以翻译成适配器，但是同时 Adapter 也是 Android 中的类。所以应该按照语境区别对待。 | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
+| adaptive playback | 自适应播放 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 视频解码器的一项可选功能，可实现在播放过程中无缝更改分辨率 | SouthernBox |
 | ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder & Jadyli |
 | AdMob | AdMob |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 谷歌的手机广告平台 | the4thDusk |
 | advanced graphics functionality   |   高级图形功能|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
@@ -151,6 +152,7 @@ Glossary 模板如下：
 | call | 调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | category | category | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | CardView | CardView | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack	|
+| CENC | 通用加密 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Common Encryption | SouthernBox |
 | Chain | Chain | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) | Chain可直接用英文原文，不翻译成“链” | ReturnHttp402 |
 | charge-only | 仅充电 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-usb) | 6.0之后安卓设备通过USB连接的默认模式 | lknlll |
 | Chrome | Chrome | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Google 开发的网页浏览器 | SouthernBox |
