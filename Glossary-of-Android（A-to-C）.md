@@ -143,6 +143,7 @@ Glossary 模板如下：
 | Bundled fonts | 打包的字体库 | [原文链接](https://developer.android.google.cn/guide/topics/ui/look-and-feel/emoji-compat.html#bundled-fonts) | 使用本地打包好的 emoji 字体库来兼容 emoji 表情  | lknlll |
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
 | Background Process | 后台进程| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | |alicemmm|
+| button | 按钮 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
 
 ### C
 
