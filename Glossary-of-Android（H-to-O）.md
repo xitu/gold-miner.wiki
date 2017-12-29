@@ -36,6 +36,7 @@ Glossary 模板如下：
 | HIDL | HIDL | [原文链接](https://source.android.com/devices/architecture/hidl/) | HAL接口定义语言，android O新内容 |wangjiewen|
 | HPROF | HPROF | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Heap and CPU Profiling Agent,一个性能调优工具 | Jadyli |
 |HTTP-based API| HTTP的API|[原文链接](https://developer.android.google.cn/google/play/billing/billing_subscriptions.html)|基于Http的API|Imissyou1314|
+| hieararchy | 视图 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
 
 ### I
 
