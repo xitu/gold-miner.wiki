@@ -200,6 +200,7 @@ Glossary 模板如下：
 | Multidisplay | 多显示器 | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o) |  | yuzhicong |
 | Multinetwork | Multinetwork | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
+| Multi-pane layout | 多视图布局 |[原文链接](https://developer.android.google.cn/design/patterns/new.html#kitkat) | Android 4.0 开始允许你组合多个视图成一个复合视图，以适应各种屏幕尺寸和方向 | yazhi1992 |
 | Multiple APKs | 多类型Apks | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |是为了构建不同屏幕密度或者SDK版本，类型不同  |wzasd|
 | Multisample      |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 | zhengtuqiang & Cielsk |
