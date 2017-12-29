@@ -29,6 +29,7 @@ Glossary 模板如下：
 | Heap Viewer| Heap Viewer | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 知名的内存检测工具，保持英文 | xurui1995 |
 | home screen | 主页面 |[原文链接](https://developer.android.google.cn/training/appbar/index.html)|原译为“主屏幕”，有歧义，这里指app的“主页面”|livmortis|
 |Hierarchy Viewer|Hierarchy Viewer|[原文链接](https://developer.android.com/studio/profile/hierarchy-viewer.html)|android用于检查布局嵌套和绘制的时间的工具官方只支持在模拟器中使用，但可以借用开源 [ViewServer](https://github.com/romainguy/ViewServer) 在真机上使用|huanglizhuo|
+| HLS |  HLS | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | HTTP Live Streaming，苹果公司提出的流媒体协议 | SouthernBox |
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
 |H.264| H.264 |[原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia )| 一种视频编码标准| menogen|
