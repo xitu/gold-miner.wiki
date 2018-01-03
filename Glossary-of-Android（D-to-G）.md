@@ -23,7 +23,7 @@ Glossary 模板如下：
 | DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
 | decoder |  解码器|[原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) |   多媒体应用中常用术语 | menogen   |
 | debug | 调试 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| debug build | 调试版本 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 原文翻译成调试构建，太生硬了。| may7be|  
+| debug build | 调试构建 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 在具体的语境中有不同含义，如在标题中“Sign your debug build“应该理解为用调试版本的证书 run build 或 debug build，而不是签署调试版本。 | may7be & JohnJiangLA |  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | Declare | 声明 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 声明变量，声明等，常见开发语言 | wzasd |
 | DEX | DEX  | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
