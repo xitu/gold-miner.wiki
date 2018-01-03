@@ -42,7 +42,7 @@ Glossary 模板如下：
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |Directional Pad | 方向键 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
-| DirectShare| 直接分享 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan |
+| Direct Share | Direct Share | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan & JohnJiangLA |
 | Direct reply| 直接回复 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html#notification_enhancements) | 通知内直接回复，Android 7.0 新特性，可在通知界面内直接回复信息 | lknlll |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
 | Domain Specific Language (DSL) | 领域专用语言(DSL) | [原文链接]
