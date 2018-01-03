@@ -40,7 +40,6 @@ Glossary 模板如下：
 | development tree | 开发树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#basics) |  | Cielsk |
 | device | device | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文listed as a "device." 中，“device”是屏幕上显示的内容，不需要翻译 | fredzzt |
 | device policy controller(DPC) | 设备规范控制器 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-afw) | | yazhi1992 |
-| device requirements | 设备的必备条件 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 原文翻译为“设备要求”，应该更加具体一些，设备的必备条件  | wzasd |
 | Device-Specific Identifiers | 设备特定标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-testing.html#ids) | | SumiMakito |
 | Dialog | 对话框 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |Directional Pad | 方向键 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
