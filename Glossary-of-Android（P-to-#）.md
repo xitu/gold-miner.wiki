@@ -232,6 +232,7 @@ Glossary 模板如下：
 | Temperature Sensors | 温度传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-temp) | |MummyDing|
 | temporal validity interval | 有效时段 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) |结合上下文，这里指密钥被授权使用的“有效时间段”，是使密钥有效的一段时间，而不是密钥两次有效时间的间隔，原译“时间有效性间隔”不准确。| livmortis|
 | Testing with Static Responses | 静态响应测试| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) |  | RockZhai |
+| test case | 测试用例 |[原文链接](https://developer.android.google.cn/studio/write/lint.html?hl=zh-cn%E3%80%81#overview) | 测试用例是一组条件或变量，测试者根据它来确定应用软件或软件系统是否正确工作 | yazhi1992 |
 | texture      |   纹理| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | thin archive | 精简存档 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 专有名词，直译成 “瘦存档” 不便理解，参照 GNU ar 命令 T 参数含义，“精简” 更贴切 | Cielsk |
 |third-party payment| 第三方支付 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) | | Vivienmm|
