@@ -197,6 +197,7 @@ Glossary 模板如下：
 | mock | 模拟(的) |[原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html#mm)|  | yuzhicong |
 |module |组件|[原文链接](https://developer.android.google.cn/studio/intro/migrate.html)|相比模块组件用的更多一点|pcdack|
 |module-level | 模块级 |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies)| 模块化分层的意思 |wzasd|
+| Monkey | Monkey | [原文链接](https://developer.android.com/studio/test/monkey.html) | 此处应消歧义，此「Monkey」是指 Android 提供的一个对应用程序的进行随机压力测试（stress-test）的程序，为保持统一建议不译，另非代码中使用时应首字母大写。 | SumiMakito |
 | Motion Sensors | 运动传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html)||MummyDing|
 | mount | 挂载 | [原文链接](https://developer.android.google.cn/training/basics/data-storage/files.html) | 原文:装载. 理由: 使用习惯问题,挂载外部存储.装和挂动作内容还是不一样的. | wangjiewen |
 | MPEG-DASH | MPEG-DASH | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 一种流媒体协议 | SouthernBox |
