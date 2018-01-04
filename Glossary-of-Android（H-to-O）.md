@@ -218,6 +218,7 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| namespace | 命名空间 |[原文链接](https://developer.android.google.cn/studio/write/lint.html?hl=zh-cn) | 命名空间是 xml 中提供避免元素命名冲突的方法，里面存放的是特性属性的集合 | yazhi1992 |
 | native | native |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| This is a well-known term.  Keep English name. native指的就是C/C++的执行部分 | sahadev |
 | Native activity | Native activity |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)| 有的地方将Native activity翻译为native活动，那个确实是活动，而这里是与Java层一个意思的activity | sahadev |
 | native activities | native活动 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| 这里单拎出来是因为后面这个activity一般不作翻译，而这里需要翻译，这里不是那个activity | sahadev |
