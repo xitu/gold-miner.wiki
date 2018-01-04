@@ -57,6 +57,7 @@ Glossary 模板如下：
 | inclusion tree | 导入树 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 要与 “include” 的翻译一致 | Cielsk |
 | incoming call         |  来电| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 | Indirect draw commands      |  间接绘制命令| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Indirect permissions | 间接权限 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html#res-annotations) | 权限依赖于提供给方法参数的特定值，而不用列出具体权限 | yazhi1992 |
 | Intent| Intent|[原文链接](https://developer.android.google.cn/reference/android/content/Intent.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | intent filter         | intent 过滤器/ intent filter                | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | IntentService| IntentService |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) | Should keep English name. | xiaoyusilen |
