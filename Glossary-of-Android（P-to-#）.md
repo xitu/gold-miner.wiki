@@ -89,6 +89,7 @@ Glossary 模板如下：
 | real-time service | 实时服务| [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | service 的一种特殊形式 | RockZhai |
 |Rebuild Project| Rebuild Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | recents screen             | 概览屏幕  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |     概览屏幕（也称为最新动态屏幕、最近任务列表或最近使用的应用）是一个系统级别 UI，其中列出了最近访问过的 Activity 和任务。    | YangDejie   |
+| recompilation |  重新编译 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Rect | Rect | [原文链接](https://developer.android.google.cn/reference/android/graphics/Rect.html) | This is a well-known term. Keep English name. | yazhi1992 |
 | recurring maintenance window | 定期维护时段 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | RecyclerView              | RecyclerView  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |    A flexible view for providing a limited window into a large data set.     | YangDejie   |
@@ -206,6 +207,7 @@ Glossary 模板如下：
 | Support-Annotations | Support-Annotations | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为支持注解库，这是库的名字，应该直接用英文 | Jadyli |
 | Support Library | Support Library 或支持库 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred & ReturnHttp402 & hanliuxin5|
 | Surface | Surface | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie & hanliuxin5 |
+| SurfaceFlinger | SurfaceFlinger | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | SurfaceFlinger 服务运行在 Android 系统的 System 进程中，负责绘制 Android 应用程序的 UI | SouthernBox |
 | SVGA | SVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Super VGA 的缩写，即高级 VGA，屏幕分辨率为 800x600 | Cielsk |
 | sync adapter | 同步适配器 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
 | system audio           | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
@@ -228,6 +230,7 @@ Glossary 模板如下：
 | targetSdkVersion | targetSdkVersion | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 一个用于指定应用的目标 API 级别的整数。如果未设置，其默认值与为 minSdkVersion 指定的值相等。| YangDejie & hanliuxin5 |
 | taskAffinity | taskAffinity | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#ExtendedNotification) | 在Manifest.xml中配置，表示希望该Activity进入的task | corresponding |
 | TaskStackBuilder | TaskStackBuilder |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#DirectEntry) | 点击通知栏中的通知会直接跳转到对应的APP的某个界面，可以通过设置 TaskStackBuilder 指定之后返回的页面。 | corresponding & hanliuxin5 |
+| TDLS |  TDLS | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Tunneled Direct Link Setup，WiFi 联盟推出的的无线标准，允许两款设备通过 WiFi 网络进行点对点直连 | SouthernBox |
 | Telephony | Telephony | [原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) | Android中phone框架，电话、短信通讯应用相关 | menogen|
 | Temperature Sensors | 温度传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-temp) | |MummyDing|
 | temporal validity interval | 有效时段 | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#SecurityFeatures) |结合上下文，这里指密钥被授权使用的“有效时间段”，是使密钥有效的一段时间，而不是密钥两次有效时间的间隔，原译“时间有效性间隔”不准确。| livmortis|
