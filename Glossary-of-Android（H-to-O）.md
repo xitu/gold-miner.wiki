@@ -79,7 +79,7 @@ Glossary 模板如下：
 |Instrumented | 设备|[原文链接](https://developer.android.google.cn/studio/test/index.html)| 不建议翻译成仪器|caiyongji|
 | internal storage | 内部存储 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | |wangjiewen|
 | internal directory | 内部目录 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
-
+| IR Blasters |  红外发射器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 
 ### J
 
