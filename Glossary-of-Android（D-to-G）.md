@@ -19,6 +19,7 @@ Glossary 模板如下：
 | dangerous permissions | 高危权限                                     | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) |                                          | MiJack|
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
+| DatePickerDialog | DatePickerDialog | [原文链接](https://developer.android.com/guide/topics/ui/dialogs.html) | DatePickerDialog is a well-known Android class name, which should not be translated. | yuzhicong |
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
 | decoder |  解码器|[原文链接](https://developer.android.com/about/versions/android-4.4.html#SMS) |   多媒体应用中常用术语 | menogen   |
