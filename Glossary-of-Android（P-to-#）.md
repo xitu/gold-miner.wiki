@@ -243,6 +243,7 @@ Glossary 模板如下：
 | Threshold | 阈值 | - | 令对象发生某种变化所需的某种条件的值，「阈」读音“yù”，「阀值」为常见错误写法。| SumiMakito |
 | Thumb mode/code | Thumb 模式/代码 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) |  专有术语，无需翻译，详细内容可参考中文维基百科词条 [ARM架构#Thumb](https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#Thumb) | Cielsk |
 | TID | TID | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 线程id | lifangwang |
+| TimePickerDialog | TimePickerDialog | [原文链接](https://developer.android.com/guide/topics/ui/dialogs.html) | TimePickerDialog is a well-known Android class name, which should not be translated. | yuzhicong |
 | tinting | 着色器 |[原文链接](https://developer.android.google.cn/design/material/index.html)| 通用术语 | ReturnHttp402 |
 | Toast | Toast | [原文链接](https://developer.android.com/guide/topics/ui/notifiers/toasts.html) | 不建议翻译，目前很多博客已接受这种用法并直接使用。指出现在屏幕顶层默认位于屏幕中下方的通知 UI 组件，因其类似面包机中的吐司（toast）一样弹出（popup）而得名。 | SumiMakito |
 | toolchain | 工具链 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
