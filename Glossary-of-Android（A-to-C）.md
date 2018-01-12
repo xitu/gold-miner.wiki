@@ -167,6 +167,7 @@ Glossary 模板如下：
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
+| Clip Views| 剪裁视图 | [原文链接](https://developer.android.google.cn/training/material/shadows-clipping.html#Clip) |  | lknlll |
 | cloud-hosted services | 云服务 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | CMake | CMake |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)|  | sahadev |
 |codebase| 基准代码 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
