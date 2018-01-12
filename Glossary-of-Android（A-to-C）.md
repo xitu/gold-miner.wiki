@@ -18,28 +18,38 @@ Glossary 模板如下：
 | AAR | AAR | [原文链接](https://developer.android.google.cn/studio/build/index.html) | 类似于JAR的一种文件格式，其中除了class，manifest之外还包含资源文件，是一种Android专属JAR包  | lifangwang |
 | AAudio | AAudio | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | A/B test(s) | A/B测试 |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)|  | the4thDusk |
+| Absolute value rectiﬁcation | 绝对值整流 |  |  | RoarTiger |
 | Accent color | 强调色 | [原文链接](https://developer.android.com/training/material/theme.html) | Material Design 中应用于需重点强调的元素上的颜色。 | SumiMakito |
 | Accessibility | 无障碍 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 安卓的 Accessibility 是指帮助有障碍人士使用的特性。一般安卓机上将其翻译为“辅助功能”、“无障碍”等。 | Ryan Ducrohet & the4thDusk |
 | access point | 接入点 | [原文链接](https://developer.android.google.cn/studio/command-line/adb.html) | 原文翻译为“访问点”，国内一般叫接入点 | fredzzt |
 | action | action  | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | Action Bar | 操作栏/ActionBar | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | This is a well-known term. Keep English name. You can translate it into 操作栏 or keep English name | SouthernBox & yazhi1992 |
 | Actions on Google | Actions on Google | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html)| 谷歌助手的开发者平台，网址：https://developers.google.com/actions/ | cancersyx |
+| Activation Function | 激活函数 |  |  | RoarTiger |
 | Activity | Activity | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) | 这个很通用就不作翻译了 |sahadev|
 | Activity Manager | Activity 管理器 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) |  | LiJiahaoCoder |
-|Activity Transitions|Activity过渡|[原文链接](https://developer.android.google.cn/training/material/animations.html)| |MiJack	|
+|Activity Transitions| Activity 过渡|[原文链接](https://developer.android.google.cn/training/material/animations.html)| |MiJack	|
 | Adapter | 适配器/Adapter | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html#RecyclerView) | Adapter 可以翻译成适配器，但是同时 Adapter 也是 Android 中的类。所以应该按照语境区别对待。 | xiaosongfu |
 | Adaptive icon | 自适应图标 | [原文链接](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) | 官方未提供译文，Android Oreo（API 26+）中出现的新特性，开发者可使用这种特性来使应用在启动其中的图标在形状上契合整体风格，因此可由这种「自适应整体风格」的特性译为「自适应图标」。| SumiMakito |
 | adaptive playback | 自适应播放 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 视频解码器的一项可选功能，可实现在播放过程中无缝更改分辨率 | SouthernBox |
 | ADB | ADB | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html) | ADB means Android Debug Bridge. ADB 虽然是安卓调试工具的意思，但是同时 ADB 也是 Android 的一个调试工具，所以安卓调试工具并不能指代 ADB，应该用英文原文。| LiJiahaoCoder & Jadyli |
+| Addictive model | 加性模型 |  |  | RoarTiger |
 | AdMob | AdMob |[原文链接](https://developer.android.google.cn/distribute/best-practices/index.html)| 谷歌的手机广告平台 | the4thDusk |
 | advanced graphics functionality   |   高级图形功能|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |       | YangDejie   |
 | Advanced SIMD (NEON) | 高级 SIMD(NEON) | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | “Advanced” 虽然大写表明词组为专业术语，但本身无特殊含义，原文词组的意思也是 “更高级的 SIMD 技术”，因而应该翻译；而 SIMD 和 NEON 均为业内专用缩写术语，不宜翻译，具体细节可参考中文维基百科词条 [ARM架构#高级SIMD（NEON）](https://zh.wikipedia.org/wiki/ARM%E6%9E%B6%E6%A7%8B#%E9%80%B2%E9%9A%8ESIMD%EF%BC%88NEON%EF%BC%89) | Cielsk |
+| Adversarial example | 对抗样本 |  |  | RoarTiger |
+| Adversarial Networks | 对抗网络 |  |  | RoarTiger |
 | AdWords | Google广告服务 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/index.html) | Google公司的广告服务产品，发布于2000年10月23日,官网地址：http://adwords.google.com | cancersyx |
-| AlarmManger  | AlarmManger | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | 闹铃功能服务 | menogen & Cielsk |  
+| Agent | 智能体 |  |  | RoarTiger |
+| AlarmManger  | AlarmManger | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | 闹铃功能服务 | menogen & Cielsk |
+| Algorithm | 算法 |  |  | RoarTiger |
 | Alias| 别名| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |原文翻译为标识名，其实个人觉得也没问题，不过还是觉得译为「别名」更好。有不同意见的，可以提Issue. | may7be |
 | Alpha/Beta channel | Alpha/Beta 测试渠道| [原文链接](https://developer.android.google.cn/google/play/billing/billing_testing.html) | 用于指示测试版本为 Alpha / Beta，详解可以参考[这里](https://support.google.com/googleplay/android-developer/answer/3131213)| RockZhai |
-| Animator  |  Animator | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | Animation 更适合被被翻译成动画, Animator 建议保留原有英文名字 | menogen&hanliuxin5 |  
-| Animate Vector Drawables | Animate Vector Drawables | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack	|
+| Ancestral Sampling | 	原始采样 |  |  | RoarTiger |
+| Animator |  Animator | [原文链接](https://developer.android.com/about/versions/android-4.4.html) | Animation 更适合被被翻译成动画, Animator 建议保留原有英文名字 | menogen&hanliuxin5 |  
+| Animate Vector Drawables | Animate Vector Drawables | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  | MiJack |
+| Annealed importance sampling | 退火重要采样 |  |  | RoarTiger |
+| Anomaly detection | 异常检测 |  |  | RoarTiger |
 | AOT | 预编译 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#ART) | Ahead of Time | SouthernBox |
 | AID | 应用标识符 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  Application Identifiers | SouthernBox |
 | AIDL | AIDL | [原文链接](https://developer.android.com/guide/components/aidl.html?hl=zh-cn) | Android Interface Definition Language，用于定义客户端与服务使用进程间通信（IPC）进行相互通信时都认可的编程接口。翻译时可以注释下本词中文全称为 Android 接口定义语言 | SumiMakito & wangjiewen |
@@ -80,12 +90,16 @@ Glossary 模板如下：
 | APK Validation | APK验证机制 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-apk-validation) | An APK is considered corrupt if a file is declared in the manifest but not present in the APK itself. | lknlll |
 | app bars | 操作栏  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie&hanliuxin5 |
 | APP Compat |应用兼容 | [原文链接](https://developer.android.google.cn/studio/build/shrink-code.html#shrink-code) | APPCompat库将兼容v-7即Android2.1以上的版本 | LiJiahaoCoder |
+| Application-speciﬁc integrated circuit | 专用集成电路 |  |  | RoarTiger |
+| Approximate inference | 近似推断 |  |  | RoarTiger |
+| Approximation | 近似 |  |  | RoarTiger |
 | App Standby | 应用待机模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Application Binary Interface(ABI) | 应用程序二进制接口(ABI) | [原文链接](https://developer.android.google.cn/studio/build/index.html) | ABI属于专有名词，原文翻译为"二进制界面 (ABI)" | lifangwang&chenjerry18&Jadyli |
 | application package | 应用软件包 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
 | apps | 应用 | [原文链接](https://developer.android.google.cn/studio/index.html) |  | Jadyli |
 | app theme | app 主题 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文翻译为“应用主题背景”，app是已经被大家接受的术语，无需翻译，theme这里是指UI的主题风格 | Ryan Ducrohet |
 | App Widget(s) | 应用程序窗口小部件 | [原文链接](https://developer.android.google.cn/guide/topics/appwidgets/index.html) | 窗口小部件这个翻译在国内知名度高点。 | Jadyli |
+| Architecture | 架构 |  |  | RoarTiger |
 | arm | arm | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
 | aspect ratio | 长宽比 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | assembler | 汇编器 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#var) | 通用用法，可参考中文维基百科词条 [汇编语言#工具](https://zh.wikipedia.org/wiki/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80#%E5%B7%A5%E5%85%B7) | Cielsk |
@@ -94,8 +108,14 @@ Glossary 模板如下：
 | assets directory | assets directory | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html?hl=zh-cn) | Unnecessary literal translation.  Actual name of a standard directory within an app. | Fred |
 | Assist API | 助手 API | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 术语未被翻译，根据内容认为可译为「助手 API」，也表达了该 API 的作用。This term was not translated, according to the contents in this section, “助手 API” would indicate the function or the intention of this API.  | SumiMakito |
 | Assistant | 助手 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 「助手」和「助手程序」多次在此小节出现，并未保持统一。又依据原文将「助手」定义为一种功能，则此处直接译为「助手」。The word “assistant” appears in this section several times and has been translated into “助手程序” and “助手,” which is considered as a failure to keep consistency. According to “to use this feature,” this term can be simply translated into “助手.” | SumiMakito |
+| Association analysis | 关联分析 |  |  | RoarTiger |
+| Asymptotically unbiased | 渐近无偏 |  |  | RoarTiger |
 | ART | ART/ART 虚拟机 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Android Runtime (ART) android 5.0运行环境后由 Dalvik 改为ART | SouthernBox & huanglizhuo |
 | AsyncTask | AsyncTask | [原文链接](https://developer.android.com/reference/android/os/AsyncTask.html) | AsyncTask is a well-known Android class name, which should not be translated. | MummyDing & shawnlinboy |
+| Asymptotically unbiased | 渐近无偏 |  |  | RoarTiger |
+| Asymptotically unbiased | 渐近无偏 |  |  | RoarTiger |
+| Asymptotically unbiased | 渐近无偏 |  |  | RoarTiger |
+| Asymptotically unbiased | 渐近无偏 |  |  | RoarTiger |
 | audio app(s) | 音频应用 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | AudioManager | AudioManager  | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) |Android开发类，不翻译 | yazhi1992&Cielsk |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
