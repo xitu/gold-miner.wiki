@@ -116,16 +116,19 @@ Glossary 模板如下：
 | Attribute conditional independence assumption | 属性条件独立性假设 |  |  | RoarTiger |
 | Attribute space | 属性空间 |  |  | RoarTiger |
 | Attribute value | 属性值 |  |  | RoarTiger |
-| Attribute value | 属性值 |  |  | RoarTiger |
-| Attribute value | 属性值 |  |  | RoarTiger |
 | audio app(s) | 音频应用 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html) |  | xurui1995 |
 | AudioManager | AudioManager  | [原文链接](https://developer.android.google.cn/reference/android/media/AudioManager.html) |Android开发类，不翻译 | yazhi1992&Cielsk |
 | Auto-detection of location | 自动定位 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | | Vivienmm|
+| Autoencoder | 自编码器 |  |  | RoarTiger |
 | Autofill | 自动填写 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)| 直译为“自动填充”，实际上是自动填充的均为文本内容，所以译为“自动填写”更合适 | yuzhicong |
+| Automatic diﬀerentiation | 自动微分 |  |  | RoarTiger |
+| Automatic summarization | 自动摘要 |  |  | RoarTiger |
 | Autosizing | 自动缩放 |[原文链接](https://developer.android.google.cn/about/versions/oreo/index.html#what-is-o)|  | yuzhicong |
 | Auto app(s) | 汽车应用 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/auto-app-quality.html)| | xurui1995 |
 |AVD|AVD|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)|Android Virtual Device|chenjerry18|
 |Available Virtual Devices|Available Virtual Devices|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
+| Average gradient | 平均梯度 |  |  | RoarTiger |
+| Average-Pooling | 平均池化 |  |  | RoarTiger |
 | average revenue per paying user (ARPPU) | 平均每付费用户收入(ARPPU)  |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/game-services.html#best-practices)| 手游收入指标名词，可通过 总收入/APA 计算得出，APA（Active Payment Account）：活跃付费用户数。| jianhui1012 |
 | Android Virtual Device (AVD) | 安卓虚拟设备 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/running-app.html) |  | ReturnHttp402 |
 | access restrictions | 访问限制 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) |  |wangjiewen|
