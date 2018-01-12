@@ -140,6 +140,7 @@ Glossary 模板如下：
 | location tracking | 位置跟踪 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | loading indicator | 加载指示器 | [原文出处](https://developer.android.google.cn/distribute/best-practices/engage/user-cast.html#best-practices) | Use loading indicators to tell users that the software is working and inform them how long they have to wait. | freedomofme |
 | local broadcast(s) | 本地广播 | [原文链接](https://developer.android.com/guide/components/broadcasts.html#security_considerations_and_best_practices) | 适用与应用内部组件通讯的广播，比普通广播更安全 | yuzhicong |
+| LocalBroadcastManager | LocalBroadcastManager | [原文链接](https://developer.android.com/guide/components/broadcasts.html#security_considerations_and_best_practices) | This is a well-known class in Support Library. Keep English name | yuzhicong |
 | local storage | 本地存储 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | locale-specific | 特定语言环境 | [原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)| Android国际化选择语言环境 |wzasd|
