@@ -143,12 +143,19 @@ Glossary 模板如下：
 | Back Stack | 返回栈 | [原文链接](https://developer.android.com/guide/components/activities/tasks-and-back-stack.html) |  | yuzhicong |
 | backward compatibility | 向后兼容性 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |  | xurui1995 |
 | banner | banner |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| Base learner | 基学习器 |  |  | RoarTiger |
+| Base learning algorithm | 基学习算法 |  |  | RoarTiger |
 | baseline | 基线 |[原文链接](https://developer.android.google.cn/studio/write/lint.html)| |Ryan Ducrohet|
+| Batch | 批量 |  |  | RoarTiger |
 | batch file | 批处理文件 | [原文链接](https://developer.android.google.cn/studio/build/building-cmdline.html) | | LiJiahaoCoder |
 | Batterystats  | Batterystats  |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|Android设备上收集电池数据的工具,保持英文.Batterystats is a tool included in the Android framework that collects battery data on your device.|xurui1995|
 | Battery Historian  | Battery Historian |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html)|将Batterystats报告转换为HTML格式的工具.Battery Historian converts the report from Batterystats into an HTML visualization|xurui1995|
+| Bechmark | 基准 |  |  | RoarTiger |
 |best practice|最佳实践|[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
 | Bézier curve | 贝塞尔曲线 | [原文链接](https://developer.android.google.cn/training/material/animations.html)	|  | MiJack |
+| Bias | 偏置 / 偏差 |  |  | RoarTiger |
+| Biased | 有偏 |  |  | RoarTiger |
+| Biased importance sampling | 	有偏重要采样 |  |  | RoarTiger |
 | BigTextStyle | 通知的长字符串样式 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#when-to-bundled-notifications) | 通知的一种样式，适用于显示长字符串的场景 | corresponding |
 | Binder | Binder | [原文链接](https://developer.android.com/reference/android/os/Binder.html) | 应保持原名不译。应用于进程间通信，用于提供调用服务的统一接口，简化进程间通信操作。| SumiMakito |
 | bitmap | 位图 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tablet-app-quality.html) | |JohnJiangLA |
@@ -156,6 +163,7 @@ Glossary 模板如下：
 | bluetooth | 蓝牙 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) | | xiaosongfu |
 | boilerplate code| 模板代码 | [原文链接](https://developer.android.google.cn/topic/libraries/testing-support-library/index.html#espresso) | 指重复的模板式的代码 | livmortis |
 | Bootloader | 启动引导程序 | [原文链接](https://source.android.com/setup/running) | Android 系统内核运行之前运行的一段小程序。 通过这段程序，可以初始化硬件设备、建立内存空间的映射图等。| SumiMakito |
+| Bootstrapping | 自助法 |  |  | RoarTiger |
 | breakpoints | 断点|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | broadcast | 广播 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |   | xiaosongfu |
 | Broadcast Limitations | 广播限制 |[原文链接](https://developer.android.google.cn/about/versions/oreo/background.html)|  | xiaoyusilen |
@@ -168,6 +176,7 @@ Glossary 模板如下：
 | Bundle | Bundle | [原文链接](https://developer.android.google.cn/reference/android/os/Bundle.html) | Android 用于传递信息的类，可不译  | lknlll |
 | Bundled fonts | 打包的字体库 | [原文链接](https://developer.android.google.cn/guide/topics/ui/look-and-feel/emoji-compat.html#bundled-fonts) | 使用本地打包好的 emoji 字体库来兼容 emoji 表情  | lknlll |
 | Bundling notifications | 打包的通知 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | APP收到许多条同类型的通知后，会显示成一条“打包的通知”，其最上方显示汇总信息。 | corresponding |
+| Burning-in | 磨合 |  |  | RoarTiger |
 | Background Process | 后台进程| [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | |alicemmm|
 | button | 按钮 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
 
@@ -176,6 +185,7 @@ Glossary 模板如下：
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
 | C runtime library | c运行时库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
+| Calibration | 校准 |  |  | RoarTiger |
 | call | 调用 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | category | category | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | Intent 的属性the property of Intent | MiJack |
 | CardView | CardView | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack	|
@@ -190,6 +200,8 @@ Glossary 模板如下：
 | circular reveal | 循环展示动画 | [原文链接](https://developer.android.google.cn/design/material/index.html) | 一种通过圆形展开和收缩显示视图的动画行为。"circular"有"循环"的意思，“reveal”有“展示”之意。而且在原文中应该是三个词 circular reveal animations 连起来是一个固定的 glossary。circular reveal animations 按原文翻译“循环展示动画即可。 | yiguohan |
 | class | 类 | [原文链接](https://developer.android.google.cn/training/material/drawables.html) | 不翻译为类别 | ReturnHttp402 |
 | Clang | Clang | [原文链接](https://developer.android.google.cn/ndk/guides/standalone_toolchain.html#creating_the_toolchain) |  |sahadev|
+| Classifier | 分类器 |  |  | RoarTiger |
+| Class-imbalance | 类别不平衡 |  |  | RoarTiger |
 |Clean Project| Clean Project|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | client app | 客户端应用 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 | Clip Views| 剪裁视图 | [原文链接](https://developer.android.google.cn/training/material/shadows-clipping.html#Clip) |  | lknlll |
