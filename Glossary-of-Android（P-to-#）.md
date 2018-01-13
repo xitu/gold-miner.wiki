@@ -17,6 +17,12 @@ Glossary 模板如下：
 | package domain | 软件包的标识域 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html) | 原文翻译为“软件包网域” | yiguohan |
 | Package Name | 应用的包名 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android每一个应用都有一个包名 | lifangwang |
 | Palette | 工具箱 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 这里用“调色板”的直译不合适，Palette区域列出了可以拖拽到布局区域的各种控件等，其实是个工具的集合 | Ryan Ducrohet |
+| Pairwise | 成对型 |  |  | RoarTiger |
+| Parameter | 参数 |  |  | RoarTiger |
+| Parameter estimation | 参数估计 |  |  | RoarTiger |
+| Parameter Server | 参数服务器 |  |  | RoarTiger |
+| Parameter tuning | 调参 |  |  | RoarTiger |
+| Parse tree | 	解析树 |  |  | RoarTiger |
 | PathInterpolator | PathInterpolator | [原文链接](https://developer.android.google.cn/training/material/animations.html) |  不做翻译| MiJack |
 | PendingIntent | PendingIntent |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | 一般的 intent 是立即执行，PendingIntent 不是立即执行的，需要满足指定条件后才会执行。 | corresponding |
 | peripheral device  | 外围设备 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#whitelisting-cases) |  | Cielsk |
@@ -59,12 +65,13 @@ Glossary 模板如下：
 | Protocol buffers/Protobuf | Protocol buffers/Protobuf | [原文链接](https://developer.android.com/topic/performance/memory.html) | Protocol buffers 是 Google 提供的一个灵活、高效、自动化的用于对结构化数据进行序列化的协议。目前暂无较为合适的中文译名，技术文章中则直接使用原文或称“Protobuf”。 | SumiMakito |
 |Proximity Sensor |近程传感器 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 | picture-in-picture |  画中画 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Picture-in-picture 是 Android 8.0 以后新加入的特性，译为“画中画”比较容易说明其样式和作用。 |alicemmm & SumiMakito |
-| persistence behavior            |  持久化行为 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| persistence behavior | 持久化行为 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
 | Persistence Library | 持久化存储库| [原文链接](https://developer.android.google.cn/training/data-storage/room/index.html) |  |shawnlinboy|
 | portrait | 纵向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Position Sensors | 位置传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_position.html)||MummyDing|
 | POSIX threads | POSIX线程库 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
-|publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
+| Pseudo-label | 伪标记 |  |  | RoarTiger |
+| publisher account|发布账号|[原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html)| 原文指的发布应用的账号，而不是发布商|Danny Lau|
 | PURCHASES_UPDATED | PURCHASES_UPDATED | [原文链接](https://developer.android.google.cn/google/play/billing/billing_promotions.html) | 用户兑换应用内购买商品（In-app product ）时可以立即收到信息所需要监听的特定 Intent  | RockZhai |
 | Pricing template | Pricing template | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | 定价模板 | Danny Lau |
 |Pinch and spread | Pinch and spread |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：双指张合。因为后面有该功能介绍，所以不需要翻译| silencezwm |
@@ -74,6 +81,7 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Quadratic Programming | 二次规划 |  |  | RoarTiger |
 | qualifier | 限定符 | [原文链接](https://developer.android.com/training/multiscreen/screensizes.html#TaskUseSizeQuali) | | Cielsk |
 | QuickOffice | QuickOffice | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 谷歌旗下移动办公软件 | SouthernBox |
 |QuickBoot|QuickBoot 快速启动|[原文链接](https://developer.android.com/studio/run/emulator.html#quickboot)|AVD 27.0.2 中引进的快速模拟器启动机制，在第一次冷启动后，后续会保留上次模拟器状态，加速下次启动|huanglizhuo|
@@ -97,6 +105,10 @@ Glossary 模板如下：
 | RedHat Enterprise Linux | 红帽企业 Linux | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 红帽提供产品官方中文名，应遵照官方建议，可参考[官方中文网站](https://www.redhat.com/zh/technologies/linux-platforms/enterprise-linux) | Cielsk |
 | refactor | 重构 | [原文链接](https://developer.android.google.cn/studio/build/application-id.html#change_the_application_id_for_build_variants) | 计算机中很常见词汇，代码的重新组织，以更适合修改功能，故摘录 | wzasd |
 | Regex | 正则表达式 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) |  | lifangwang |
+| Reference model | 参考模型 |  |  | RoarTiger |
+| Regression | 回归 |  |  | RoarTiger |
+| Regularization | 正则化 |  |  | RoarTiger |
+| Regularizer | 正则化项 |  |  | RoarTiger |
 | RelativeLayout | RelativeLayout | [原文链接](https://developer.android.google.cn/reference/android/widget/RelativeLayout.html) | RelativeLayout 不翻译 | yazhi1992 & jianhui1012 |
 | release | release| [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html#sign-apk) |release和debug在一起时，建议都不要翻译了。 | may7be|
 | RELRO | RELRO | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | RELocation Read-Only 的缩写，即只读重定位技术，缩写更为常用，不译 | Cielsk |
@@ -129,9 +141,12 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Saddle point | 鞍点 |  |  | RoarTiger |
+| Sample space | 样本空间 |  |  | RoarTiger |
+| Sampling | 采样 |  |  | RoarTiger |
 | scheme | 协议 | [原文链接](https://developer.android.com/guide/components/intents-filters.html#PendingIntent) | 中文页面翻译成了架构,不太合适,作为协议翻译的话可以看做是如同http,ftp等协议的一种指定方式 | hanliuxin5 |
-| sample project |  示例项目（Android Studio）| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| sandbox | 沙盒 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) |         | zhengtuqiang   |
+| sample project |  示例项目（Android Studio）| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
+| sandbox | 沙盒 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) |         | zhengtuqiang |
 | scheduled jobs | 定时任务 | [原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html) | | Fred |
 | scheduling task(s) | 调度任务 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | | xurui1995 |
 | scope | 范围 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | inspection scope检查范围 | Ryan Ducrohet |
@@ -178,19 +193,23 @@ Glossary 模板如下：
 | SIMD | SIMD | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | Single Instruction Multiple Data 的缩写，中文意思为单指令流多数据流，但英文缩写更常用，故不译最好 | Cielsk |
 | simultaneous | 同步 | [原文链接](https://developer.android.google.cn/distribute/best-practices/launch/launch-checklist.html) | Launch checklist | jelychow |
 | Single output | 唯一输出 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html) | 计算机中常见的多输入单一输出模式 | wzasd |
+| Singular value | 奇异值 |  |  | RoarTiger |
+| Singular Value Decomposition | 奇异值分解 |  |  | RoarTiger |
 | Smart lock | 智能锁 | [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#product-reviews-and-comparisons) |  | Vivienmm|
 | smart reply | 智能回复 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#smart-reply) | Android佩戴设备可以设置智能回复。收到信息后，会自动生成智能的回应内容，供用户快速发送。 | corresponding |
 | SMS | 短信 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Short Messaging Service | SouthernBox |
 | snapshot | 快照 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 通常snapshot使用的是引申义，即对一个事物的大致印象 | Ryan Ducrohet |
 | SO file | SO文件 |[原文链接](https://developer.android.google.cn/ndk/guides/index.html)| NDK构建工具中编译C/C++后生成的文件 | sahadev |
-| sound        | 声音| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |      手机情景模式    | YangDejie   |
+| sound | 声音| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |      手机情景模式    | YangDejie |
 | source set|源集|[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | Spec | 规范 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#hotspot) | “Specification”的缩略形式，指有文献记载或指引的技术要求（requirements），此处也指代技术规范。 |SumiMakito|
+| Specialization | 特化 |  |  | RoarTiger |
 | Squeeze | 压榨| [原文链接](https://developer.android.google.cn/ndk/guides/index.html) | 压榨更为恰当，原文翻译为挤出 |sahadev|
 | SSO | 单点登录| [原文链接](https://developer.android.google.cn/distribute/google-play/work.html) | SSO 在国内被广泛认知为“单点登录” |shawnlinboy|
 | stable version | 稳定版本 | [原文链接](https://developer.android.google.cn/studio/archive.html) | 已经经过测试的成熟稳定版本，与开发版本preview version相对 | wzasd |
-|  StaggeredGridLayoutManager  |  StaggeredGridLayoutManager  | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
+| StaggeredGridLayoutManager  |  StaggeredGridLayoutManager  | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | standalone tool | 独立工具 | [原文链接](https://developer.android.google.cn/studio/write/lint.html) | 主要区别于集成开发中使用自带工具的情况。通常一个集成开发环境中包含多个工具，通过集成开发环境提供的入口可以启动它们，这种方式不是独立使用。一个独立工具是可以独立运行的 |Ryan Ducrohet|
+| Standard deviation | 标准差 |  |  | RoarTiger |
 | state list drawable(s) | state list drawable(s) | [原文链接](https://developer.android.google.cn/design/material/index.html) | 官方译文译为“可绘制状态列表”，不能体现其是一种drawable的资源类型，保留原文更合适 | yuzhicong |
 | state of the view              | 视图状态  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
 |static field|静态字段|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
@@ -208,10 +227,12 @@ Glossary 模板如下：
 | Support Library | Support Library 或支持库 |[原文链接](https://developer.android.com/about/versions/oreo/android-8.0.html)| This is a well-known term.  Keep English name. |Fred & ReturnHttp402 & hanliuxin5|
 | Surface | Surface | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie & hanliuxin5 |
 | SurfaceFlinger | SurfaceFlinger | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | SurfaceFlinger 服务运行在 Android 系统的 System 进程中，负责绘制 Android 应用程序的 UI | SouthernBox |
+| Surrogat loss | 替代损失 |  |  | RoarTiger |
+| Surrogate function | 替代函数 |  |  | RoarTiger |
 | SVGA | SVGA | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseRelativeLayout) | Super VGA 的缩写，即高级 VGA，屏幕分辨率为 800x600 | Cielsk |
 | sync adapter | 同步适配器 | [原文链接](https://developer.android.google.cn/training/monitoring-device-state/doze-standby.html#understand_doze) |  | Cielsk |
-| system audio           | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| System Images             | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本              | YangDejie   |
+| system audio | 系统音频  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| System Images | 系统映像 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | 驱动器的精确副本 | YangDejie   |
 | system UI | 系统界面 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
 |strings| strings|[原文链接](https://developer.android.google.cn/studio/write/index.html)| strings在android中通常特指strings.xml文件并非泛指字符串|caiyongji|
 |SKU| SKU | [原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|Stock Keeping Unit（库存量单位）|Imissyou1314|
@@ -265,7 +286,7 @@ Glossary 模板如下：
 |Touch and hold | Touch and hold |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：触摸并按住。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Type | Type |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：键入。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Toggle trackball mode | Toggle trackball mode |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：切换轨迹球模式。因为后面有该功能介绍，所以不需要翻译| silencezwm |
-| text box | 文本框 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
+| text box | 文本框 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  | wangjiewen |
 
 ### U
 
@@ -324,14 +345,15 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | Wakelock | 唤醒锁 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html#atap) | 直译。可供应用程序控制设备唤醒（wake）的锁。注意本条目不是 PowerManager 中的内部类 WakeLock，当指代此类时，应保持原样不翻译，并注意大小写。Literally translated, it indicates a lock which apps can hold to keep the device awake. | SumiMakito |
 | wearables | 穿戴式设备 | [原文链接](https://developer.android.google.cn/wear/index.html) | Android文档里 可穿戴的东西特指，可穿戴的设备，所以译为 穿戴式设备 | yuzhicong |
-| wearable apps   | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
-| web API           |  web API | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| WebAudio           |  WebAudio（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| WebGL           |  WebGL（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| wearable apps | 可穿戴式应用 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/quality-guidelines.html)||huanglizhuo|
+| web API |  web API | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
+| WebAudio |  WebAudio（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
+| WebGL |  WebGL（库） | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
 | WebP| WebP|[原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | Google推出的一种图像格式. | xurui1995 |
 | WebView| WebView|[原文链接](https://developer.android.google.cn/reference/android/webkit/WebView.html) | This is a well-known term. Keep English name. | yazhi1992 |
 |Web Application Archive|网络应用归档 |[原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)| WAR |chenjerry18|
 |Welcome screen  |欢迎界面 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#ndk) |原文翻译为"'Welcome'屏幕"  |yiguohan|
+| Weight | 权重 |  |  | RoarTiger |
 |Wheel  |Wheel | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
 |warm swap| 温插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | whitelist | 白名单 | [原文链接](https://developer.android.google.cn/about/versions/oreo/background.html) |  | xiaoyusilen |
@@ -365,6 +387,9 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Zero mean | 零均值 |  |  | RoarTiger |
+| Zero-data learning | 零数据学习 |  |  | RoarTiger |
+| Zero-shot learning | 零次学习 |  |  | RoarTiger |
 | zipalign | zipalign | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Android SDK中包含的一个工具，用于对APK进行优化，将APK中未压缩的数据进行对齐处理  | lifangwang |
 | Zlib | Zlib | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 |Zygote| Zygote ||Android系统中几乎所有的应用进程都是由Zygote进程fork出来的，直译为受精卵，建议保留不翻译|huanglizhuo|
