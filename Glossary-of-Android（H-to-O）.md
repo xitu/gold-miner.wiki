@@ -14,10 +14,13 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Hard margin | 硬间隔 |  |  | RoarTiger |
+| Hard voting | 硬投票 |  |  | RoarTiger |
 |Hardware Acceleration | 硬件加速 | [原文链接](https://developer.android.com/guide/topics/graphics/hardware-accel.html) |  |MummyDing|
 | Hardcode | 硬编码 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#assist) | 直译。意为「直接将变量（如 String）的内容写在代码中」，很多博客文章中均可找到此种用法。This literally translated version is accepted by Chinese developers. And you may found it in many blog posts written in Chinese. | SumiMakito|
 | Hardware Identifier | 硬件标识符 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-hardware-id) | | yazhi1992 |
 |hardware profile |硬件配置 | [原文链接](https://developer.android.google.cn/studio/run/managing-avds.html) |  |hannahGu|
+| Harmonic mean | 调和平均 |  |  | RoarTiger |
 | handheld | 手持型设备 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#back-compat) | 一般情况下为手机 | corresponding |
 | Handler  | handler |||huanglizhuo|
 |HAL|HAL|[原文链接](https://developer.android.com/guide/platform/index.html)|Hardware Abstraction Layer 硬件抽象层缩写|huanglizhuo|
@@ -33,10 +36,15 @@ Glossary 模板如下：
 |hot swap| 热插拔|[原文链接](https://developer.android.google.cn/studio/run/index.html)||YoungKaka|
 | Humidity Sensor |湿度传感器|[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html#sensors-using-humid)||MummyDing|
 |H.264| H.264 |[原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia )| 一种视频编码标准| menogen|
+| Hidden dynamic model | 隐动态模型 |  |  | RoarTiger |
+| Hidden layer | 隐藏层 |  |  | RoarTiger |
 | HIDL | HIDL | [原文链接](https://source.android.com/devices/architecture/hidl/) | HAL接口定义语言，android O新内容 |wangjiewen|
+| hieararchy | 视图 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
+| Hold-out | 留出法 |  |  | RoarTiger |
 | HPROF | HPROF | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | Heap and CPU Profiling Agent,一个性能调优工具 | Jadyli |
 |HTTP-based API| HTTP的API|[原文链接](https://developer.android.google.cn/google/play/billing/billing_subscriptions.html)|基于Http的API|Imissyou1314|
-| hieararchy | 视图 | [原文链接](https://developer.android.google.cn/training/basics/firstapp/building-ui.html) |  |wangjiewen|
+| Hypothesis | 假设 |  |  | RoarTiger |
+| Hypothesis test | 假设检验 |  |  | RoarTiger |
 
 ### I
 
@@ -104,6 +112,10 @@ Glossary 模板如下：
 | Keychain | Keychain  | [原文链接](https://developer.android.google.cn/training/articles/keystore.html#WhichShouldIUse) | 建议保留不译。| livmortis |
 | Keystore | 密钥库 | [原文链接](https://developer.android.com/about/versions/marshmallow/android-6.0-changes.html#behavior-keystore) | 存储密钥数据的容器。注意应译为「密钥」而非「秘钥」。| SumiMakito |
 | KitKat | KitKat | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | 不用翻译英文产品名称 | SouthernBox |
+| Knowledge base | 知识库 |  |  | RoarTiger |
+| Knowledge Engineering | 知识工程 |  |  | RoarTiger |
+| Knowledge graph | 知识图谱 |  |  | RoarTiger |
+| Knowledge Representation | 知识表征 |  |  | RoarTiger |
 | Kotlin | Kotlin | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Kotlin是JetBrains开发的基于JVM的语言，可以被用来开发Android程序 | lifangwang |
 | KSM | KSM | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Kernel Samepage Merging | SouthernBox & Cielsk |
 
@@ -113,18 +125,23 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | Label | 标签 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | Labeled icon| 带标签的图标| [原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#forms-and-data-entry) | icon with labels|Vivienmm|
+| Label space | 标记空间 |  |  | RoarTiger |
 | Lambda expression(s) | Lambda 表达式 | [原文链接](https://developer.android.com/guide/platform/j8-jack.html#supported-features) | 一个匿名函数，因基于数学中的 λ（lambda）运算而得名。也可读作「拉姆达表达式」，但因其不如“α”、“β”、“γ”，故“lambda”不做翻译较为合适。 | SumiMakito |
 | landscape | 横向模式 | [原文链接](https://developer.android.google.cn/training/multiscreen/screensizes.html#TaskUseWrapMatchPar) | | Cielsk |
 | Language | 语言 | [原文链接](https://developer.android.google.cn/studio/write/layout-editor.html) | 原文没有翻译，这里指的是字符、文字等使用哪国语言，区分于编程语言 | Ryan Ducrohet |
+| Latent variable | 隐变量 |  |  | RoarTiger |
 | launcher | 启动器 |[原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html)|  | the4thDusk |
 | launcher icon | 启动图标 |[原文链接](https://developer.android.google.cn/studio/write/image-asset-studio.html#about)| "启动器图标" is the literal translation from English.  The proposed term is more descriptive of what it does and seems to yield more results from Baidu search. | Fred |
-| launchMode            | launchMode                               | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
+| launchMode  | launchMode | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) | This is a well-known term. Keep English name | MiJack |
 | Layout | 布局 |[原文链接](https://developer.android.google.cn/training/basics/firstapp/creating-project.html)|  | lekenny |
 | Layout Editor | 布局编辑器 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 相对于手工编写布局的XML文件，使用布局编辑器可以更方便的构建布局 | Ryan Ducrohet |
 | layout manager | layout manager | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) |  | MiJack |
 | layout variants | 布局变体 |[原文链接](https://developer.android.google.cn/studio/write/layout-editor.html)| 为适应不同的屏幕大小或方向等调整现有布局而产生的新布局 | Ryan Ducrohet |
 |Leaderboard|排行榜|[原文链接](https://developer.android.google.cn/distribute/best-practices/engage/games-services.html)|游戏中的排行榜|zhengtuqiang|
-| level of detail visible           |  可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Learner | 学习器 |  |  | RoarTiger |
+| Learning by analogy | 类比学习 |  |  | RoarTiger |
+| Learning rate | 学习率 |  |  | RoarTiger |
+| level of detail visible | 可见信息的详细程度 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
 | libc | libc |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)| C runtime library的简称 | sahadev |
 | Lifecycle | 生命周期 | [原文链接](https://developer.android.com/guide/components/activities/activity-lifecycle.html) | 用于描述一个变量、对象、组件、服务乃至应用程序等的有效的可供使用的期间，常用于描述应用程序、服务或组件等的初始化及销毁过程。| SumiMakito |
 | Light Sensor | 光传感器 |[原文链接](https://developer.android.com/guide/topics/sensors/sensors_environment.html)||MummyDing|
@@ -145,12 +162,12 @@ Glossary 模板如下：
 | local unit test | 本地单元测试 | [原文链接](https://developer.android.google.cn/studio/run/rundebugconfig.html)||chenjerry18|
 | locale-specific | 特定语言环境 | [原文链接](https://developer.android.google.cn/training/basics/supporting-devices/languages.html)| Android国际化选择语言环境 |wzasd|
 | Lockscreen| 锁屏 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#managed_profiles) | 官方译为锁定屏幕，个人认为太过直白，译为锁屏较为贴切 | yazhi1992 |
-| Lock screen notification          |  锁定屏幕通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Lock screen notification |  锁定屏幕通知 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
 | Log | Log | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Log是Android中提供输出日志功能的工具类 | lifangwang |
 | Log Level | 日志等级 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log进行日志输出时，可以指定日志的等级,包括Verbose/Debug/Info/Warn/Error | lifangwang |
 | Log Tag | 日志标记 | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | 在使用Log类输出日志的时候，tag用来标记该日志信息属于哪个应用或者组件 | lifangwang |
 | Logcat | Logcat | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | Android平台中抓取日志的命令 | lifangwang |
-| logical break |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie |
+| logical break |  逻辑换行符 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
 | LOLLIPOP | Lollipop |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) | A flat one with beautiful shadows. But still tasty. | YangDejie |
 | long-press | 长按 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html) | 用户的一种操作 | corresponding |
 | looper | looper | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#other) | 官方译文译作“环路”，应保留原文，指代的是Looper类的实例对象 | yuzhicong |
@@ -211,7 +228,7 @@ Glossary 模板如下：
 | multi-networking | multi-networking | [原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html) |  |sahadev|
 | Multi-pane layout | 多面板布局 |[原文链接](https://developer.android.google.cn/design/patterns/new.html#kitkat) | Android 4.0 开始允许你组合多个视图成一个复合视图，以适应各种屏幕尺寸和方向，更多的是针对平板设备 | yazhi1992 |
 | Multiple APKs | 多类型Apks | [原文链接](https://developer.android.google.cn/studio/build/configure-apk-splits.html) |是为了构建不同屏幕密度或者SDK版本，类型不同  |wzasd|
-| Multisample      |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| Multisample |  多重采样| [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie   |
 | Multi-window mode | 多窗口模式 | [原文链接](https://developer.android.google.cn/distribute/best-practices/engage/optimize-for-chromebook.html) | 多窗口模式令用户可以同时打开多个应用程序进行多任务处理 | zhengtuqiang & Cielsk |
 | managed in-app products and subscriptions | 托管应用内商品和订阅 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_overview.html) | Google Play开发者平台可以指定的应用内商品的两种类型，可以将商品和订阅托管给 Google  | RockZhai |
 | Manage Applications | 程序管理 |[原文链接](https://developer.android.google.cn/studio/publish/preparing.html)| 字面翻译为：Manage Applications。但是这里指的是：安卓系统程序中的“程序管理” | silencezwm |
@@ -240,8 +257,11 @@ Glossary 模板如下：
 | Nexus |  Nexus | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Google 公司的品牌，Nexus 系列产品是 Google  公司研发的以原生 Android 为操作系统的智能手机、平板电脑等电子数码产品。 | SouthernBox |
 | NFC | NFC | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Near Field Communication 近场通信 | SouthernBox & Cielsk |
 | Nine-Patch drawable(s) | Nine-Patch 图 | [原文链接](https://developer.android.google.cn/guide/practices/screens_support.html) | 请官方不要翻译成“九宫格图”，就算要强翻，国内普遍认可的翻译也是“点9图”，但仍然看起来很奇怪，建议保留 “Nine-Patch” 不翻 | shawnlinboy |
-| non-animated drawable             | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
-| non-secure screen content           |  非安全屏幕内容 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |         | YangDejie   |
+| non-animated drawable | 非动画可绘制对象  | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
+| Non-ordinal attribute | 无序属性 |  |  | RoarTiger |
+| non-secure screen content |  非安全屏幕内容 | [原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |  | YangDejie |
+| Norm | 范数 |  |  | RoarTiger |
+| Normalization | 归一化 |  |  | RoarTiger |
 | Normal Permission |  正常权限 | [原文链接](https://developer.android.google.cn/training/permissions/declaring.html) | 正常权限不会直接给用户隐私权带来风险，与危险权限对立 | zhengtuqiang   |
 | Notification(s) | 通知 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0-changes.html#BehaviorNotifications) | | yazhi1992 |
 | notification area | 通知显示区域 | [原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html) | 该区域一般在手机顶部状态栏左侧 | corresponding |
@@ -256,10 +276,13 @@ Glossary 模板如下：
 | Notification Stacks | 通知堆 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#bundle) | 在Android Wear中，APP收到许多条同类型的通知后，会显示成一条“通知堆”。 | corresponding |
 | Nougat | Nougat |[原文链接](https://developer.android.google.cn/about/versions/nougat/index.html) | Android 7.0, 7.1, API level 25, 版本名, Android 牛轧糖 | lknlll |
 | Non-blocking | 非阻塞/非阻塞式的 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0.html#video) | 原文译为「非锁定」，但个人认为此处直译为「非阻塞」较好。在许多编程语言的文档中也可找到此用法。It has been translated into “非锁定,” however, another translation found in Chinese documentations is “非阻塞.”  | SumiMakito |
+| Nuclear norm | 核范数 |  |  | RoarTiger |
 | NX bit | NX 位 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | No eXecute bit 的缩写，即所谓 “禁止执行位”，是应用在 CPU 中的一种安全技术，“NX” 一般不译 | Cielsk |
 | Navigation control(s) | 导航控件 |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/design-to-drive-conversions.html#navigation-and-exploration) | 设计相关| Vivienmm |
 | Navigation drawer | 抽屉式导航栏 | [原文链接](https://developer.android.com/training/implementing-navigation/nav-drawer.html) | 指隐藏于屏幕边缘（左或右）用来显示导航项目的容器，按原文及其展开折叠效果译为「抽屉式导航栏」。| SumiMakito |
 | Number Blocking | 号码拦截 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html) | Android 7.0现在支持平台中的号码拦截，并提供了一个框架API让服务提供商维护一个拦截号列表。 |alicemmm|
+| Numerical attribute | 数值属性 |  |  | RoarTiger |
+| Numerical optimization | 数值优化 |  |  | RoarTiger |
 | non-volatile memory | 非易失性存储器 | [原文链接](https://developer.android.google.cn/training/data-storage/files.html) | 官方译为“非易失性内存”，非易失性内存应该是non-volatile RAM，技术文档还是该区分清楚RAM和ROM |wangjiewen|
 | null | 空/null | [原文链接](https://developer.android.google.cn/studio/intro/index.html#_12) | 原文翻译为 null 指针异常，太别扭了，可以翻译为空指针异常或者直接用 NullPointException。但在变量或参数值为 null 的语境下，还是翻译为 null。 | Jadyli |
 
@@ -269,7 +292,9 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | OBB files | OBB文件 |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | object file | 目标文件 | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#mdv) | 存放目标代码的二进制文件，和 OOP 无关亦无对象的含义，可参考中文维基百科词条 [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81) | Cielsk |
+| Objective function | 目标函数 |  |  | RoarTiger |
 | obfuscate | 混淆| [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 混淆，一般提到混淆要涉及到 Proguard | RockZhai |
+| Odds | 几率 |  |  | RoarTiger |
 | OEM | 原始设备制造商 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Original Equipment Manufacturer | SouthernBox |
 | OpenGLES | OpenGLES |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | OTA | OTA | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | over-the-air | SouthernBox & hanliuxin5 |
@@ -278,6 +303,9 @@ Glossary 模板如下：
 | OOM | OOM | [原文链接](https://developer.android.google.cn/studio/debug/am-logcat.html) | well known as out-of-memory | lifangwang |
 | orderId | orderId | [原文链接](https://developer.android.google.cn/google/play/billing/billing_best_practices.html) | 应用内商品的订购者 ID ，对于每一起订购事件来说是唯一的，建议保持英文原文 | RockZhai |
 | Oreo | Oreo | [原文链接](https://developer.android.google.cn/about/versions/oreo/index.html) | Smarter, faster and more powerful than ever. The world's favorite cookie is your new favorite Android release. API 26 or 27, Android 8.0, 8.1,  Android 奥利奥，17年发布的新版本 | lknlll |
+| Outlier | 异常值 |  |  | RoarTiger |
 |output buffer | 输出缓冲区 | [原文链接](https://developer.android.com/about/versions/android-4.4.html#Multimedia) |  | menogen |
+| Output layer | 输出层 |  |  | RoarTiger |
+| Output smearing | 输出调制法 |  |  | RoarTiger |
 |overflow menu | 弹出菜单 | [原文链接](https://developer.android.google.cn/training/appbar/index.html) | 原译是“溢出菜单”，这里指点击应用栏的控件弹出类似popupwindow之类的菜单栏，应为“弹出菜单” | livmortis |
 |Overdraw| Overdraw |[原文链接](https://developer.android.com/topic/performance/rendering/overdraw.html)|这里虽然可以直译过度绘制，但开发中大家已经习惯直接使用overdraw，所以建议保留不翻译|huanglizhuo|
