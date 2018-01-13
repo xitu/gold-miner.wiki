@@ -16,9 +16,14 @@ Glossary 模板如下：
 |-----|-----|-----|-------|-------|
 | Dalvik | Dalvik | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | This is a well-known term. Keep English name. | yazhi1992 |
 | dashboards | 信息中心 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) | 字面含义"仪表板",这里指Android文档中的信息中心页面 | xurui1995 |
-| dangerous permissions | 高危权限                                     | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) |                                          | MiJack|
+| dangerous permissions | 高危权限 | [原文链接](https://developer.android.google.cn/studio/build/manifest-merge.html) |                                          | MiJack|
 | Data binding|数据绑定|[原文链接](https://developer.android.com/topic/libraries/data-binding/index.html)|指 Android 提供的一种支持将数据（Data）与视图（View）绑定在一起以使视图在数据变化时即时更新的技术。|SumiMakito|
 | Data Saver| Data Saver |[原文链接](https://developer.android.com/develop/quality-guidelines/building-for-billions-connectivity.html)|Android 7.0 Setting中新增的一项节省流量功能|xurui1995|
+| Data mining | 数据挖掘 |  |  | RoarTiger |
+| Data parallelism | 数据并行 |  |  | RoarTiger |
+| Data set | 数据集 |  |  | RoarTiger |
+| Data Wrangling | 数据整理 |  |  | RoarTiger |
+| Dataset augmentation | 数据集增强 |  |  | RoarTiger |
 | DatePickerDialog | DatePickerDialog | [原文链接](https://developer.android.com/guide/topics/ui/dialogs.html) | DatePickerDialog is a well-known Android class name, which should not be translated. | yuzhicong |
 | Daydream | Daydream |[原文链接](https://developer.android.google.cn/distribute/best-practices/develop/index.html)| 虚拟现实平台，直译“白日梦”，专用术语，不必翻译 | the4thDusk |
 | DDMS| DDMS | [原文链接](https://developer.android.google.cn/studio/debug/index.html) | Dalvik Debug Monitor Server | lifangwang |
@@ -27,6 +32,7 @@ Glossary 模板如下：
 | debug build | 调试构建 | [原文链接](https://developer.android.google.cn/studio/publish/app-signing.html) | 在具体的语境中有不同含义，如在标题中“Sign your debug build“应该理解为用调试版本的证书 run build 或 debug build，而不是签署调试版本。 | may7be & JohnJiangLA |  
 | debugger| 调试器 | [原文链接](https://developer.android.google.cn/ndk/guides/android_mk.html#mdv) | 应与文中 compiler、linker 等的翻译模式统一 | Cielsk |
 | Declare | 声明 | [原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 声明变量，声明等，常见开发语言 | wzasd |
+| Deduction | 演绎 |  |  | RoarTiger |
 | DEX | DEX  | [原文链接](https://developer.android.google.cn/studio/build/multidex.html) | Dalvik 虚拟机的执行文件。This is a well-known term. Keep English name | MiJack |
 |DexClassLoader|DexClassLoader|[原文链接](https://developer.android.com/reference/dalvik/system/DexClassLoader.html)|一个用于从包含 dex 的文件文件中加载 class 的类加载器，多用于 dex 的动态加载代码热更新等|huanglizhuo|
 | D-pad | 方向键 | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/tv-app-quality.html) | Android TV 开发中常见术语，统一记为"方向键" | xurui1995 |
@@ -47,8 +53,11 @@ Glossary 模板如下：
 | Direct Share | Direct Share | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-samples.html) | 原文翻译为“直接共享”，把App内的内容分享到其他地方的一个功能，使用“分享”一词比较妥帖 | yiguohan & JohnJiangLA |
 | Direct reply| 直接回复 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0.html#notification_enhancements) | 通知内直接回复，Android 7.0 新特性，可在通知界面内直接回复信息 | lknlll |
 | DiskLruCache | DiskLruCache | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| Distribution | 分布 |  |  | RoarTiger |
 | Domain Specific Language (DSL) | 领域专用语言(DSL) | [原文链接]
 | Display size | 显示大小 | [原文链接](https://developer.android.google.cn/about/versions/nougat/android-7.0-changes.html#accessibility) | 原文未翻译，此处中文翻译源自Android7.0中文版 | yiguohan |
+| Divergence | 散度 |  |  | RoarTiger |
+| Downsampling | 下采样 |  |  | RoarTiger |
 | Doze | 低电耗模式 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-power) | | yazhi1992 |
 | Downloadable fonts | 可下载字体 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0.html#mm) | Android 8.0 new feature | yuzhicong |
 | dpi | dpi/分辨率 | [原文链接](https://developer.android.google.cn/studio/intro/index.html#gradle) | 表示mdpi、hdpi、ldpi等文件夹名字时要用英文，其他场景可以翻译成高分辨率(hdpi)、中分辨率(mdpi) | Jadyli |
@@ -57,8 +66,10 @@ Glossary 模板如下：
 | DRM | 数字版权管理 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | Digital Restrictions Management | SouthernBox |
 | DSP |  数字信号处理器 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) | digital signal processor | SouthernBox |
 | Dump | 转储 | [原文链接](https://developer.android.google.cn/studio/command-line/logcat.html#Syntax) | | LiJiahaoCoder |
-| dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
 | dynamic dependencies | 动态依赖方法 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html#using-apis) | 原译动态依赖关系，这里指不特定指示依赖库版本的一种添加依赖的方法，译为动态依赖方法更合适。| livmortis |
+| Dynamic Fusion | 动态融合 |  |  | RoarTiger |
+| dynamic linker | 动态链接程序 | [原文链接](https://developer.android.google.cn/about/versions/marshmallow/android-6.0-changes.html#behavior-runtime) | | yazhi1992 |
+| Dynamic programming | 动态规划 |  |  | RoarTiger |
 |Developer Console|Developer Console|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|开发人员控制台|Imissyou1314|
 |Double tap | Double tap |[原文链接](https://developer.android.google.cn/studio/run/emulator.html)| 中文翻译为：点按两次。因为后面有该功能介绍，所以不需要翻译| silencezwm |
 |Developer Services | 开发者服务 |[原文链接](https://developer.android.google.cn/studio/projects/index.html)|中文版本未翻译 | silencezwm |
@@ -67,6 +78,15 @@ Glossary 模板如下：
 
 | 英文 |中文 | 出处 | 备注 | 贡献者 |
 |-----|-----|-----|-------|-------|
+| Edge device | 边缘设备 |  |  | RoarTiger |
+| Eigendecomposition | 特征分解 |  |  | RoarTiger |
+| Eigenvalue | 特征值 |  |  | RoarTiger |
+| Eigenvalue decomposition | 特征值分解 |  |  | RoarTiger |
+| Eigenvector | 特征向量 |  |  | RoarTiger |
+| Embedding | 嵌入 |  |  | RoarTiger |
+| Empirical error | 经验误差 |  |  | RoarTiger |
+| Empirical risk | 经验风险 |  |  | RoarTiger |
+| End-to-End | 端到端 |  |  | RoarTiger |
 | Espresso | Espresso | [原文链接](https://developer.android.com/training/testing/espresso/index.html) | Espresso 是一个比较常见的自动化测试框架，一般不做翻译 | yazhi1992 |
 | Extras | 附加 | [原文链接](https://developer.android.com/guide/components/intents-filters.html) | 中文页面里写作的是Extra, 考虑到其他的intent属性都被翻译作了恰当的中文,并且'附加'一词能够较好的阐述了该参数的作用 | hanliuxin5 |
 | EMVCo | 国际芯片卡标准化组织 | [原文链接](https://developer.android.google.cn/about/versions/kitkat.html) |  | SouthernBox |
@@ -85,6 +105,8 @@ Glossary 模板如下：
 | endpoint | 终端地址 | [原文链接](https://developer.android.google.cn/topic/libraries/support-library/setup.html) | |livmortis |
 | enforce annotation | 强制验证注解 |[原文链接](https://developer.android.google.cn/studio/write/annotations.html)| 原译为强制注解，语义有些不通，根据上下文，此处翻译成强制验证注解感觉更妥一些| Yunme |
 | Entry point | 入口点 | [原文链接](https://developer.android.com/guide/index.html) | 指一段程序执行的入口点，如 Android 中 Java 层的应用入口点为 Application 类，与 C 语言的 main 函数类似。  | SumiMakito |
+| Error rate | 错误率 |  |  | RoarTiger |
+| Error-ambiguity decomposition | 误差-分歧分解 |  |  | RoarTiger |
 | events | 事件 |[原文链接](https://developer.android.google.cn/guide/topics/ui/notifiers/notifications.html#Actions) | Android系统定义各种事件，用来表示用户的操作或者系统的反馈，例如点击屏幕事件，键盘事件，声音事件等等。 | corresponding |
 | Event loop | Event loop |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | environment variables | 环境变量  |[原文链接](https://developer.android.google.cn/studio/build/build-variants.html#dependencies) | 计算机中的高级语言中环境变量是很常用的一个名词 | wzasd |
@@ -144,8 +166,11 @@ Glossary 模板如下：
 | geofencing | 地理围栏 | [原文链接](https://developer.android.google.cn/about/versions/oreo/android-8.0-changes.html) |  | xiaosongfu |
 | Gesture | 手势 | [原文链接](https://developer.android.com/training/gestures/index.html) | 比较通用且被接受较广泛的译名。 | SumiMakito |
 | general-purpose identifier | 通用标识符 | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) |  | Danny Lau |
-| GLES31     |   GLES31|[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   OpenGL ES 3.1      | YangDejie   |
+| GLES31 | GLES31 |[原文链接](https://developer.android.google.cn/about/versions/android-5.0.html) |   OpenGL ES 3.1      | YangDejie |
+| Generator | 生成器 |  |  | RoarTiger |
 | Glide | Glide | [原文链接](https://developer.android.google.cn/develop/quality-guidelines/building-for-billions.html) |This is a well-known library. Keep English name  | xurui1995 |
+| Global minimum | 全局最小 |  |  | RoarTiger |
+| Global Optimization | 全局优化 |  |  | RoarTiger |
 | GLSurfaceView | GLSurfaceView |[原文链接](https://developer.android.google.cn/ndk/guides/stable_apis.html)|  | sahadev |
 | GNSS | GNSS | [原文链接](https://developer.android.google.cn/about/versions/oreo/background-location-limits.html#apis) | 全球导航卫星系统(global navigation satellite system)的缩写 | yuzhicong |
 | GNU | GNU | [原文链接](https://developer.android.com/ndk/guides/android_mk.html#over) |  | Cielsk |
@@ -173,6 +198,7 @@ Glossary 模板如下：
 | GridLayout | GridLayout |[原文链接](https://developer.android.com/reference/android/widget/GridLayout.html)| 常被翻译为网格布局，但是为了统一并减少歧义，将其保留不译。 | MummyDing & jianhui1012 |
 | GridLayoutManager | GridLayoutManager | [原文链接](https://developer.android.google.cn/training/material/lists-cards.html) | | MiJack |
 | Groovy | Groovy | [原文链接](https://developer.android.google.cn/studio/build/index.html) | Groovy是一种基于JVM（Java虚拟机）的敏捷开发语言;Groovy 代码能够与 Java 代码很好地结合，也能用于扩展现有代码  | lifangwang |
+| Ground-truth | 真相／真实 |  |  | RoarTiger |
 | Gyroscope/Gyro Sensor | 陀螺仪传感器 | [原文链接](https://developer.android.com/guide/topics/sensors/sensors_motion.html) | 一种用于感测设备移动方向的传感器。|SumiMakito|
  |Google Payments| Google Payments|[原文链接](https://developer.android.google.cn/google/play/billing/billing_reference.html)|谷歌支付|Imissyou1314|
 | Google Checkout | Google Checkout | [原文链接](https://developer.android.google.cn/google/play/billing/billing_admin.html) | Google 收银台，谷歌支付的另一种描述，保持原文更合适一点 | Danny Lau |
