@@ -53,4 +53,8 @@
 | ![](http://oiklhfczu.bkt.clouddn.com/X%25$$%7B5O41GE45ON%7D6R9%29MZE.png) | ![](http://ww1.sinaimg.cn/large/006tNc79gw1fa0vyf8hlmj30dw0dwabd.jpg) |
 | [树莓派 3 （主板/套餐）]() 35 / 45 积分 | 未完待续 |
 
-没有想要的礼物？[联系管理员](https://github.com/leviding) 添加吧。
+---
+
+> 如何兑换礼物：微信私聊管理员 **LeviDing**，发送 **`GitHub 用户名 + 礼物名称和数量 + 姓名 + 电话 + 收货地址`** 即可。啥？没有管理员微信？那赶紧扫描 [**二维码**](http://oiiyyn1t0.bkt.clouddn.com/wechat-517010193.jpg) 添加吧，注意备注下 **`译者礼物兑换`** 喔。
+>
+> 没有想要的礼物？[联系管理员](https://github.com/leviding) 添加吧。
