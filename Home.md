@@ -32,16 +32,21 @@
 
 ### 小礼品列表
 
+| 礼物 |
+| :-: |
+| ![](https://i.loli.net/2018/06/26/5b31fdff34370.png) |
+| [掘金鼠标垫 80cm x 40cm x 0.4cm](https://i.loli.net/2018/06/26/5b31fdff34370.png) 10 积分 |
+
 | 礼物 | 礼物 |
 | :-: | :-: |
 | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichmcflazj31kw0t4qcj.jpg) | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichp89vmoj31kw0ic42y.jpg) |
 | [掘金纪念水杯](https://camo.githubusercontent.com/b1c9bf9b8ccb9006b4f31b7525e7bced956932e9/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c7931666963686d63666c617a6a33316b7730743471636a2e6a7067) 5 积分 | [T 恤](https://camo.githubusercontent.com/fdfb71e524fbe03c8a969d5e5cc28d1550264f46/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c793166696368703839766d6f6a33316b773069633432792e6a7067) 10 积分 |
 | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichmkat5tj31kw0w6wjl.jpg) | ![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vfq069mj30dw0b6dgm.jpg) |
 | [套头衫（秋冬款）](https://camo.githubusercontent.com/cddd2cb089999888ea36bbc92f906e42e0f91671/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c7931666963686d6b617435746a33316b77307736776a6c2e6a7067) 20 积分 | [掘金限量版手机壳](http://gold.xitu.io) 6 积分 |
-| ![](http://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-139_1024x1024.jpg) | ![](https://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-50_1024x1024.jpg) |
+| ![](https://cdn.shopify.com/s/files/1/0051/4802/products/Octoplush_d76ba290-d65b-40b9-a675-cfc3afa76b6e_600x600.JPG) | ![](https://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-50_1024x1024.jpg) |
 | [Octoplush](http://github.myshopify.com/products/octoplush) 30 积分 | [GitHub Activity Book](https://github.myshopify.com/products/github-activity-book) 7 积分 |
 | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bl1g3qgtj20dw0dw0u3.jpg) | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bkxrvaq9j20dw0dsae4.jpg) |
-| [Octocat 章鱼猫（小/大）](https://github.myshopify.com/products/octocat-figurine) 15 / 30 积分 | [GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分 |
+| ~[Octocat 章鱼猫（小/大）](https://github.myshopify.com/products/octocat-figurine) 15 / 30 积分~ 暂无 | [GitHub 贴纸（4 选 1）](https://github.myshopify.com/products/octodex-sticker-packs) 5 积分 |
 | ![](http://ww3.sinaimg.cn/large/675f4a91gw1f1bm0mmihtj20dw0dwaar.jpg) | ![](http://oiklhfczu.bkt.clouddn.com/yunfuwuqi.png) |
 | iTunes 开发者账号 99 积分 | [云服务器/月]() 15-30 积分 |
 | ![](http://ww4.sinaimg.cn/large/675f4a91gw1f1bltth077j20dw0dwq4p.jpg) | ![](http://ww1.sinaimg.cn/large/675f4a91gw1f1blxqiuckj20dw0dw3zb.jpg) |
