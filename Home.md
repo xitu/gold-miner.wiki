@@ -40,7 +40,7 @@
 | 礼物 |
 | :-: |
 | ![](https://i.loli.net/2018/06/26/5b31fdff34370.png) |
-| [掘金鼠标垫 80cm x 40cm x 0.4cm](https://i.loli.net/2018/06/26/5b31fdff34370.png) 10 积分 |
+| [掘金桌垫 80cm x 40cm x 0.4cm](https://i.loli.net/2018/06/26/5b31fdff34370.png) 10 积分 |
 
 | 礼物 | 礼物 |
 | :-: | :-: |
