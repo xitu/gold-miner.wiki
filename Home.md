@@ -50,7 +50,7 @@
 | [套头衫（秋冬款）](https://camo.githubusercontent.com/cddd2cb089999888ea36bbc92f906e42e0f91671/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c7931666963686d6b617435746a33316b77307736776a6c2e6a7067) 20 积分 | [掘金限量版手机壳](http://gold.xitu.io) 6 积分 |
 | ![](https://i.loli.net/2018/09/12/5b98bbebe4ae1.png) | ![](https://i.loli.net/2018/09/12/5b98bbbc2bcdc.png) |
 | [掘金笔记本]() 8 积分  | [“比特币”/“掘金纪念币”]() 2 积分（不单发） |
-| ![](https://ksr-ugc.imgix.net/assets/003/506/211/8fb531115dc56f4dd31fc190cca38574_original.jpg?w=700&fit=max&v=1427373221&auto=format&q=92&s=c68365cd1d05423ed8cd6f9ff298ef45) | ![](https://s1.ax2x.com/2018/09/12/5FJbiY.png) |
+| ![](https://i.loli.net/2018/09/12/5b98bd7867316.jpg) | ![](https://s1.ax2x.com/2018/09/12/5FJbiY.png) |
 | [Google DIY 纸板音响](https://www.kickstarter.com/projects/axelpfaender/berlin-boombox?ref=category&ref=discovery&term=sound) 60 积分 | Android 小人偶 15 积分|
 | ![](https://cdn.shopify.com/s/files/1/0051/4802/products/Octoplush_d76ba290-d65b-40b9-a675-cfc3afa76b6e_600x600.JPG) | ![](https://cdn.shopify.com/s/files/1/0051/4802/products/github_book_plushie-50_1024x1024.jpg) |
 | [Octoplush](http://github.myshopify.com/products/octoplush) 30 积分 | [GitHub Activity Book](https://github.myshopify.com/products/github-activity-book) 7 积分 |
