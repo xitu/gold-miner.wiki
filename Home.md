@@ -63,4 +63,4 @@
 | ![](http://ww1.sinaimg.cn/large/675f4a91gw1f5i1sjvofwj20dw0dwmxp.jpg) | ![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vcud042j30dw0dwdgk.jpg) |
 | [守望屁股畅玩版](https://www.battlenet.com.cn/shop/zh/product/overwatch) 30 积分 | [守望屁股典藏版](https://www.battlenet.com.cn/shop/zh/product/overwatch-origins) 50 积分 |
 | ![](http://oiklhfczu.bkt.clouddn.com/X%25$$%7B5O41GE45ON%7D6R9%29MZE.png) | ![](http://ww1.sinaimg.cn/large/006tNc79gw1fa0vyf8hlmj30dw0dwabd.jpg) |
-| [树莓派 3 （主板/套餐）]() 55 积分 | 未完待续 |
+| [树莓派 3 官方套餐]() 55 积分 | 未完待续 |
