@@ -25,6 +25,8 @@
 
 ### Glossary
 
+> 在翻译过程中，遇到可以添加到术语表中的术语，请按照相应模板添加到下方的 Glossary 中。
+
 - [Glossary of Android](https://github.com/xitu/gold-miner/wiki/Glossary-of-Android)
 - [Glossary of Blockchain](https://github.com/xitu/gold-miner/wiki/Glossary-of-Blockchain)
 
