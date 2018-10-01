@@ -46,7 +46,7 @@
 
 | 礼物 | 礼物 |
 | :-: | :-: |
-| ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichmcflazj31kw0t4qcj.jpg) | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichp89vmoj31kw0ic42y.jpg) |
+| ![](https://i.loli.net/2018/10/01/5bb1ad4e95e53.png) | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichp89vmoj31kw0ic42y.jpg) |
 | [掘金纪念水杯](https://camo.githubusercontent.com/b1c9bf9b8ccb9006b4f31b7525e7bced956932e9/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c7931666963686d63666c617a6a33316b7730743471636a2e6a7067) 5 积分 | [T 恤](https://camo.githubusercontent.com/fdfb71e524fbe03c8a969d5e5cc28d1550264f46/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c793166696368703839766d6f6a33316b773069633432792e6a7067) 10 积分 |
 | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichmkat5tj31kw0w6wjl.jpg) | ![](http://ww3.sinaimg.cn/large/006tNc79gw1fa0vfq069mj30dw0b6dgm.jpg) |
 | [套头衫（秋冬款）](https://camo.githubusercontent.com/cddd2cb089999888ea36bbc92f906e42e0f91671/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c7931666963686d6b617435746a33316b77307736776a6c2e6a7067) 20 积分 | [掘金限量版手机壳](http://gold.xitu.io) 6 积分 |
