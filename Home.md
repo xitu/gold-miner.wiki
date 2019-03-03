@@ -59,7 +59,7 @@
 | 礼物 |
 | :-: |
 | ![](https://i.loli.net/2018/06/26/5b31fdff34370.png) |
-| [掘金桌垫 80cm x 40cm x 0.4cm](https://i.loli.net/2018/06/26/5b31fdff34370.png) 10 积分 |
+| [掘金桌垫 80cm x 40cm x 0.4cm](https://i.loli.net/2018/06/26/5b31fdff34370.png) 13 积分 |
 | ![](https://ws2.sinaimg.cn/large/006tNc79ly1fichp89vmoj31kw0ic42y.jpg) |
 | [T 恤](https://camo.githubusercontent.com/fdfb71e524fbe03c8a969d5e5cc28d1550264f46/68747470733a2f2f7773322e73696e61696d672e636e2f6c617267652f303036744e6337396c793166696368703839766d6f6a33316b773069633432792e6a7067) 10 积分 |
 
