@@ -1,13 +1,13 @@
 
 ## 简介
 
-ECMAScript是JavaScript语言规范，由Ecma TC39负责制定，每年6月份发布一个新版本。当前及所有历史版本[可以在这里看到](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)。
+ECMAScript 是 JavaScript 语言规范，由 ECMA TC39 负责制定，每年 6 月份发布一个新版本。当前及所有历史版本[可以在这里看到](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)。
 
-要查看最新的ECMAScript规范，则要访问TC39官网：<https://tc39.es/ecma262/>。这里包含最近一版年度规范和自该年度规范发布以来进入第4阶段（已经完成）的提案。最新规范又分[单页版](https://tc39.es/ecma262/)和[多页版](https://tc39.es/ecma262/multipage/)。
+要查看最新的 ECMAScript 规范，则要访问 TC39 官网：<https://tc39.es/ecma262/>。这里包含最近一版年度规范和自该年度规范发布以来进入第 4 阶段（已经完成）的提案。最新规范又分[单页版](https://tc39.es/ecma262/)和[多页版](https://tc39.es/ecma262/multipage/)。
 
-ECMAScript规范的可编辑文本托管在[Github上面](https://github.com/tc39/ecma262)，使用的是一种名叫[Ecmarkup](https://github.com/tc39/ecmarkup)的纯文本格式。Ecmarkup是一种HTML和Markdown方言，提供了一个以纯文本形式编写ECMAScript规范，并将其处理为遵循规范编辑约定的可交互HTML文档的框架和工具集。Ecmarkup集成了[Grammarkdown](https://github.com/rbuckton/grammarkdown)和[Ecmarkdown](https://github.com/domenic/ecmarkdown)，前者用于定义语法，后者用于编写算法步骤。
+ECMAScript 规范的可编辑文本托管在 [Github 上面](https://github.com/tc39/ecma262)，使用的是一种名叫 [Ecmarkup](https://github.com/tc39/ecmarkup) 的纯文本格式。Ecmarkup 是一种 HTML 和 Markdown 的混合体，提供了一个以纯文本形式编写 ECMAScript 规范，并将其处理为遵循规范编辑约定的可交互HTML文档的框架和工具集。Ecmarkup 集成了 [Grammarkdown](https://github.com/rbuckton/grammarkdown) 和 [Ecmarkdown](https://github.com/domenic/ecmarkdown)，前者用于定义语法，后者用于编写算法步骤。
 
-早期的ECMAScript规范使用Word编写，最初的Ecmarkup源文本是使用自动转换工具由ECMAScript 2015 Word文档转换而来。
+早期的 ECMAScript 规范使用 Word 编写，最初的 Ecmarkup 源文本是使用自动转换工具由 ECMAScript 2015 Word 文档转换而来。
 
 ## 各部分译法参考
 
